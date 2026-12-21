@@ -1,0 +1,353 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Vom Völkerbundaustritt zum Hitler-Stalin-Pakt
+  en: From leaving the League of Nations to the Hitler-Stalin Pact
+description:
+  de: Wie Hitler bis 1939 Schritt für Schritt Verträge brach und das Reich auf der Karte wuchs.
+  en: How Hitler broke treaties step by step until 1939 and the Reich grew on the map.
+competencies: [weg-in-den-krieg]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Die Leitfrage und dein Ziel, en: The key question and your aim }
+    blocks:
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1939, bis: 1945, name: { de: Zweiter Weltkrieg, en: Second World War } }
+          frueher:
+            - { name: { de: Erster Weltkrieg, en: First World War }, jahr: 1914 }
+            - { name: { de: Weimarer Republik, en: Weimar Republic }, jahr: 1919 }
+          ereignisse:
+            - { name: { de: Überfall auf Polen, en: Invasion of Poland }, jahr: 1939 }
+            - { name: { de: Überfall auf die Sowjetunion, en: Invasion of the Soviet Union }, jahr: 1941 }
+            - { name: { de: Kriegsende in Europa, en: End of the war in Europe }, jahr: 1945 }
+          texte:
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
+            kaestchen:
+              { de: "Die Epochen von der Urgeschichte bis heute.", en: "The periods from prehistory to today." }
+            satz:
+              de: "Zeitstrahl: Der Zweite Weltkrieg von 1939 bis 1945, nach dem Ersten Weltkrieg 1914 und der Weimarer Republik 1919. Eingetragen sind der Überfall auf Polen 1939, der Überfall auf die Sowjetunion 1941 und das Kriegsende in Europa 1945."
+              en: "Timeline: the Second World War from 1939 to 1945, after the First World War in 1914 and the Weimar Republic in 1919. Marked are the invasion of Poland in 1939, the invasion of the Soviet Union in 1941 and the end of the war in Europe in 1945."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl von der Urgeschichte bis heute. Am rechten Ende der Neuzeit ist der Zweite Weltkrieg von 1939 bis 1945 markiert. Davor stehen der Erste Weltkrieg (1914) und die Weimarer Republik (1919). Eingetragen sind: 1939 Überfall auf Polen, 1941 Überfall auf die Sowjetunion, 1945 Kriegsende in Europa."
+          en: "Timeline from prehistory to today. At the right end of modern times the Second World War from 1939 to 1945 is marked. Before it come the First World War (1914) and the Weimar Republic (1919). Marked: 1939 invasion of Poland, 1941 invasion of the Soviet Union, 1945 end of the war in Europe."
+      - type: text
+        text:
+          de: |
+            **Leitfrage dieses Kapitels: Hätte man Hitler aufhalten können?**
+
+            Am Ende dieser Seite kannst du beschreiben, mit welchen Schritten Hitler den Krieg vorbereitete, und diese Schritte auf der Karte zeigen. Du brauchst dafür, was du über den Versailler Vertrag und die NS-Ideologie schon weißt.
+          en: |
+            **Key question of this chapter: Could Hitler have been stopped?**
+
+            By the end of this page you can describe the steps with which Hitler prepared for war and show them on the map. You need what you already know about the Treaty of Versailles and Nazi ideology.
+  - type: section
+    id: karte
+    title: { de: Die Karte wächst, en: The map grows }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Karte zeigt das Reich in drei Etappen. Klicke durch: Was **neu** dazukommt, hat einen dicken Rand. Das Reich von 1937 ist die Ausgangslage. Der **„Anschluss“** meint die Angliederung Österreichs im März 1938: Das Reich marschierte ein, Österreich verschwand als Staat. Im Münchner Abkommen im September 1938 stimmten Großbritannien, Frankreich und Italien zu, dass das **Sudetengebiet** an das Reich kam; das nächste Kapitel erklärt es genauer. Im März 1939 besetzte die Wehrmacht den Rest von Böhmen und Mähren. Dort entstand ein **Protektorat**: Es hieß „geschützt“, wurde aber vom Reich beherrscht. Die Slowakei wurde ein abhängiger Staat. Im selben Monat kam das Memelland zurück.
+          en: |
+            The map shows the Reich in three stages. Click through: what is **new** has a thick edge. The Reich of 1937 is the starting point. The **"Anschluss"** means the union with Austria in March 1938: the Reich marched in and Austria disappeared as a state. In the Munich Agreement in September 1938 Britain, France and Italy agreed that the **Sudetenland** would go to the Reich; the next page explains it. In March 1939 the army occupied the rest of Bohemia and Moravia. A **protectorate** was set up there: it was called "protected" but ruled by the Reich. Slovakia became a dependent state. In the same month the Memel territory returned to the Reich.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: ww2-gebiete }
+          orte: { data: ww2-orte }
+          start: s1937
+          staende:
+            - id: s1937
+              name: { de: "1937", en: "1937" }
+              gebiete: [reich37]
+              satz:
+                de: "1937: Das Deutsche Reich in den Grenzen von 1937."
+                en: "1937: the German Reich within its borders of 1937."
+              ausschnitt: { west: 3, ost: 26, sued: 44, nord: 57 }
+            - id: s1938
+              name: { de: "1938", en: "1938" }
+              gebiete: [reich37, oesterreich, sudeten]
+              satz:
+                de: "1938: dazu Österreich („Anschluss“) und das Sudetenland."
+                en: '1938: Austria (the "Anschluss") and the Sudetenland are added.'
+              ausschnitt: { west: 3, ost: 26, sued: 44, nord: 57 }
+            - id: s1939
+              name: { de: "März 1939", en: "March 1939" }
+              gebiete: [reich37, oesterreich, sudeten, boehmen-maehren, slowakei, memel]
+              satz:
+                de: "März 1939: dazu Böhmen und Mähren (Protektorat), die Slowakei als abhängiger Staat und das Memelland."
+                en: "March 1939: Bohemia and Moravia (protectorate), Slovakia as a dependent state and the Memel territory are added."
+              ausschnitt: { west: 3, ost: 26, sued: 44, nord: 57 }
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
+              en: "The letters are in the map, the names in the list."
+            karte: { de: "Karte von Europa.", en: "Map of Europe." }
+        nojs:
+          de: "Karte von Mitteleuropa in drei Ständen. 1937: das Deutsche Reich. 1938: dazu Österreich und das Sudetenland. März 1939: dazu Böhmen und Mähren als Protektorat, die Slowakei als abhängiger Staat und das Memelland."
+          en: "Map of central Europe in three stages. 1937: the German Reich. 1938: Austria and the Sudetenland are added. March 1939: Bohemia and Moravia as a protectorate, Slovakia as a dependent state and the Memel territory are added."
+      - type: definition
+        term: { de: "„Anschluss“ Österreichs", en: '"Anschluss" of Austria' }
+        explanation:
+          de: "Das Wort der Nationalsozialisten für die Angliederung Österreichs an das Deutsche Reich im März 1938. Sie geschah unter Druck und mit Einmarsch, und sie verstieß gegen den Versailler Vertrag."
+          en: "The Nazis' word for the incorporation of Austria into the German Reich in March 1938. It happened under pressure and with an invasion, and it broke the Treaty of Versailles."
+      - type: definition
+        term: { de: Protektorat, en: Protectorate }
+        explanation:
+          de: "Ein Gebiet, das dem Namen nach geschützt wird, in Wirklichkeit aber von der schützenden Macht beherrscht wird."
+          en: "An area that is called protected but is in fact ruled by the protecting power."
+  - type: section
+    id: pakt
+    title: { de: Ein Pakt mit geheimem Teil, en: A pact with a secret part }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Am 23. August 1939 schlossen das Deutsche Reich und die Sowjetunion einen Nichtangriffspakt, den **Hitler-Stalin-Pakt**. Er blieb nicht der einzige Teil: Ein **geheimes Zusatzprotokoll** teilte Osteuropa auf. Hier steht der wichtigste Satz.
+          en: |
+            On 23 August 1939 the German Reich and the Soviet Union signed a non-aggression pact, the **Hitler-Stalin Pact**. It was not the only part: a **secret additional protocol** divided up Eastern Europe. Here is the most important sentence.
+      - type: quote
+        text:
+          de: "Für den Fall einer territorial-politischen Umgestaltung der zum polnischen Staate gehörenden Gebiete werden die Interessensphären Deutschlands und der UdSSR ungefähr durch die Linie der Flüsse Narew, Weichsel und San abgegrenzt."
+          en: "In the event of a territorial and political rearrangement of the areas belonging to the Polish state, the spheres of interest of Germany and the USSR shall be bounded approximately by the line of the rivers Narew, Vistula and San."
+        origin:
+          author:
+            {
+              de: "Deutschland und Sowjetunion (Ribbentrop und Molotow)",
+              en: "Germany and the Soviet Union (Ribbentrop and Molotov)",
+            }
+          work:
+            {
+              de: "Geheimes Zusatzprotokoll zum Nichtangriffspakt, Artikel 2",
+              en: "Secret additional protocol to the non-aggression pact, article 2",
+            }
+          year: 1939
+        source:
+          {
+            de: "amtlicher Vertragstext, deutscher Wortlaut; englisch: eigene Übersetzung",
+            en: "official treaty text, German wording; English: own translation",
+          }
+        licence: gemeinfrei
+      - type: table
+        caption: { de: Quellenkärtchen zum Zusatzprotokoll, en: Source card for the additional protocol }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Satz aus einem geheimen Vertragstext", en: "A sentence from a secret treaty text" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Die Außenminister des Deutschen Reichs und der Sowjetunion",
+                en: "The foreign ministers of the German Reich and the Soviet Union",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "23. August 1939", en: "23 August 1939" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Nur für die beiden Regierungen, nicht für die Öffentlichkeit",
+                en: "Only for the two governments, not for the public",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Beide Seiten wollten Polen aufteilen, ohne einander anzugreifen.",
+                en: "Both sides wanted to divide Poland without attacking each other.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Überrest: ein Vertragstext aus der Zeit selbst",
+                en: "Remains: a treaty text from the time itself",
+              }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: ordering
+        id: schritte-ordnen
+        text:
+          de: "Hitler brach die Regeln des Versailler Vertrags Schritt für Schritt. Ordne die Schritte von früh nach spät."
+          en: "Hitler broke the rules of the Treaty of Versailles step by step. Put the steps in order, earliest first."
+        items:
+          - { de: Austritt aus dem Völkerbund, en: Leaving the League of Nations }
+          - { de: Einführung der allgemeinen Wehrpflicht, en: Introduction of general conscription }
+          - { de: Einmarsch in das entmilitarisierte Rheinland, en: March into the demilitarised Rhineland }
+          - { de: "„Anschluss“ Österreichs", en: '"Anschluss" of Austria' }
+          - { de: Besetzung des Sudetengebiets, en: Occupation of the Sudetenland }
+          - { de: Besetzung von Böhmen und Mähren, en: Occupation of Bohemia and Moravia }
+        explanation:
+          de: "Die Reihenfolge ist: Völkerbund 1933, Wehrpflicht 1935, Rheinland 1936, Österreich 1938, Sudetengebiet Oktober 1938, Böhmen und Mähren März 1939. Jeder Schritt war ein Test, ob andere Staaten ihn hinnahmen."
+          en: "The order is: League of Nations 1933, conscription 1935, Rhineland 1936, Austria 1938, Sudetenland October 1938, Bohemia and Moravia March 1939. Each step tested whether other states would accept it."
+      - type: matching
+        id: schritt-und-vertragsbruch
+        text:
+          de: "Welche Regel des Versailler Vertrags oder eines Abkommens brach welcher Schritt?"
+          en: "Which rule of the Treaty of Versailles or of an agreement did each step break?"
+        pairs:
+          - left: { de: Allgemeine Wehrpflicht, en: General conscription }
+            right:
+              {
+                de: "Das Heer sollte ein kleines Berufsheer bleiben.",
+                en: "The army was to remain a small professional force.",
+              }
+          - left: { de: Einmarsch ins Rheinland, en: March into the Rhineland }
+            right:
+              { de: "Das Rheinland sollte frei von Truppen bleiben.", en: "The Rhineland was to stay free of troops." }
+          - left: { de: "„Anschluss“ Österreichs", en: '"Anschluss" of Austria' }
+            right:
+              {
+                de: "Deutschland und Österreich durften sich nicht vereinen.",
+                en: "Germany and Austria were not allowed to unite.",
+              }
+          - left: { de: Besetzung Prags im März 1939, en: Occupation of Prague in March 1939 }
+            right:
+              {
+                de: "Das Münchner Abkommen hatte nur das Sudetengebiet erlaubt.",
+                en: "The Munich Agreement had allowed only the Sudetenland.",
+              }
+        distractors:
+          - { de: "Deutschland musste Reparationen zahlen.", en: "Germany had to pay reparations." }
+        explanation:
+          de: "Jeder Schritt brach eine bestimmte Zusage. Wer Verträge Schritt für Schritt bricht, merkt, wie weit er gehen kann. Die Reparationen waren nicht Ziel dieser Schritte."
+          en: "Each step broke a particular promise. Whoever breaks treaties step by step finds out how far he can go. Reparations were not the aim of these steps."
+      - type: multiple-choice
+        id: karte-lesen
+        text:
+          de: "Die Karte zeigt das Reich 1937, 1938 und im März 1939. Welche Aussagen dazu stimmen?"
+          en: "The map shows the Reich in 1937, 1938 and in March 1939. Which statements are correct?"
+        options:
+          - text:
+              {
+                de: "Österreich kam 1938 zum Reich, ohne dass ein Krieg geführt wurde.",
+                en: "Austria joined the Reich in 1938 without a war being fought.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Wehrmacht marschierte ein, es gab aber keinen Krieg mit Österreich.",
+                en: "The army marched in, but there was no war with Austria.",
+              }
+          - text:
+              {
+                de: "Das Sudetenland eroberte die Wehrmacht 1938 in einem Krieg.",
+                en: "The army conquered the Sudetenland in a war in 1938.",
+              }
+            correct: false
+            info:
+              {
+                de: "Es kam durch das Münchner Abkommen und wurde besetzt, ohne dass gekämpft wurde.",
+                en: "It came through the Munich Agreement and was occupied without fighting.",
+              }
+          - text:
+              {
+                de: "Böhmen und Mähren kamen 1939 dazu, obwohl in München nur vom Sudetengebiet die Rede war.",
+                en: "Bohemia and Moravia were added in 1939, although Munich had only dealt with the Sudetenland.",
+              }
+            correct: true
+            info: { de: "Damit war das Münchner Abkommen gebrochen.", en: "That broke the Munich Agreement." }
+          - text:
+              {
+                de: "Die Slowakei wurde im März 1939 ein Teil des Deutschen Reichs.",
+                en: "Slovakia became part of the German Reich in March 1939.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Slowakei wurde ein eigener, aber vom Reich abhängiger Staat.",
+                en: "Slovakia became a state of its own, but dependent on the Reich.",
+              }
+        explanation:
+          de: "Das Reich wuchs durch Druck, Drohung und Besetzung. Nur der letzte Schritt vor Kriegsbeginn kam ohne Rücksicht auf das Abkommen von München."
+          en: "The Reich grew through pressure, threats and occupation. Only the last step before the war ignored the Munich Agreement."
+      - type: single-choice
+        id: zusatzprotokoll
+        text:
+          de: "Das geheime Zusatzprotokoll legt eine Linie fest. Was folgt daraus für Polen?"
+          en: "The secret additional protocol fixes a line. What follows from it for Poland?"
+        material:
+          - type: text
+            text:
+              de: "Die Linie der Flüsse Narew, Weichsel und San grenzt „Interessensphären“ ab, falls Polen „umgestaltet“ wird."
+              en: 'The line of the rivers Narew, Vistula and San separates "spheres of interest" if Poland is "rearranged".'
+        options:
+          - text:
+              {
+                de: "Beide Staaten rechneten damit, Polen unter sich aufzuteilen.",
+                en: "Both states counted on dividing Poland between themselves.",
+              }
+            correct: true
+            info:
+              {
+                de: "Wer die Gebiete schon vorher aufteilt, plant den Angriff mit.",
+                en: "Whoever divides the areas beforehand is planning the attack.",
+              }
+          - text:
+              {
+                de: "Beide Staaten wollten Polens Grenzen im Krieg schützen.",
+                en: "Both states wanted to protect Poland's borders in a war.",
+              }
+            correct: false
+            info:
+              {
+                de: "Der Text schützt nichts, er teilt Einflussbereiche auf.",
+                en: "The text protects nothing, it divides spheres of influence.",
+              }
+          - text:
+              {
+                de: "Die Sowjetunion sollte nur den Norden Polens zurückbekommen.",
+                en: "The Soviet Union was only to get the north of Poland back.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Linie läuft durch das ganze Land von Nord nach Süd.",
+                en: "The line runs through the whole country from north to south.",
+              }
+        explanation:
+          de: "Das Protokoll blieb geheim, weil es den öffentlichen Teil des Pakts Lügen strafte: Dort war nur von Nichtangriff die Rede."
+          en: "The protocol stayed secret because it contradicted the public part of the pact, which spoke only of non-aggression."
+      - type: number
+        id: tage-bis-zum-krieg
+        text:
+          de: "Der Pakt wurde am 23. August 1939 unterzeichnet, der Überfall auf Polen begann am 1. September 1939. Wie viele Tage lagen dazwischen?"
+          en: "The pact was signed on 23 August 1939, and the invasion of Poland began on 1 September 1939. How many days lay in between?"
+        answer: 9
+        tolerance: 0
+        unit: { de: Tage, en: days }
+        mistakes:
+          - answer: 8
+            message:
+              {
+                de: "Der August hat 31 Tage: Vom 23. August bis zum 1. September sind es neun Tage, nicht acht.",
+                en: "August has 31 days: from 23 August to 1 September it is nine days, not eight.",
+              }
+        explanation:
+          de: "Neun Tage: Der Angriff war längst vorbereitet. Der Pakt sicherte Hitler den Rücken im Osten."
+          en: "Nine days: the attack was long prepared. The pact covered Hitler's back in the east."
+  - type: section
+    id: weiter
+    title: { de: Wie es weitergeht, en: What comes next }
+    blocks:
+      - type: text
+        text:
+          de: "Auf der nächsten Seite geht es um den Schritt, der Hitler wohl am meisten ermutigte: das Münchner Abkommen. Du beurteilst, ob man ihn damals aufhalten konnte."
+          en: "The next page is about the step that probably encouraged Hitler most: the Munich Agreement. You judge whether he could have been stopped then."

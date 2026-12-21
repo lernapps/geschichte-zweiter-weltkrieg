@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Weg in den Krieg und Weltkrieg, en: The road to war and world war }
+summary:
+  de: Wie bereitete Hitler den Krieg vor, wie verlief er in Europa und im Pazifik – und hätte man ihn aufhalten können?
+  en: How did Hitler prepare for war, how did it go in Europe and in the Pacific, and could he have been stopped?
+pages: [recap, bis-1939]

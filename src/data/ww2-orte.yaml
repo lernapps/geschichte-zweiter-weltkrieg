@@ -1,0 +1,69 @@
+# Orte der Karte „Europa in Etappen“ (Plattkarte wie ww2-gebiete.yaml).
+- id: "koenigsberg"
+  name: { de: "Königsberg", en: "Königsberg" }
+  x: 617.4
+  y: 153.7
+- id: "danzig"
+  name: { de: "Danzig", en: "Danzig" }
+  x: 581.1
+  y: 163.8
+- id: "stettin"
+  name: { de: "Stettin", en: "Stettin" }
+  x: 500.8
+  y: 191.4
+- id: "breslau"
+  name: { de: "Breslau", en: "Breslau" }
+  x: 548.8
+  y: 258.1
+- id: "berlin"
+  name: { de: "Berlin", en: "Berlin" }
+  x: 478.2
+  y: 217.5
+- id: "lemberg"
+  name: { de: "Lemberg", en: "Lviv" }
+  x: 686.0
+  y: 294.3
+- id: "krakau"
+  name: { de: "Krakau", en: "Krakow" }
+  x: 605.6
+  y: 288.6
+- id: "prag"
+  name: { de: "Prag", en: "Prague" }
+  x: 497.8
+  y: 287.1
+- id: "dresden"
+  name: { de: "Dresden", en: "Dresden" }
+  x: 484.1
+  y: 259.6
+- id: "kiel"
+  name: { de: "Kiel", en: "Kiel" }
+  x: 413.6
+  y: 165.3
+- id: "warschau"
+  name: { de: "Warschau", en: "Warsaw" }
+  x: 627.2
+  y: 224.8
+- id: "muenchen"
+  name: { de: "München", en: "Munich" }
+  x: 443.0
+  y: 343.7
+- id: "paris"
+  name: { de: "Paris", en: "Paris" }
+  x: 261.7
+  y: 323.3
+- id: "london"
+  name: { de: "London", en: "London" }
+  x: 213.6
+  y: 246.5
+- id: "moskau"
+  name: { de: "Moskau", en: "Moscow" }
+  x: 952.6
+  y: 123.2
+- id: "wien"
+  name: { de: "Wien", en: "Vienna" }
+  x: 537.0
+  y: 342.2
+- id: "rom"
+  name: { de: "Rom", en: "Rome" }
+  x: 460.6
+  y: 524.9

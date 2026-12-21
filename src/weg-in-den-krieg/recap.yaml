@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Das brauchst du hier, en: What you need here }
+description:
+  de: Was du über die NS-Ideologie und die Pariser Friedensverträge schon wissen solltest.
+  en: What you should already know about Nazi ideology and the Paris peace treaties.
+recap: [geschichte/ns-ideologie, geschichte/neuordnung-europas-1919]
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? **Ich kann die Grundgedanken der NS-Ideologie erklären, zum Beispiel „Rassenlehre“, „Führerprinzip“ und „Volksgemeinschaft“.** Diese Wörter der Nationalsozialisten stehen hier in Anführungszeichen: Sie sind keine Tatsachen, sondern eine Ideologie, die Menschen in „Wertvolle“ und „Minderwertige“ einteilte. Zu ihr gehörte auch der Wunsch nach „Lebensraum im Osten“.
+
+        **Ich kann erklären, wie die Pariser Friedensverträge Europa neu ordneten und wozu der Völkerbund gegründet wurde.** Der Versailler Vertrag von 1919 begrenzte das deutsche Heer, entmilitarisierte das Rheinland und verbot den Zusammenschluss von Deutschland und Österreich. Der Völkerbund sollte den Frieden sichern.
+      en: |
+        Can you do this already? **I can explain the main ideas of Nazi ideology, for example "racial theory", the "Führer principle" and the "people's community".** These words of the Nazis are in quotation marks here: they are not facts but an ideology that sorted people into "valuable" and "inferior". It also included the wish for "living space in the East".
+
+        **I can explain how the Paris peace treaties reorganised Europe and why the League of Nations was founded.** The Treaty of Versailles of 1919 limited the German army, demilitarised the Rhineland and forbade Germany and Austria to unite. The League of Nations was meant to keep the peace.
+  - type: self-test
+    question:
+      de: Was verbot der Versailler Vertrag Deutschland?
+      en: What did the Treaty of Versailles forbid Germany?
+    options:
+      - text: { de: Ein großes Heer und den Zusammenschluss mit Österreich, en: A large army and union with Austria }
+        correct: true
+        info:
+          {
+            de: "Ja: Das Heer wurde klein gehalten, und Deutschland durfte sich nicht mit Österreich vereinen.",
+            en: "Yes: the army was kept small, and Germany was not allowed to unite with Austria.",
+          }
+      - text: { de: Handel mit anderen Staaten, en: Trade with other states }
+        correct: false
+        info: { de: "Der Handel war nicht verboten.", en: "Trade was not forbidden." }
+    right:
+      {
+        de: "Das sind die Regeln, die Hitler später Schritt für Schritt brach.",
+        en: "These are the rules Hitler later broke step by step.",
+      }
+    wrong:
+      {
+        de: "Lies den Absatz zum Versailler Vertrag noch einmal.",
+        en: "Read the paragraph on the Treaty of Versailles again.",
+      }
