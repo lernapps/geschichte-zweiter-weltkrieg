@@ -20,11 +20,11 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=erlass-einordnen`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
+- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=polen-aussage`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/vernichtungskrieg-und-kriegsende/vernichtungskrieg/?via=tutor#erlass-einordnen`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
+- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/vernichtungskrieg-und-kriegsende/vernichtungskrieg/?via=tutor#polen-aussage`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -57,6 +57,25 @@ On 22 June 1941 the German Reich invaded the Soviet Union, without a declaration
 
 - **War of annihilation**: A war that aims not only to defeat the enemy army but to kill, expel or starve large parts of the population. It broke the laws of war that protect civilians and prisoners.
 
+### A woman reports
+
+The German occupation of Poland began as early as autumn 1939. The city of Gdynia then belonged to the part of Poland that was annexed to the Reich. People had to leave their homes so that Germans could live there. One of those affected reports:
+
+> On October 17, 1939, at 8 a.m. I heard someone knocking at the door of my flat. […] I found there two German gendarmes, who roughly told me that in a few hours I had to be ready to travel with my children and everybody in the house. When I said that I had small children, that my husband was a prisoner of war, and that I could not get ready to travel in so short a time, the gendarmes answered that not only must I be ready, but that the flat must be swept, the plates and dishes washed and the keys left in the cupboards, so that the Germans who were to live in my house should have no trouble. […] Then they took us to the railway station, but only in the evening did they pack us into filthy goods trucks, the doors of which were then bolted and sealed. In these trucks, most of which were packed with forty people, we spent three days, without any possibility of getting out.
+>
+> – Mrs. J. K. of Gdynia (name abbreviated), Deposition in: The Black Book of Poland, 1939
+
+Source card for the deposition from Gdynia:
+- Question | Answer
+- What? | A woman's deposition about her expulsion
+- Who? | Mrs. J. K. of Gdynia, a Polish woman; the name is abbreviated
+- When? | Written down after 17 October 1939, printed 1942
+- For whom? | For readers abroad
+- Why? | The Polish government in exile collected depositions to inform the world about the German occupation. This is also advocacy for its cause.
+- Remains or tradition? | Tradition: a deposition recorded for others; it has not been independently checked
+
+- Exercise `polen-aussage` (below)
+
 ### A decree as a source
 
 > Also all other attacks by enemy civilians against the Wehrmacht, its members and its followers are to be fought down by the troops on the spot with the most extreme means, up to the destruction of the attacker.
@@ -83,6 +102,18 @@ Further orders followed, for example the order to shoot captured political overs
 - Exercise `krieg-wie-jeder` (below)
 
 - Exercise `vom-plan-zur-folge` (below)
+
+### Exercise polen-aussage
+
+- Task: How should the deposition from Gdynia be classified as a source?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ It shows how one affected person experienced the expulsion. Because it was collected for a book of the government in exile, one should compare it with other sources. – Good source criticism takes the deposition seriously and at the same time asks about purpose and transmission.
+  - ✗ It is worthless because it comes from one side of the war's opponents. – Statements by one side are also sources. They show its view.
+  - ✗ It proves that all people in the east were treated in exactly this way. – A single report says nothing about all.
+- Solution: It shows how one affected person experienced the expulsion. Because it was collected for a book of the government in exile, one should compare it with other sources.
+- Explanation: A deposition shows an experience. That many Poles were expelled in this way is shown by other sources.
+- Link: [../?via=tutor#polen-aussage](../?via=tutor#polen-aussage)
 
 ### Exercise erlass-einordnen
 

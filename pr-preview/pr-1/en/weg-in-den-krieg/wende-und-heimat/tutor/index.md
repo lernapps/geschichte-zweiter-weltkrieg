@@ -57,15 +57,49 @@ In December 1941 Japan attacked the naval base of Pearl Harbor, and four days la
 
 - Exercise `wendegruende` (below)
 
+How did a soldier experience the winter on the Volga? A letter after Christmas 1942:
+
+> Unfortunately it was not a lovely Christmas that I have to tell you about, but we were quite cosily warm. Our position lies right on the Volga. We got hold of rum, it was a bit thin but tasted excellent. […] Four times now I have celebrated Christmas in the war, but this time it was the saddest festival. It all has to be made up when the war is over, and hopefully we can celebrate next Christmas at home.
+>
+> – A German soldier in the Stalingrad pocket (name unknown), Letter after Christmas 1942, in: Letzte Briefe aus Stalingrad, 1942
+
+Source card for the Stalingrad letter:
+- Question | Answer
+- What? | Part of a letter from the Stalingrad pocket
+- Who? | A German soldier whose name is not known
+- When? | After Christmas 1942
+- For whom? | For his family at home
+- Why? | He wanted to report and to calm his family.
+- Remains or tradition? | Remains, but with reservations: the letters were confiscated, address and sender removed. The collection "Last letters from Stalingrad" was selected and edited by editors, and its authenticity is disputed.
+
 - **Allies**: The opponents of the German Reich in the Second World War, above all Britain, the Soviet Union and the USA.
 
 **The war came home.** British aircraft had bombed German cities since 1940, from 1942 massively and with American help, to hit industry and wear people down. In July 1943 a firestorm destroyed large parts of Hamburg. Dresden was attacked in February 1945; the city's commission of historians estimated in 2010 that about 18,000 to 25,000 people died there. In all, an estimated 350,000 to 600,000 people died in the bombing war in Germany. Before that the German air force had itself bombed cities, among them Warsaw, Rotterdam, Coventry and London.
+
+A woman from Hamburg wrote to her children about a raid in the summer of 1943:
+
+> In the night from Tuesday to Wednesday there was another very heavy "terror raid", it seemed to me even much more terrible than the one on Saturday. […] The light went out at once, and we sat first in the dark, then by a flickering little light, all with wet cloths around nose and mouth, and the din was such, the impacts so incessant, that the whole house shook and mortar trickled down and windowpanes rattled. […] I have never felt such real fear of death, such nearness of death.
+>
+> – Mathilde Wolff-Mönckeberg, Letter to her children, in: Briefe, die sie nicht erreichten, 1943
+
+Source card for the letter from Hamburg:
+- Question | Answer
+- What? | Part of a letter
+- Who? | Mathilde Wolff-Mönckeberg, a woman from Hamburg
+- When? | Summer 1943, probably after the firestorm of July
+- For whom? | For her grown-up children; the letter was never sent
+- Why? | She recorded what she had experienced. "Terror raid" is her word, not ours.
+- Remains or tradition? | Remains: a personal witness from the time
 
 **Remember: Numbers**
 
 All numbers are estimates by researchers and depend on whom one counts; overviews are given by LeMO of the German Historical Museum and the Federal Agency for Civic Education. Source for Dresden: final report of the commission of historians on the number of victims of the air raids on Dresden, 2010.
 
 ### Practice
+
+- Exercise `stalingrad-brief-einordnen` (below)
+
+- Exercise `hamburg-brief` (below)
 
 - Exercise `wendepunkte` (below)
 
@@ -85,6 +119,30 @@ All numbers are estimates by researchers and depend on whom one counts; overview
 - Solution: The entry of the USA after Pearl Harbor; The war on several fronts at once; The defeat of the army at Stalingrad
 - Explanation: Stalingrad alone did not decide the war. Several reasons worked together.
 - Link: [../?via=tutor#wendegruende](../?via=tutor#wendegruende)
+
+### Exercise stalingrad-brief-einordnen
+
+- Task: What can you safely conclude from the Stalingrad letter and what not?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ How a soldier in the pocket wrote when he wanted to calm his family. Whether the collection is unchanged remains open because of the editing. – Source criticism asks about author, the path of transmission and purpose.
+  - ✗ What the situation in Stalingrad was really like, because a letter from the pocket cannot be wrong. – A letter shows only the view and purpose of the writer, and he wanted to calm.
+  - ✗ That all soldiers in Stalingrad were warm and well supplied at Christmas. – A single letter says nothing about all.
+- Solution: How a soldier in the pocket wrote when he wanted to calm his family. Whether the collection is unchanged remains open because of the editing.
+- Explanation: The card line "Remains or tradition?" notes the reservation: the letters were selected by editors, and the authenticity of the collection is disputed.
+- Link: [../?via=tutor#stalingrad-brief-einordnen](../?via=tutor#stalingrad-brief-einordnen)
+
+### Exercise hamburg-brief
+
+- Task: What does the letter from Hamburg show about the bombing war?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ How one person experienced a raid: fear, darkness and a house that shook. – It is a personal witness.
+  - ✗ How many people Hamburg lost in all in 1943. – The letter names no numbers.
+  - ✗ Which districts the aircraft hit and why. – The letter says nothing about that.
+- Solution: How one person experienced a raid: fear, darkness and a house that shook.
+- Explanation: A witness shows experience, not statistics. Both together give a more exact picture.
+- Link: [../?via=tutor#hamburg-brief](../?via=tutor#hamburg-brief)
 
 ### Exercise wendepunkte
 

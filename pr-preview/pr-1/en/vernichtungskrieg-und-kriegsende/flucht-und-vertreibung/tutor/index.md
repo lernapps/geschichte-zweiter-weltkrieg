@@ -20,11 +20,11 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=fluchtgruende`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
+- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=lyck-bericht`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/?via=tutor#fluchtgruende`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
+- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/?via=tutor#lyck-bericht`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -55,6 +55,25 @@ After this page you can explain why millions of Germans had to flee or were expe
 
 Interactive: Map of central Europe with routes of flight. Winter 1944/45: flight from East Prussia across the Baltic and overland to the west, and from Silesia towards Saxony and Lower Saxony. After 1945: expulsion from Czechoslovakia to Bavaria and the resettlement of Poles from eastern Poland to Silesia.
 
+### A report of the flight
+
+The Volkssturm was the last call-up of the Nazi state: men and boys without training had to fight. In January 1945 the town of Lyck in East Prussia was evacuated. A young person reports on the flight across the Frisches Haff, a lagoon that was frozen in winter:
+
+> On the 21. January 1945 Lyck had to be evacuated. My mother, my sister and I took a sad farewell from my father, who had been called up to the Volkssturm, and also from my grandparents. […] We reached the shore of the Frisches Haff, took a breathing space of a few minutes and then proceeded on our march to the Nehrung on the other side. The ice was breaking and at some places we had to drag ourselves with pains through water 25 centimetres deep. We continually tried the surface with sticks.
+>
+> – M. M. from Lyck, East Prussia (anonymous report), Report no. 20, in: The Expulsion of the German Population from the Territories East of the Oder-Neisse-Line, 1945
+
+Source card for the report from Lyck:
+- Question | Answer
+- What? | A report on the flight across the ice
+- Who? | A person from Lyck, probably a school-leaver; the name is abbreviated
+- When? | Experienced in January 1945, written down in 1951
+- For whom? | For an official documentation of the expulsion
+- Why? | The federal ministry for expellees collected reports to document the expulsion. Six years lie between the experience and the report.
+- Remains or tradition? | Tradition: a later memory deliberately recorded for posterity
+
+- Exercise `lyck-bericht` (below)
+
 ### Reasons and numbers
 
 **The flight in winter 1944/45** had reasons: the Red Army, the army of the Soviet Union, was advancing, and people knew the violence of the German occupation in the east. They feared revenge, and many Soviet soldiers did commit violence, also against civilians. The Nazi leadership had many places evacuated only late. Treks, long columns of people with horse carts, moved in severe cold, thousands died.
@@ -80,6 +99,18 @@ Picture: Black-and-white photo: politicians and military men sit at a large roun
 The Basic Law of 1949 came out of the experience of war, persecution and flight. Article 1 begins: "Human dignity shall be inviolable." Article 3 forbids disadvantaging people because of their origin, their faith or their views. Places such as the Museum Berlin-Karlshorst, where the surrender was signed in 1945, recall the end of the war.
 
 - Exercise `gegenwart` (below)
+
+### Exercise lyck-bericht
+
+- Task: What does the report from Lyck show, and what does it not show?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ It shows how one family experienced the flight. It was written down six years later and collected for a documentation. – The card names the time and purpose.
+  - ✗ It shows that the flight led across the ice for all refugees. – There were many routes, the map shows several.
+  - ✗ It proves that the refugees themselves were to blame for the war. – The report says nothing about that.
+- Solution: It shows how one family experienced the flight. It was written down six years later and collected for a documentation.
+- Explanation: A report shows an experience. The reasons on this page explain the causes of the flight.
+- Link: [../?via=tutor#lyck-bericht](../?via=tutor#lyck-bericht)
 
 ### Exercise fluchtgruende
 

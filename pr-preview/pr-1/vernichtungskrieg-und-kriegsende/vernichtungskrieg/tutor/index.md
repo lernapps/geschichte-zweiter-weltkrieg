@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=erlass-einordnen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=polen-aussage`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/vernichtungskrieg-und-kriegsende/vernichtungskrieg/?via=tutor#erlass-einordnen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/vernichtungskrieg-und-kriegsende/vernichtungskrieg/?via=tutor#polen-aussage`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -57,6 +57,25 @@ Am 22. Juni 1941 überfiel das Deutsche Reich die Sowjetunion, ohne Kriegserklä
 
 - **Vernichtungskrieg**: Ein Krieg, der nicht nur das Heer des Gegners besiegen will, sondern große Teile der Bevölkerung töten, vertreiben oder verhungern lassen will. Er verletzte das Kriegsrecht, das Zivilisten und Gefangene schützt.
 
+### Eine Frau berichtet
+
+Die deutsche Besatzung in Polen begann schon im Herbst 1939. Die Stadt Gdynia gehörte danach zu dem Teil Polens, der dem Reich eingegliedert wurde. Menschen mussten ihre Wohnungen verlassen, damit Deutsche dort wohnen konnten. Eine Betroffene berichtet:
+
+> Am 17. Oktober 1939 hörte ich um 8 Uhr morgens jemanden an die Tür meiner Wohnung klopfen. […] Ich fand dort zwei deutsche Gendarmen, die mir barsch sagten, ich müsse in wenigen Stunden mit meinen Kindern und allen im Haus reisefertig sein. Als ich sagte, dass ich kleine Kinder habe, dass mein Mann Kriegsgefangener sei und dass ich in so kurzer Zeit nicht reisefertig sein könne, antworteten die Gendarmen, ich müsse nicht nur bereit sein, sondern die Wohnung müsse gefegt, das Geschirr gespült und die Schlüssel in den Schränken gelassen werden, damit die Deutschen, die in meinem Haus wohnen sollten, keine Mühe hätten. […] Dann brachten sie uns zum Bahnhof, aber erst am Abend pferchten sie uns in schmutzige Güterwagen, deren Türen dann verriegelt und versiegelt wurden. In diesen Wagen, von denen die meisten mit vierzig Menschen gefüllt waren, verbrachten wir drei Tage, ohne jede Möglichkeit hinauszukommen.
+>
+> – Frau J. K. aus Gdynia (Name abgekürzt), Aussage in: The Black Book of Poland, 1939
+
+Quellenkärtchen zur Aussage aus Gdynia:
+- Frage | Antwort
+- Was? | Die Aussage einer Frau über ihre Vertreibung
+- Wer? | Frau J. K. aus Gdynia, eine Polin; der Name ist abgekürzt
+- Wann? | Aufgeschrieben nach dem 17. Oktober 1939, gedruckt 1942
+- Für wen? | Für Leserinnen und Leser im Ausland
+- Warum? | Die polnische Exilregierung sammelte Aussagen, um die Welt über die deutsche Besatzung zu informieren. Das ist auch Werbung für ihre Sache.
+- Überrest oder Tradition? | Tradition: eine Aussage, die für andere festgehalten wurde; unabhängig geprüft ist sie nicht
+
+- Aufgabe `polen-aussage` (unten)
+
 ### Ein Erlass als Quelle
 
 > Auch alle anderen Angriffe feindlicher Zivilpersonen gegen die Wehrmacht, ihre Angehörigen und das Gefolge sind von der Truppe auf der Stelle mit den äußersten Mitteln bis zur Vernichtung des Angreifers niederzukämpfen.
@@ -83,6 +102,18 @@ Weitere Befehle folgten, etwa der Befehl, gefangene politische Aufseher (Kommiss
 - Aufgabe `krieg-wie-jeder` (unten)
 
 - Aufgabe `vom-plan-zur-folge` (unten)
+
+### Aufgabe polen-aussage
+
+- Aufgabe: Wie ist die Aussage aus Gdynia als Quelle einzuordnen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Sie zeigt, wie eine Betroffene die Vertreibung erlebte. Weil sie für ein Buch der Exilregierung gesammelt wurde, sollte man sie mit anderen Quellen vergleichen. – Gute Quellenkritik nimmt die Aussage ernst und fragt zugleich nach Zweck und Überlieferung.
+  - ✗ Sie ist wertlos, weil sie von einer Seite der Kriegsgegner stammt. – Auch Aussagen einer Seite sind Quellen. Sie zeigen ihre Sicht.
+  - ✗ Sie beweist, dass alle Menschen im Osten genau so behandelt wurden. – Ein einzelner Bericht sagt nichts über alle.
+- Lösung: Sie zeigt, wie eine Betroffene die Vertreibung erlebte. Weil sie für ein Buch der Exilregierung gesammelt wurde, sollte man sie mit anderen Quellen vergleichen.
+- Erklärung: Eine Aussage zeigt ein Erleben. Dass viele Polen so vertrieben wurden, belegen andere Quellen.
+- Link: [../?via=tutor#polen-aussage](../?via=tutor#polen-aussage)
 
 ### Aufgabe erlass-einordnen
 

@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=fluchtgruende`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=lyck-bericht`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/?via=tutor#fluchtgruende`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/?via=tutor#lyck-bericht`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -55,6 +55,25 @@ Nach dieser Seite kannst du erklären, warum Millionen Deutsche fliehen mussten 
 
 Interaktiv: Karte von Mitteleuropa mit Fluchtwegen. Winter 1944/45: Flucht aus Ostpreußen über die Ostsee und über Land nach Westen sowie aus Schlesien nach Sachsen und Niedersachsen. Nach 1945: dazu die Vertreibung aus der Tschechoslowakei nach Bayern und die Umsiedlung von Polen aus Ostpolen nach Schlesien.
 
+### Ein Bericht von der Flucht
+
+Der Volkssturm war das letzte Aufgebot des NS-Staates: Männer und Jungen ohne Ausbildung mussten kämpfen. Im Januar 1945 wurde die Stadt Lyck in Ostpreußen geräumt. Eine Jugendliche oder ein Jugendlicher berichtet von der Flucht über das Frische Haff, eine Meeresbucht, die im Winter zugefroren war:
+
+> Am 21. Januar 1945 musste Lyck geräumt werden. Meine Mutter, meine Schwester und ich nahmen traurig Abschied von meinem Vater, der zum Volkssturm einberufen worden war, und auch von meinen Großeltern. […] Wir erreichten das Ufer des Frischen Haffs, verschnauften einige Minuten und marschierten dann weiter zur Nehrung auf der anderen Seite. Das Eis brach, und an manchen Stellen mussten wir uns mühsam durch 25 Zentimeter tiefes Wasser schleppen. Wir prüften die Eisfläche ständig mit Stöcken.
+>
+> – M. M. aus Lyck, Ostpreußen (anonymer Bericht), Bericht Nr. 20, in: The Expulsion of the German Population from the Territories East of the Oder-Neisse-Line, 1945
+
+Quellenkärtchen zum Bericht aus Lyck:
+- Frage | Antwort
+- Was? | Ein Bericht über die Flucht über das Eis
+- Wer? | Eine Person aus Lyck, wohl eine Abiturientin oder ein Abiturient; der Name ist abgekürzt
+- Wann? | Erlebt im Januar 1945, aufgeschrieben 1951
+- Für wen? | Für eine staatliche Dokumentation der Vertreibung
+- Warum? | Das Bundesvertriebenenministerium sammelte Berichte, um die Vertreibung zu dokumentieren. Zwischen Erlebnis und Bericht liegen sechs Jahre.
+- Überrest oder Tradition? | Tradition: eine spätere Erinnerung, absichtlich für die Nachwelt festgehalten
+
+- Aufgabe `lyck-bericht` (unten)
+
 ### Gründe und Zahlen
 
 **Die Flucht im Winter 1944/45** hatte Gründe: Die Rote Armee, das Heer der Sowjetunion, rückte vor, und die Menschen kannten die Gewalt der deutschen Besatzung im Osten. Sie fürchteten Rache, und viele sowjetische Soldaten verübten tatsächlich Gewalt, auch an Zivilisten. Die NS-Führung ließ viele Orte erst spät räumen. Trecks, das sind lange Züge von Menschen mit Pferdewagen, zogen bei strenger Kälte, Tausende starben.
@@ -80,6 +99,18 @@ Bild: Schwarzweißfoto: Politiker und Militärs sitzen an einem großen runden T
 Aus der Erfahrung von Krieg, Verfolgung und Flucht entstand das Grundgesetz von 1949. Artikel 1 beginnt: „Die Würde des Menschen ist unantastbar.“ Artikel 3 verbietet, Menschen wegen ihrer Herkunft, ihres Glaubens oder ihrer Anschauungen zu benachteiligen. Orte wie das Museum Berlin-Karlshorst, in dem 1945 die Kapitulation unterzeichnet wurde, erinnern an das Kriegsende.
 
 - Aufgabe `gegenwart` (unten)
+
+### Aufgabe lyck-bericht
+
+- Aufgabe: Was zeigt der Bericht aus Lyck, und was zeigt er nicht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Er zeigt, wie eine Familie die Flucht erlebte. Er ist sechs Jahre später aufgeschrieben und für eine Dokumentation gesammelt worden. – Das Kärtchen nennt Zeitpunkt und Zweck.
+  - ✗ Er zeigt, dass die Flucht für alle Flüchtlinge über das Eis führte. – Es gab viele Wege, die Karte zeigt mehrere.
+  - ✗ Er beweist, dass die Flüchtlinge selbst die Schuld am Krieg trugen. – Der Bericht sagt darüber nichts.
+- Lösung: Er zeigt, wie eine Familie die Flucht erlebte. Er ist sechs Jahre später aufgeschrieben und für eine Dokumentation gesammelt worden.
+- Erklärung: Ein Bericht zeigt ein Erleben. Die Ursachen der Flucht erklären die Gründe auf dieser Seite.
+- Link: [../?via=tutor#lyck-bericht](../?via=tutor#lyck-bericht)
 
 ### Aufgabe fluchtgruende
 

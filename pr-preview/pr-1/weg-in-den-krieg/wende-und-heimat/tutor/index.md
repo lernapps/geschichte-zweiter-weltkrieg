@@ -57,15 +57,49 @@ Im Dezember 1941 griff Japan den Flottenstützpunkt Pearl Harbor an, vier Tage s
 
 - Aufgabe `wendegruende` (unten)
 
+Wie erlebte ein Soldat den Winter an der Wolga? Ein Brief nach Weihnachten 1942:
+
+> Leider war es kein schönes Weihnachtsfest, von dem ich Dir berichten muß, aber wir hatten es recht gemütlich warm. Unsere Stellung liegt direkt an der Wolga. Wir haben Rum erwischt, er war etwas dünn, hat aber vortrefflich geschmeckt. […] Viermal habe ich jetzt schon Weihnachten im Kriege gefeiert, aber dieses Mal war es das traurigste Fest. Das muß alles nachgeholt werden, wenn der Krieg aus ist, und hoffentlich können wir das nächste Jahr Weihnachten zu Hause feiern.
+>
+> – Ein deutscher Soldat im Kessel von Stalingrad (Name unbekannt), Brief nach Weihnachten 1942, in: Letzte Briefe aus Stalingrad, 1942
+
+Quellenkärtchen zum Stalingrad-Brief:
+- Frage | Antwort
+- Was? | Ein Teil eines Briefes aus dem Kessel von Stalingrad
+- Wer? | Ein deutscher Soldat, den Namen kennt man nicht
+- Wann? | Nach Weihnachten 1942
+- Für wen? | Für seine Familie zu Hause
+- Warum? | Er wollte berichten und die Seinen beruhigen.
+- Überrest oder Tradition? | Überrest, aber mit Vorbehalt: Die Briefe wurden beschlagnahmt, Anschrift und Absender entfernt. Die Sammlung „Letzte Briefe aus Stalingrad“ wurde von Herausgebern ausgewählt und bearbeitet, ihre Echtheit ist umstritten.
+
 - **Alliierte**: Die Gegner des Deutschen Reichs im Zweiten Weltkrieg, vor allem Großbritannien, die Sowjetunion und die USA.
 
 **Der Krieg kam nach Hause.** Britische Flugzeuge bombten schon seit 1940 deutsche Städte, ab 1942 mit amerikanischer Hilfe massiv, um die Industrie zu treffen und die Menschen zu zermürben. Im Juli 1943 zerstörte der Feuersturm große Teile Hamburgs. Dresden wurde im Februar 1945 angegriffen; die Historikerkommission der Stadt schätzte 2010, dass dabei etwa 18 000 bis 25 000 Menschen starben. Insgesamt starben im Bombenkrieg in Deutschland nach Schätzungen der Forschung etwa 350 000 bis 600 000 Menschen. Zuvor hatte die deutsche Luftwaffe selbst Städte bombardiert, darunter Warschau, Rotterdam, Coventry und London.
+
+Eine Hamburgerin schrieb ihren Kindern über einen Angriff im Sommer 1943:
+
+> In der Nacht vom Dienstag auf Mittwoch war nämlich wieder ein ganz schwerer Terrorangriff, mir schien er noch viel fürchterlicher als der am Sonnabend. […] Das Licht ging sofort aus, und wir saßen erst im Dunkeln, dann bei einem flackernden Lichtchen, alle mit nassen Tüchern um Nase und Mund, und das Getöse war derartig, die Einschläge so unausgesetzt, daß das ganze Haus wackelte und Mörtel herunterrieselte und Scheiben klirrten. […] Ich habe noch nie solche richtige Todesangst empfunden, solche Todesnähe.
+>
+> – Mathilde Wolff-Mönckeberg, Brief an ihre Kinder, in: Briefe, die sie nicht erreichten, 1943
+
+Quellenkärtchen zum Brief aus Hamburg:
+- Frage | Antwort
+- Was? | Ein Teil eines Briefes
+- Wer? | Mathilde Wolff-Mönckeberg, eine Hamburgerin
+- Wann? | Sommer 1943, vermutlich nach dem Feuersturm vom Juli
+- Für wen? | Für ihre erwachsenen Kinder; der Brief wurde nie abgeschickt
+- Warum? | Sie hielt fest, was sie erlebt hatte. „Terrorangriff“ ist ihr Wort, nicht unseres.
+- Überrest oder Tradition? | Überrest: ein persönliches Zeugnis aus der Zeit
 
 **Merke: Zahlen**
 
 Alle Zahlen sind Schätzungen der Forschung und hängen davon ab, wen man zählt; Überblicke bieten das Lebendige Museum Online (LeMO) des Deutschen Historischen Museums und die Bundeszentrale für politische Bildung. Quelle für Dresden: Abschlussbericht der Historikerkommission zur Zahl der Opfer der Luftangriffe auf Dresden, 2010.
 
 ### Übung
+
+- Aufgabe `stalingrad-brief-einordnen` (unten)
+
+- Aufgabe `hamburg-brief` (unten)
 
 - Aufgabe `wendepunkte` (unten)
 
@@ -85,6 +119,30 @@ Alle Zahlen sind Schätzungen der Forschung und hängen davon ab, wen man zählt
 - Lösung: Der Kriegseintritt der USA nach Pearl Harbor; Der Krieg an mehreren Fronten zugleich; Die Niederlage der Armee in Stalingrad
 - Erklärung: Stalingrad allein entschied den Krieg nicht. Mehrere Gründe wirkten zusammen.
 - Link: [../?via=tutor#wendegruende](../?via=tutor#wendegruende)
+
+### Aufgabe stalingrad-brief-einordnen
+
+- Aufgabe: Was kann man aus dem Stalingrad-Brief sicher ableiten und was nicht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Wie ein Soldat im Kessel schrieb, wenn er die Familie beruhigen wollte. Ob die Sammlung unverändert ist, bleibt wegen der Bearbeitung offen. – Quellenkritik fragt nach Urheber, Weg der Überlieferung und Absicht.
+  - ✗ Wie die Lage in Stalingrad wirklich war, denn ein Brief aus dem Kessel kann nicht irren. – Ein Brief zeigt nur die Sicht und Absicht des Schreibenden, und dieser wollte beruhigen.
+  - ✗ Dass alle Soldaten in Stalingrad zu Weihnachten warm und gut versorgt waren. – Ein einzelner Brief sagt nichts über alle.
+- Lösung: Wie ein Soldat im Kessel schrieb, wenn er die Familie beruhigen wollte. Ob die Sammlung unverändert ist, bleibt wegen der Bearbeitung offen.
+- Erklärung: Die Kärtchenzeile „Überrest oder Tradition?“ hält den Vorbehalt fest: Die Auswahl der Briefe ist von Herausgebern gemacht, die Echtheit der Sammlung ist umstritten.
+- Link: [../?via=tutor#stalingrad-brief-einordnen](../?via=tutor#stalingrad-brief-einordnen)
+
+### Aufgabe hamburg-brief
+
+- Aufgabe: Was zeigt der Brief aus Hamburg über den Bombenkrieg?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Wie ein Mensch einen Angriff erlebte: Angst, Dunkelheit und ein Haus, das wackelte. – Es ist ein persönliches Zeugnis.
+  - ✗ Wie viele Menschen Hamburg 1943 insgesamt verloren hat. – Der Brief nennt keine Zahlen.
+  - ✗ Welche Stadtteile die Flugzeuge trafen und warum. – Darüber sagt der Brief nichts.
+- Lösung: Wie ein Mensch einen Angriff erlebte: Angst, Dunkelheit und ein Haus, das wackelte.
+- Erklärung: Ein Zeugnis zeigt Erleben, keine Statistik. Beides zusammen gibt ein genaueres Bild.
+- Link: [../?via=tutor#hamburg-brief](../?via=tutor#hamburg-brief)
 
 ### Aufgabe wendepunkte
 
