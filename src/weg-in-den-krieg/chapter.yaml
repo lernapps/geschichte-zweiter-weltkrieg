@@ -4,3 +4,20 @@ summary:
   de: Wie bereitete Hitler den Krieg vor, wie verlief er in Europa und im Pazifik – und hätte man ihn aufhalten können?
   en: How did Hitler prepare for war, how did it go in Europe and in the Pacific, and could he have been stopped?
 pages: [recap, bis-1939, muenchen, krieg-in-europa, wende-und-heimat, pazifik]
+selfAssessment:
+  pages:
+    - exercises:
+        - /weg-in-den-krieg/bis-1939/#schritte-ordnen
+        - /weg-in-den-krieg/bis-1939/#schritt-und-vertragsbruch
+    - exercises:
+        - /weg-in-den-krieg/muenchen/#sichten-zuordnen
+        - /weg-in-den-krieg/muenchen/#muenchen-ordnen
+    - exercises:
+        - /weg-in-den-krieg/krieg-in-europa/#kriegsverlauf-ordnen
+        - /weg-in-den-krieg/krieg-in-europa/#stellung-1942
+    - exercises:
+        - /weg-in-den-krieg/wende-und-heimat/#wendegruende
+        - /weg-in-den-krieg/wende-und-heimat/#wendepunkte
+    - exercises:
+        - /weg-in-den-krieg/pazifik/#weg-zum-weltkrieg
+        - /weg-in-den-krieg/pazifik/#jahre-china

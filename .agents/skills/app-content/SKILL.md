@@ -35,6 +35,8 @@ Eine Seite: Abschnitte `einstieg` (Ziel, Karte oder Quelle), `quelle` oder `erkl
 
 ## Figures
 
+Bilder liegen in `src/images/`, ihr Nachweis (Urheber, Lizenz, Quelle) steht im `figure`-Block. Fehlt ein freies Original, beschreibt der Text das Werk und nennt, wo man es sieht (so beim Foto des Münchner Abkommens).
+
 - `ZeitstrahlAnzeige` (G-01, Kopie aus `vorgaben`, mit `zs-name-rechts`) und `KarteAnzeige` (G-02). Beide nur Anzeige. Gebiete der Karte in `src/data/ww2-gebiete.yaml` (Längen- und Breitengrad in Plattkarte, x = (Länge + 11) · 19,6, y = (60 − Breite) · 29), Grundkarte `src/data/europa-grundkarte.yaml`.
 - Muster der Karte: 1 Deutsches Reich und Annexionen, 2 besetzt, 3 Verbündete, 4 sowjetisch besetzt 1939, 5 Fluchtwege (Band, `meer: true`).
 - Originalbilder aus `nachweis.yaml` der Bilder-Session mit `source`, `author`, `licence`. Keine Fotos von Toten, Gewalt oder erniedrigten Menschen.
@@ -48,7 +50,9 @@ Zeugnisse nur im Wortlaut aus veröffentlichten Quellen mit Nachweis; sonst Besc
 1. Seite als YAML im Kapitelordner anlegen, in `pages` von `chapter.yaml` eintragen.
 2. Kompetenz aus der Lernlandkarte, `competencies` setzen.
 3. Karte: Gebiet in `ww2-gebiete.yaml`, Stand in `staende` der Seite.
-4. Deutsch und Englisch, Übungen nach den Mustern, `npx --no -- lernapps check`, Commit.
+4. Deutsch und Englisch, Übungen nach den Mustern.
+5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (nur Übungen, die ohne die Seite verständlich sind, also keine Karte im Text der Frage).
+6. `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 

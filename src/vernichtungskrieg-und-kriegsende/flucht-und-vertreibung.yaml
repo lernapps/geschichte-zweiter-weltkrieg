@@ -150,8 +150,8 @@ blocks:
       - type: matching
         id: weg-und-ort
         text:
-          de: "Welche Karte-Beschriftung beschreibt welchen Weg?"
-          en: "Which label on the map describes which route?"
+          de: "Welche Beschreibung gehört zu welchem Weg der Flucht oder Vertreibung?"
+          en: "Which description belongs to which route of flight or expulsion?"
         pairs:
           - left: { de: "Flucht über die Ostsee", en: "Flight across the Baltic Sea" }
             right:
