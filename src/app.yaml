@@ -6,8 +6,27 @@ title:
   en: The Second World War
 intro:
   de: |
-    Vom Münchner Abkommen bis zu Flucht und Vertreibung: Du liest Karten und Quellen und urteilst selbst. Hätte man Hitler aufhalten können? War der 8. Mai 1945 Niederlage oder Befreiung? Der Mord an den Jüdinnen und Juden Europas hat eine eigene App („Der Holocaust“). Das zweite Kapitel handelt von Gewalt und Mord im Krieg.
+    Vom Münchner Abkommen bis zu Flucht und Vertreibung: Du liest Karten und Quellen und urteilst selbst. Hätte man Hitler aufhalten können? War der 8. Mai 1945 Niederlage oder Befreiung? Der Mord an den Jüdinnen und Juden Europas hat eine eigene App ([„Ausgrenzung, Verfolgung und Holocaust“](https://lernapps.net/geschichte-holocaust/)). Das zweite Kapitel handelt von Gewalt und Mord im Krieg.
   en: |
-    From the Munich Agreement to flight and expulsion: you read maps and sources and make up your own mind. Could Hitler have been stopped? Was 8 May 1945 a defeat or a liberation? The murder of the Jews of Europe has an app of its own ("The Holocaust"). The second chapter is about violence and killing in the war.
+    From the Munich Agreement to flight and expulsion: you read maps and sources and make up your own mind. Could Hitler have been stopped? Was 8 May 1945 a defeat or a liberation? The murder of the Jews of Europe has an app of its own ([“Ausgrenzung, Verfolgung und Holocaust”](https://lernapps.net/geschichte-holocaust/)). The second chapter is about violence and killing in the war.
 languages: [de, en]
 chapters: [weg-in-den-krieg, vernichtungskrieg-und-kriegsende]
+sources:
+  - title:
+      de: "Avalon Project (Yale Law School): Dokumente zum Zweiten Weltkrieg"
+      en: "Avalon Project (Yale Law School): documents on the Second World War"
+    url: https://avalon.law.yale.edu/subject_menus/wwii.asp
+  - title: { de: Stenographische Berichte des Reichstags, en: Stenographic reports of the Reichstag }
+    url: https://www.reichstagsprotokolle.de/
+  - title:
+      {
+        de: "Aus Politik und Zeitgeschichte 1957/27: Erlass Barbarossa",
+        en: "Aus Politik und Zeitgeschichte 1957/27: Barbarossa decree",
+      }
+    url: https://www.bpb.de/system/files/apuz_files/1957-27/APuZ_1957_27.pdf
+  - title:
+      {
+        de: "Lebendiges Museum Online (Deutsches Historisches Museum)",
+        en: "Lebendiges Museum Online (German Historical Museum)",
+      }
+    url: https://www.dhm.de/lemo/

@@ -16,11 +16,11 @@ blocks:
           de: |
             Nach dieser Seite kannst du den Verlauf des Krieges bis 1942 in groben Zügen beschreiben und auf der Karte zeigen. Du baust auf dem Weg in den Krieg von der Seite davor auf.
 
-            Am 1. September 1939 überfiel das Deutsche Reich Polen. Hitler erklärte dem Reichstag den Angriff so:
+            Am 1. September 1939 überfiel das Deutsche Reich Polen. Hitler erklärte dem Reichstag, dem Parlament des Reichs, den Angriff so:
           en: |
             After this page you can describe the course of the war until 1942 in broad outline and show it on the map. You build on the road to war from the page before.
 
-            On 1 September 1939 the German Reich invaded Poland. Hitler explained the attack to the Reichstag like this:
+            On 1 September 1939 the German Reich invaded Poland. Hitler explained the attack to the Reichstag, the parliament of the Reich, like this:
       - type: quote
         text:
           de: "Polen hat nun heute nacht zum erstenmal auf unserem eigenen Territorium auch durch reguläre Soldaten geschossen. Seit 5 Uhr 45 wird jetzt zurückgeschossen!"
@@ -56,8 +56,8 @@ blocks:
               }
           - - { de: "Warum?", en: "Why?" }
             - {
-                de: "Der Angriff sollte wie Verteidigung aussehen. Die Behauptung ist falsch: Der angebliche polnische Angriff, zum Beispiel auf den Sender Gleiwitz, war von der SS inszeniert.",
-                en: "The attack was meant to look like defence. The claim is false: the supposed Polish attack, for example on the Gleiwitz radio station, was staged by the SS.",
+                de: "Der Angriff sollte wie Verteidigung aussehen. Die Behauptung ist falsch: Der angebliche polnische Angriff, zum Beispiel auf den Sender Gleiwitz, war von der SS inszeniert. Die SS (Schutzstaffel) war die Terrororganisation des NS-Staates.",
+                en: "The attack was meant to look like defence. The claim is false: the supposed Polish attack, for example on the Gleiwitz radio station, was staged by the SS. The SS (Schutzstaffel) was the terror organisation of the Nazi state.",
               }
           - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
             - {
@@ -71,9 +71,9 @@ blocks:
       - type: text
         text:
           de: |
-            Der Krieg begann mit **„Blitzkrieg“**, so nannten die Nationalsozialisten ihre Taktik schneller Vorstöße mit Panzern und Flugzeugen. Polen wurde im Herbst 1939 besiegt und zwischen dem Reich und der Sowjetunion geteilt. Großbritannien und Frankreich erklärten dem Reich zwei Tage nach dem Überfall den Krieg. 1940 besetzte die Wehrmacht Dänemark, Norwegen, die Niederlande, Belgien und Frankreich. Großbritannien hielt stand. Im Juni 1941 überfiel das Reich die Sowjetunion; 1941 und 1942 kamen Jugoslawien, Griechenland und große Teile der Sowjetunion dazu. Dazu kamen Verbündete wie Italien, Ungarn, Rumänien und Bulgarien. Die Karte zeigt den Osten nur bis zum Kartenrand.
+            Der Krieg begann mit **„Blitzkrieg“**, so nannten die Nationalsozialisten ihre Taktik schneller Vorstöße mit Panzern und Flugzeugen. Polen wurde im Herbst 1939 besiegt und zwischen dem Reich und der Sowjetunion geteilt. Das besetzte Zentrum hieß „Generalgouvernement“, so nannten es die Besatzer. Großbritannien und Frankreich erklärten dem Reich zwei Tage nach dem Überfall den Krieg. 1940 besetzte die Wehrmacht (das deutsche Heer) Dänemark, Norwegen, die Niederlande, Belgien und Frankreich. Großbritannien hielt stand. Im Juni 1941 überfiel das Reich die Sowjetunion; 1941 und 1942 kamen Jugoslawien, Griechenland und große Teile der Sowjetunion dazu. Dazu kamen Verbündete wie Italien, Ungarn, Rumänien und Bulgarien. Die Karte zeigt den Osten nur bis zum Kartenrand.
           en: |
-            The war began with **"Blitzkrieg"**, the Nazis' name for fast advances with tanks and aircraft. Poland was defeated in autumn 1939 and divided between the Reich and the Soviet Union. Britain and France declared war on the Reich two days after the invasion. In 1940 the army occupied Denmark, Norway, the Netherlands, Belgium and France. Britain held out. In June 1941 the Reich invaded the Soviet Union; in 1941 and 1942 Yugoslavia, Greece and large parts of the Soviet Union were added. There were also allies such as Italy, Hungary, Romania and Bulgaria. The map shows the east only up to the edge of the map.
+            The war began with **"Blitzkrieg"**, the Nazis' name for fast advances with tanks and aircraft. Poland was defeated in autumn 1939 and divided between the Reich and the Soviet Union. The occupied centre was called the "General Government", the occupiers' name for it. Britain and France declared war on the Reich two days after the invasion. In 1940 the Wehrmacht (the German army) occupied Denmark, Norway, the Netherlands, Belgium and France. Britain held out. In June 1941 the Reich invaded the Soviet Union; in 1941 and 1942 Yugoslavia, Greece and large parts of the Soviet Union were added. There were also allies such as Italy, Hungary, Romania and Bulgaria. The map shows the east only up to the edge of the map.
       - type: definition
         term: { de: "„Blitzkrieg“", en: '"Blitzkrieg"' }
         explanation:
@@ -124,10 +124,11 @@ blocks:
                   frankreich-besetzt,
                   vichy,
                   elsass,
+                  italien,
                 ]
               satz:
-                de: "1940: dazu Dänemark, Norwegen, die Niederlande, Belgien, Nordfrankreich und die Atlantikküste; Vichy-Frankreich ist abhängig."
-                en: "1940: Denmark, Norway, the Netherlands, Belgium, northern France and the Atlantic coast are added; Vichy France is dependent."
+                de: "1940: dazu Dänemark, Norwegen, die Niederlande, Belgien, Nordfrankreich und die Atlantikküste; der Verbündete Italien; Vichy-Frankreich, ein abhängiger Staat im Süden, bleibt vorerst unbesetzt."
+                en: "1940: Denmark, Norway, the Netherlands, Belgium, northern France and the Atlantic coast and the ally Italy are added; Vichy France, a dependent state in the south, stays unoccupied for now."
             - id: s1942
               name: { de: "1942", en: "1942" }
               gebiete:
@@ -183,45 +184,41 @@ blocks:
         options:
           - text:
               {
-                de: "Der Angriff sollte als Verteidigung erscheinen, damit er im Reich und im Ausland gerechtfertigt wirkte.",
-                en: "The attack was meant to look like defence so it would seem justified at home and abroad.",
+                de: "Der Angriff sollte wie eine Verteidigung gegen einen polnischen Angriff aussehen.",
+                en: "The attack was meant to look like a defence against a Polish attack.",
               }
             correct: true
             info:
               {
-                de: "Das passt zum Kärtchen: Die Behauptung war eine Lüge, der angebliche Angriff war inszeniert.",
-                en: "That fits the card: the claim was a lie, the supposed attack was staged.",
+                de: "Das passt zum Kärtchen: Der angebliche Angriff war von der SS inszeniert. Die SS (Schutzstaffel) war die Terrororganisation des NS-Staates.",
+                en: "That fits the card: the supposed attack was staged by the SS. The SS (Schutzstaffel) was the terror organisation of the Nazi state.",
               }
           - text:
               {
-                de: "Polen hatte tatsächlich zuerst geschossen, was Historiker belegen.",
-                en: "Poland really had fired first, which historians confirm.",
+                de: "Hitler wollte damit Frankreich und Großbritannien vor einem Krieg warnen.",
+                en: "Hitler wanted to warn France and Britain against a war.",
               }
             correct: false
             info:
               {
-                de: "Die Überfälle an der Grenze waren von der SS gestellt.",
-                en: "The border incidents were staged by the SS.",
+                de: "Die Rede rechtfertigte den Angriff, sie warnte niemanden.",
+                en: "The speech justified the attack, it warned no one.",
               }
           - text:
               {
-                de: "Er wollte die Sowjetunion davon überzeugen, den Pakt zu halten.",
-                en: "He wanted to convince the Soviet Union to keep to the pact.",
+                de: "Hitler wollte Polen mit der Rede zu Verhandlungen über die Grenze bewegen.",
+                en: "Hitler wanted the speech to move Poland to negotiate on the border.",
               }
             correct: false
-            info:
-              {
-                de: "Die Rede richtete sich an den Reichstag und die Bevölkerung.",
-                en: "The speech was aimed at the Reichstag and the public.",
-              }
+            info: { de: "Der Angriff hatte längst begonnen.", en: "The attack had long begun." }
         explanation:
           de: "Propaganda ist als Quelle nützlich, aber nicht, um Tatsachen zu erfahren. Sie zeigt, was die Machthaber glauben machen wollten."
           en: "Propaganda is useful as a source, but not to learn facts. It shows what the rulers wanted people to believe."
       - type: multiple-choice
         id: karte-1940
         text:
-          de: "Auf der Karte kommen zwischen Herbst 1939 und 1940 Gebiete dazu. Welche gehören dazu?"
-          en: "On the map, areas are added between autumn 1939 and 1940. Which are among them?"
+          de: "Welche Länder wurden zwischen Herbst 1939 und Ende 1940 von der Wehrmacht besetzt?"
+          en: "Which countries were occupied by the Wehrmacht between autumn 1939 and the end of 1940?"
         options:
           - text: { de: Dänemark, en: Denmark }
             correct: true
@@ -229,23 +226,15 @@ blocks:
           - text: { de: Norwegen, en: Norway }
             correct: true
             info: { de: "Im April 1940 angegriffen und besetzt.", en: "Attacked and occupied in April 1940." }
+          - text: { de: Spanien, en: Spain }
+            correct: false
+            info: { de: "Spanien blieb neutral.", en: "Spain stayed neutral." }
+          - text: { de: Belgien, en: Belgium }
+            correct: true
+            info: { de: "Im Mai 1940 angegriffen und besetzt.", en: "Attacked and occupied in May 1940." }
           - text: { de: Schweden, en: Sweden }
             correct: false
             info: { de: "Schweden blieb neutral.", en: "Sweden stayed neutral." }
-          - text: { de: "Nordfrankreich und die Atlantikküste", en: "Northern France and the Atlantic coast" }
-            correct: true
-            info:
-              {
-                de: "Nach dem Waffenstillstand im Juni 1940. Der Süden blieb zunächst unbesetzt.",
-                en: "After the armistice in June 1940. The south stayed unoccupied at first.",
-              }
-          - text: { de: Ungarn, en: Hungary }
-            correct: false
-            info:
-              {
-                de: "Ungarn war ein Verbündeter, kein besetztes Land.",
-                en: "Hungary was an ally, not an occupied country.",
-              }
         explanation:
           de: "In den Gebieten, die dazukommen, regierte die deutsche Besatzung oder eine vom Reich abhängige Regierung."
           en: "In the areas that were added, a German occupation or a government dependent on the Reich ruled."
@@ -255,9 +244,9 @@ blocks:
           de: "Welche Stellung hatte das Land 1942 gegenüber dem Deutschen Reich?"
           en: "What was the country's position towards the German Reich in 1942?"
         pairs:
-          - left: { de: Italien, en: Italy }
+          - left: { de: Rumänien, en: Romania }
             right: { de: "Verbündet: kämpfte an der Seite des Reichs", en: "Allied: fought on the side of the Reich" }
-          - left: { de: Norwegen, en: Norway }
+          - left: { de: Griechenland, en: Greece }
             right:
               {
                 de: "Besetzt: von einer deutschen Verwaltung beherrscht",

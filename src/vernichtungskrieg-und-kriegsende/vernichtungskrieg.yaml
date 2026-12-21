@@ -16,8 +16,8 @@ blocks:
         blocks:
           - type: text
             text:
-              de: "Dieses Kapitel handelt von Gewalt und Mord im Krieg. Wir zeigen keine Fotos von Toten. Der Mord an den Jüdinnen und Juden Europas steht in der eigenen App „Der Holocaust“."
-              en: 'This chapter is about violence and killing in the war. We show no photos of dead people. The murder of the Jews of Europe is in the separate app "The Holocaust".'
+              de: "Dieses Kapitel handelt von Gewalt und Mord im Krieg. Wir zeigen keine Fotos von Toten. Der Mord an den Jüdinnen und Juden Europas steht in der eigenen App [„Ausgrenzung, Verfolgung und Holocaust“](https://lernapps.net/geschichte-holocaust/)."
+              en: 'This chapter is about violence and killing in the war. We show no photos of dead people. The murder of the Jews of Europe is in the separate app ["Ausgrenzung, Verfolgung und Holocaust"](https://lernapps.net/geschichte-holocaust/).'
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -53,11 +53,15 @@ blocks:
       - type: text
         text:
           de: |
-            Nach dieser Seite kannst du erklären, warum der Krieg gegen die Sowjetunion ein **Vernichtungskrieg** war und was er für die Zivilbevölkerung bedeutete. Du baust auf der Karte von 1942 und den Seiten des ersten Kapitels auf.
+            **Leitfrage dieses Kapitels: War der 8. Mai 1945 eine Niederlage oder eine Befreiung?** Auf dieser Seite siehst du zuerst, was der Krieg im Osten für die Menschen dort bedeutete.
+
+            Millionen Zivilistinnen, Zivilisten und Kriegsgefangene starben in der Sowjetunion und in Polen, durch Hunger, Erschießungen und Zwangsarbeit. Nach dieser Seite kannst du erklären, warum der Krieg gegen die Sowjetunion ein **Vernichtungskrieg** war und was er für die Zivilbevölkerung bedeutete. Du baust auf der Karte von 1942 und dem ersten Kapitel auf. Die Wehrmacht war das deutsche Heer, die Rote Armee das Heer der Sowjetunion.
 
             Am 22. Juni 1941 überfiel das Deutsche Reich die Sowjetunion, ohne Kriegserklärung und entgegen dem Pakt von 1939. Die Nationalsozialisten wollten im Osten „Lebensraum“ erobern: Sie wollten Land für deutsche Siedler gewinnen und die dort lebenden Menschen als „minderwertig“ behandeln.
           en: |
-            After this page you can explain why the war against the Soviet Union was a **war of annihilation** and what it meant for the civilian population. You build on the map of 1942 and the pages of the first chapter.
+            **Key question of this chapter: Was 8 May 1945 a defeat or a liberation?** On this page you first see what the war in the east meant for the people there.
+
+            Millions of civilians and prisoners of war died in the Soviet Union and in Poland, from hunger, shootings and forced labour. After this page you can explain why the war against the Soviet Union was a **war of annihilation** and what it meant for the civilian population. You build on the map of 1942 and the first chapter. The Wehrmacht was the German army, the Red Army the army of the Soviet Union.
 
             On 22 June 1941 the German Reich invaded the Soviet Union, without a declaration of war and against the pact of 1939. The Nazis wanted to conquer "living space" in the east: they wanted land for German settlers and treated the people living there as "inferior".
       - type: definition
@@ -81,8 +85,8 @@ blocks:
             }
           work:
             {
-              de: "Erlass über die Ausübung der Kriegsgerichtsbarkeit im Gebiet „Barbarossa“, Abschnitt I, Ziffer 3",
-              en: 'Decree on the exercise of military jurisdiction in the "Barbarossa" area, section I, point 3',
+              de: "Erlass über die Ausübung der Kriegsgerichtsbarkeit im Gebiet „Barbarossa“ (Deckname des Überfalls), Abschnitt I, Ziffer 3",
+              en: 'Decree on the exercise of military jurisdiction in the "Barbarossa" area (code name of the invasion), section I, point 3',
             }
           year: 1941
         source:
@@ -111,7 +115,10 @@ blocks:
           - - { de: "Wann?", en: "When?" }
             - { de: "13. Mai 1941, vor dem Überfall", en: "13 May 1941, before the invasion" }
           - - { de: "Für wen?", en: "For whom?" }
-            - { de: "Für die Soldaten und Offiziere des Heeres", en: "For the soldiers and officers of the army" }
+            - {
+                de: "Für die Soldaten und Offiziere des Heeres (die Empfänger des Befehls)",
+                en: "For the soldiers and officers of the army",
+              }
           - - { de: "Warum?", en: "Why?" }
             - {
                 de: "Die Truppe sollte hart gegen Zivilisten vorgehen dürfen, ohne bestraft zu werden. Soldaten, die Zivilisten Gewalt antaten, mussten kaum Strafe fürchten.",
@@ -125,9 +132,9 @@ blocks:
       - type: text
         text:
           de: |
-            Weitere Befehle folgten, etwa der Befehl, gefangene politische Kommissare der Roten Armee zu erschießen. Die Verpflegung der Truppe sollte aus dem besetzten Land kommen, die Planer nahmen den Hunger vieler Zivilisten in Kauf. Von etwa 5,7 Millionen sowjetischen Kriegsgefangenen starben etwa 3,3 Millionen, die meisten durch Hunger, Kälte und Krankheit in den Lagern (Schätzung der Forschung nach Christian Streit). Die Sowjetunion verlor insgesamt nach Schätzungen 24 bis 27 Millionen Menschen, mehr als die Hälfte Zivilisten. Auch die Wehrmacht, nicht nur die SS, war an diesen Verbrechen beteiligt.
+            Weitere Befehle folgten, etwa der Befehl, gefangene politische Aufseher (Kommissare) der Roten Armee zu erschießen. Die Verpflegung der Truppe sollte aus dem besetzten Land kommen, die Planer nahmen den Hunger vieler Zivilisten in Kauf. Von etwa 5,7 Millionen sowjetischen Kriegsgefangenen starben etwa 3,3 Millionen, die meisten durch Hunger, Kälte und Krankheit in den Lagern (Schätzung der Forschung nach Christian Streit). Die Sowjetunion verlor insgesamt nach Schätzungen der Forschung 24 bis 27 Millionen Menschen, mehr als die Hälfte Zivilisten. Die Zahlen stammen aus Überblicken des Deutschen Historischen Museums und der Bundeszentrale für politische Bildung und schwanken je nach Zählung. Auch die Wehrmacht, nicht nur die SS, war an diesen Verbrechen beteiligt.
           en: |
-            Further orders followed, for example the order to shoot captured political commissars of the Red Army. The troops were to be supplied from the occupied land, and the planners accepted that many civilians would starve. Of about 5.7 million Soviet prisoners of war about 3.3 million died, most of them from hunger, cold and disease in the camps (estimate of research following Christian Streit). The Soviet Union lost in all, by estimates, 24 to 27 million people, more than half of them civilians. The Wehrmacht, not only the SS, took part in these crimes.
+            Further orders followed, for example the order to shoot captured political overseers (commissars) of the Red Army. The troops were to be supplied from the occupied land, and the planners accepted that many civilians would starve. Of about 5.7 million Soviet prisoners of war about 3.3 million died, most of them from hunger, cold and disease in the camps (estimate of research following Christian Streit). The Soviet Union lost in all, by research estimates, 24 to 27 million people, more than half of them civilians. The numbers come from overviews by the German Historical Museum and the Federal Agency for Civic Education and vary with the way of counting. The Wehrmacht, not only the SS, took part in these crimes.
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -140,36 +147,36 @@ blocks:
         options:
           - text:
               {
+                de: "Der Erlass sollte Zivilisten im besetzten Gebiet vor Übergriffen der Truppe schützen.",
+                en: "The decree was meant to protect civilians in the occupied area from attacks by the troops.",
+              }
+            correct: false
+            info:
+              {
+                de: "Er nahm Zivilisten im Gegenteil das Recht auf ein Gerichtsverfahren.",
+                en: "On the contrary, it took away civilians' right to a trial.",
+              }
+          - text:
+              {
                 de: "Schon vor dem Überfall wurde geplant, Zivilisten ohne Rücksicht auf das Kriegsrecht zu bekämpfen.",
                 en: "Even before the invasion it was planned to fight civilians without regard for the laws of war.",
               }
             correct: true
             info:
               {
-                de: "Datum und Adressat auf dem Kärtchen zeigen: Es war ein geplanter Befehl, keine spontane Reaktion.",
-                en: "The date and addressee on the card show: it was a planned order, not a spontaneous reaction.",
+                de: "Datum und Adressat auf dem Kärtchen zeigen: Es war ein geplanter Befehl.",
+                en: "The date and addressee on the card show: it was a planned order.",
               }
           - text:
               {
-                de: "Es war eine Reaktion auf Angriffe sowjetischer Zivilisten im Sommer 1941.",
-                en: "It was a reaction to attacks by Soviet civilians in summer 1941.",
+                de: "Der Erlass war eine Antwort auf Angriffe sowjetischer Zivilisten im Sommer 1941.",
+                en: "The decree was a response to attacks by Soviet civilians in summer 1941.",
               }
             correct: false
             info:
               {
                 de: "Der Erlass ist vom Mai, der Überfall begann erst im Juni.",
                 en: "The decree dates from May, the invasion began only in June.",
-              }
-          - text:
-              {
-                de: "Er schützte die Zivilbevölkerung nach dem Kriegsrecht.",
-                en: "It protected the civilian population under the laws of war.",
-              }
-            correct: false
-            info:
-              {
-                de: "Er nahm Zivilisten das Recht auf ein Gerichtsverfahren.",
-                en: "It took away civilians' right to a trial.",
               }
         explanation:
           de: "Ein Befehl vor dem Überfall zeigt Absicht und Planung."
@@ -210,20 +217,21 @@ blocks:
       - type: true-false
         id: krieg-wie-jeder
         text:
-          de: "Der Krieg gegen die Sowjetunion wurde nach den Regeln des Kriegsrechts geführt, wie ein Krieg gegen Frankreich."
-          en: "The war against the Soviet Union was fought under the laws of war, like a war against France."
-        answer: false
+          de: "Im Krieg gegen die Sowjetunion galt das Kriegsrecht für Zivilisten und Gefangene in der Praxis kaum noch."
+          en: "In the war against the Soviet Union the laws of war hardly applied in practice to civilians and prisoners."
+        answer: true
         explanation:
           de: "Im Westen galt das Kriegsrecht meist weiter. Im Osten wurde es bewusst gebrochen, deshalb heißt er Vernichtungskrieg."
           en: "In the west the laws of war mostly still applied. In the east they were deliberately broken, which is why it is called a war of annihilation."
-      - type: number
-        id: anteil-gefangene
+      - type: ordering
+        id: vom-plan-zur-folge
         text:
-          de: "Von etwa 5,7 Millionen sowjetischen Kriegsgefangenen starben etwa 3,3 Millionen. Wie viel Prozent sind das ungefähr?"
-          en: "Of about 5.7 million Soviet prisoners of war about 3.3 million died. About what percentage is that?"
-        answer: 58
-        tolerance: 2
-        unit: { de: "%", en: "%" }
+          de: "Ordne vom Plan bis zur Folge."
+          en: "Put these in order from plan to consequence."
+        items:
+          - { de: Erlass zur Kriegsgerichtsbarkeit, en: Decree on military jurisdiction }
+          - { de: Überfall auf die Sowjetunion, en: Invasion of the Soviet Union }
+          - { de: Massensterben der Kriegsgefangenen in den Lagern, en: Mass death of prisoners of war in the camps }
         explanation:
-          de: "3,3 geteilt durch 5,7 ergibt etwa 0,58, also etwa 58 Prozent. Mehr als die Hälfte der Gefangenen überlebte die Gefangenschaft nicht."
-          en: "3.3 divided by 5.7 gives about 0.58, so about 58 per cent. More than half the prisoners did not survive captivity."
+          de: "Der Erlass kam im Mai 1941, der Überfall im Juni 1941, das Massensterben folgte vor allem im Winter 1941/42. Von etwa 5,7 Millionen sowjetischen Kriegsgefangenen starben etwa 3,3 Millionen."
+          en: "The decree came in May 1941, the invasion in June 1941, the mass death followed above all in the winter of 1941/42. Of about 5.7 million Soviet prisoners of war about 3.3 million died."

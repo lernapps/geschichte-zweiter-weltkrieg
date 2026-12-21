@@ -72,7 +72,7 @@ blocks:
                 en: "He wanted to calm people and justify the agreement.",
               }
           - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
-            - { de: "Überrest: ein Zeugnis aus der Zeit selbst", en: "Remains: a witness from the time itself" }
+            - { de: "Überrest: ein Zeugnis aus der Zeit selbst", en: "Remains: testimony from the time itself" }
       - type: text
         text:
           de: |
@@ -99,8 +99,15 @@ blocks:
         options:
           - text:
               {
-                de: "Er zeigt, was Chamberlain 1938 hoffte und der Öffentlichkeit sagen wollte. Dass der Friede hielt, beweist er nicht.",
-                en: "It shows what Chamberlain hoped in 1938 and wanted to tell the public. It does not prove that the peace would last.",
+                de: "Der Satz beweist, dass der Friede 1938 tatsächlich gesichert war.",
+                en: "The sentence proves that peace really was secured in 1938.",
+              }
+            correct: false
+            info: { de: "Elf Monate später begann der Krieg.", en: "Eleven months later the war began." }
+          - text:
+              {
+                de: "Der Satz zeigt, was Chamberlain 1938 hoffte und der Öffentlichkeit sagen wollte.",
+                en: "The sentence shows what Chamberlain hoped in 1938 and wanted to tell the public.",
               }
             correct: true
             info:
@@ -110,15 +117,8 @@ blocks:
               }
           - text:
               {
-                de: "Er beweist, dass der Friede 1938 tatsächlich gesichert war.",
-                en: "It proves that peace really was secured in 1938.",
-              }
-            correct: false
-            info: { de: "Elf Monate später begann der Krieg.", en: "Eleven months later the war began." }
-          - text:
-              {
-                de: "Er ist eine spätere Darstellung eines Historikers über 1938.",
-                en: "It is a later account by a historian about 1938.",
+                de: "Der Satz ist die Zusammenfassung eines Historikers über die Ereignisse von 1938.",
+                en: "The sentence is a historian's summary of the events of 1938.",
               }
             correct: false
             info:
@@ -129,28 +129,28 @@ blocks:
       - type: matching
         id: sichten-zuordnen
         text:
-          de: "Welche Sicht gehört zu welchem Argument?"
-          en: "Which view goes with which argument?"
+          de: "Die Aussagen fassen die Sichten zusammen, es sind keine Zitate. Welche Sicht gehört zu welchem Argument?"
+          en: "The statements sum up the views, they are not quotations. Which view goes with which argument?"
         pairs:
-          - left: { de: Chamberlain, en: Chamberlain }
+          - left: { de: Sicht Chamberlains, en: Chamberlain's view }
             right:
               {
                 de: "Ein Krieg muss vermieden werden, solange Großbritannien nicht bereit ist.",
                 en: "A war must be avoided while Britain is not ready.",
               }
-          - left: { de: Tschechoslowakei, en: Czechoslovakia }
+          - left: { de: Sicht der Tschechoslowakei, en: Czechoslovakia's view }
             right:
               {
                 de: "Wir hätten uns mit Armee und Befestigungen gewehrt, wurden aber nicht gefragt.",
                 en: "We would have defended ourselves with army and fortifications but were not asked.",
               }
-          - left: { de: Kritiker in Großbritannien, en: Critics in Britain }
+          - left: { de: Sicht der Kritiker in Großbritannien, en: View of critics in Britain }
             right:
               { de: "Nachgeben macht den Angreifer nur stärker.", en: "Giving in only makes the aggressor stronger." }
         distractors:
           - {
-              de: "Wir wollen das Sudetengebiet für Deutschland und keinen Krieg.",
-              en: "We want the Sudetenland for Germany and no war.",
+              de: "Frankreich und Großbritannien hätten sofort den Krieg erklären müssen.",
+              en: "France and Britain should have declared war at once.",
             }
         explanation:
           de: "Jede Sicht hat ihren Grund. Dass Hitler in München nur die Zusage brauchte, aber den Krieg wollte, sieht man erst im Rückblick."
@@ -176,8 +176,8 @@ blocks:
             correct: true
             info:
               {
-                de: "Er hielt sich nicht an das Abkommen. Nachgeben hatte ihn nicht beruhigt.",
-                en: "He did not keep to the agreement. Giving in had not calmed him.",
+                de: "Das zeigt, dass Nachgeben ihn nicht beruhigte. Ob man ihn 1938 hätte stoppen können, zeigt es nicht allein.",
+                en: "That shows that giving in did not calm him. It does not show by itself that he could have been stopped in 1938.",
               }
           - text:
               { de: "Großbritannien war 1938 schon voll aufgerüstet.", en: "Britain was already fully armed in 1938." }
@@ -195,25 +195,26 @@ blocks:
             correct: false
             info: { de: "Sie war nicht eingeladen.", en: "It was not invited." }
         explanation:
-          de: "Belege nennen Tatsachen, keine Meinungen. Zwei Tatsachen sprechen für ein Eingreifen, zwei nicht."
-          en: "Evidence names facts, not opinions. Two facts speak for acting, two do not."
+          de: "Belege nennen Tatsachen, keine Meinungen."
+          en: "Evidence names facts, not opinions."
       - type: single-choice
         id: urteil
         text:
-          de: "Welche Antwort auf „Hätte man Hitler 1938 aufhalten können?“ ist am besten begründet?"
-          en: 'Which answer to "Could Hitler have been stopped in 1938?" is best supported?'
+          de: "Welcher Satz ist ein Urteil mit Beleg und nicht nur eine Behauptung?"
+          en: "Which sentence is a judgement with evidence and not just a claim?"
         options:
           - text:
               {
-                de: "Wahrscheinlich ja, weil die Tschechoslowakei Befestigungen hatte und Hitler sich später nicht an das Abkommen hielt. Sicher ist es nicht: Großbritannien rüstete noch auf.",
-                en: "Probably yes, because Czechoslovakia had fortifications and Hitler later did not keep to the agreement. It is not certain: Britain was still arming.",
+                de: "Man hätte Hitler stoppen können, denn er hielt das Abkommen schon im März 1939 nicht ein.",
+                en: "Hitler could have been stopped, because he did not keep the agreement as early as March 1939.",
               }
             correct: true
-            info: { de: "Ein Urteil nennt Belege und Grenzen.", en: "A judgement names evidence and limits." }
+            info:
+              { de: "Ein Urteil nennt eine belegbare Tatsache.", en: "A judgement names a fact that can be proved." }
           - text:
               {
-                de: "Nein, weil Chamberlain ein schwacher Politiker war.",
-                en: "No, because Chamberlain was a weak politician.",
+                de: "Man hätte Hitler stoppen können, denn Chamberlain war ein schwacher Politiker.",
+                en: "Hitler could have been stopped, because Chamberlain was a weak politician.",
               }
             correct: false
             info:
@@ -223,13 +224,13 @@ blocks:
               }
           - text:
               {
-                de: "Ja, denn Frankreich hätte allein in zwei Wochen den Krieg gewonnen.",
-                en: "Yes, because France alone would have won the war in two weeks.",
+                de: "Man hätte Hitler nicht stoppen können, denn so etwas gelingt nie.",
+                en: "Hitler could not have been stopped, because such things never work.",
               }
             correct: false
             info: { de: "Das ist eine Behauptung ohne Beleg.", en: "That is a claim without evidence." }
         explanation:
-          de: "Die Forschung ist sich uneinig. Ein gutes Urteil sagt, was dafür und was dagegen spricht."
+          de: "Ob man Hitler hätte stoppen können, ist unter Historikern umstritten. Ein gutes Urteil nennt Belege und ihre Grenzen."
           en: "Historians disagree. A good judgement says what speaks for and what against."
       - type: ordering
         id: muenchen-ordnen

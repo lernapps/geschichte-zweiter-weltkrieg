@@ -11,6 +11,13 @@ blocks:
     id: einstieg
     title: { de: Ein Angriff und seine Folgen, en: An attack and its consequences }
     blocks:
+      - type: note
+        title: { de: Hinweis, en: Note }
+        blocks:
+          - type: text
+            text:
+              de: "Diese Seite spricht von Krieg und Atombomben und ihren Opfern. Wir zeigen keine Fotos von Toten."
+              en: "This page speaks of war, atomic bombs and their victims. We show no photos of dead people."
       - type: text
         text:
           de: |
@@ -44,9 +51,9 @@ blocks:
       - type: text
         text:
           de: |
-            Nach Pearl Harbor traten die USA in den Krieg ein. Hitler erklärte ihnen vier Tage später den Krieg, so wurde aus zwei Kriegen ein **Weltkrieg**. Im Juni 1942 gewannen die USA die Seeschlacht bei Midway und brachen Japans Vormarsch. Sie eroberten Insel für Insel zurück. Als Japan nicht aufgab, warfen die USA am 6. August 1945 eine Atombombe auf Hiroshima und am 9. August auf Nagasaki. Fast alle Opfer waren Zivilisten; die Zahlen werden auf bis zu 140 000 in Hiroshima und etwa 70 000 in Nagasaki geschätzt. Am 15. August erklärte Japan die Kapitulation, am 2. September 1945 wurde sie unterzeichnet.
+            Nach Pearl Harbor traten die USA in den Krieg ein. Hitler erklärte ihnen vier Tage später den Krieg, so wurde aus zwei Kriegen ein **Weltkrieg**. Im Juni 1942 gewannen die USA die Seeschlacht bei Midway und brachen Japans Vormarsch. Sie eroberten Insel für Insel zurück. Japan kämpfte weiter. Am 6. August 1945 warfen die USA eine Atombombe auf Hiroshima, am 8. August erklärte die Sowjetunion Japan den Krieg, und am 9. August fiel eine zweite Bombe auf Nagasaki. Die meisten Opfer waren Zivilisten. Die Schätzungen der Forschung liegen für Hiroshima bei etwa 70 000 bis 140 000 Toten und für Nagasaki bei etwa 40 000 bis 70 000, je nachdem, bis wann und wen man zählt. Am 15. August erklärte Japan die Kapitulation, am 2. September 1945 wurde sie unterzeichnet.
           en: |
-            After Pearl Harbor the USA entered the war. Hitler declared war on them four days later, so two wars became a **world war**. In June 1942 the USA won the naval battle of Midway and stopped Japan's advance. They won back island after island. When Japan did not give up, the USA dropped an atomic bomb on Hiroshima on 6 August 1945 and on Nagasaki on 9 August. Almost all the victims were civilians; the numbers are estimated at up to 140,000 in Hiroshima and about 70,000 in Nagasaki. On 15 August Japan announced its surrender, and it was signed on 2 September 1945.
+            After Pearl Harbor the USA entered the war. Hitler declared war on them four days later, so two wars became a **world war**. In June 1942 the USA won the naval battle of Midway and stopped Japan's advance. They won back island after island. Japan fought on. On 6 August 1945 the USA dropped an atomic bomb on Hiroshima, on 8 August the Soviet Union declared war on Japan, and on 9 August a second bomb fell on Nagasaki. Most of the victims were civilians. Research estimates range from about 70,000 to 140,000 dead in Hiroshima and about 40,000 to 70,000 in Nagasaki, depending on until when and whom one counts. On 15 August Japan announced its surrender, and it was signed on 2 September 1945.
       - type: figure
         image: images/genbaku-dom-hiroshima-2023.jpg
         alt:
@@ -65,8 +72,8 @@ blocks:
       - type: ordering
         id: weg-zum-weltkrieg
         text:
-          de: "Ordne die Schritte, durch die aus einem Krieg in Asien und einem in Europa ein Weltkrieg wurde und der endete."
-          en: "Put the steps in order by which a war in Asia and one in Europe became a world war, and then ended."
+          de: "Ordne diese Schritte des Krieges in Asien von früh nach spät."
+          en: "Put these steps of the war in Asia in order, earliest first."
         items:
           - { de: Japan führt Krieg gegen China, en: Japan wages war against China }
           - { de: Japan greift Pearl Harbor an, en: Japan attacks Pearl Harbor }
@@ -79,8 +86,8 @@ blocks:
       - type: number
         id: jahre-china
         text:
-          de: "Japan führte seit 1937 Krieg gegen China. Wie viele Jahre dauerte dieser Krieg bis zum Angriff auf Pearl Harbor im Dezember 1941?"
-          en: "Japan had been at war with China since 1937. How many years did this war last until the attack on Pearl Harbor in December 1941?"
+          de: "Seit wie vielen Jahren führte Japan schon Krieg gegen China, als es Pearl Harbor angriff?"
+          en: "For how many years had Japan already been at war with China when it attacked Pearl Harbor?"
         answer: 4
         tolerance: 0
         unit: { de: Jahre, en: years }
@@ -102,37 +109,37 @@ blocks:
         options:
           - text:
               {
-                de: "Der Krieg in Asien und der in Europa verbanden sich: Japan und das Reich standen nun gemeinsam gegen die USA und ihre Verbündeten.",
-                en: "The war in Asia and the one in Europe joined: Japan and the Reich now stood together against the USA and its allies.",
+                de: "Die Kriege in Asien und Europa verbanden sich, weil Japan und das Reich nun gemeinsam gegen die USA standen.",
+                en: "The wars in Asia and Europe joined because Japan and the Reich now stood together against the USA.",
               }
             correct: true
             info: { de: "Aus zwei getrennten Kriegen wurde ein gemeinsamer.", en: "Two separate wars became one." }
           - text:
               {
-                de: "Vorher hatte nur das Reich Krieg geführt, kein anderer Staat.",
-                en: "Before that only the Reich had waged war, no other state.",
+                de: "Mit Pearl Harbor griffen erstmals auch Staaten Europas in einen Krieg in Asien ein.",
+                en: "With Pearl Harbor European states for the first time joined a war in Asia.",
               }
             correct: false
             info:
               {
-                de: "Japan führte schon seit 1937 Krieg, Polen, Frankreich, Großbritannien und andere schon seit 1939 oder 1940.",
-                en: "Japan had been waging war since 1937, and Poland, France, Britain and others since 1939 or 1940.",
+                de: "Europäische Kolonialmächte waren in Asien schon vorher beteiligt, und Pearl Harbor lag im Pazifik.",
+                en: "European colonial powers were involved in Asia earlier, and Pearl Harbor lay in the Pacific.",
               }
           - text:
               {
-                de: "Die USA griffen Japan an, weil sie Hawaii zurückerobern wollten.",
-                en: "The USA attacked Japan because they wanted to win Hawaii back.",
+                de: "Nach Pearl Harbor schlossen Japan und die Sowjetunion ein Bündnis gegen das Reich.",
+                en: "After Pearl Harbor Japan and the Soviet Union made an alliance against the Reich.",
               }
             correct: false
-            info: { de: "Japan griff zuerst an.", en: "Japan attacked first." }
+            info: { de: "Japan und das Reich waren Verbündete.", en: "Japan and the Reich were allies." }
         explanation:
           de: "Der Angriff auf Pearl Harbor brachte die USA in den Krieg, und die Kriegserklärung des Reichs verband die Kriege."
           en: "The attack on Pearl Harbor brought the USA into the war, and the Reich's declaration of war joined the wars."
       - type: multiple-choice
         id: atombombe-urteil
         text:
-          de: "Über die Atombomben wird bis heute gestritten. Welche Aussagen sind Tatsachen und keine Wertung?"
-          en: "The atomic bombs are still disputed. Which statements are facts and not judgements?"
+          de: "Über die Atombomben wird bis heute gestritten. Eine Tatsache lässt sich belegen, eine Wertung nicht. Welche Aussagen sind Tatsachen?"
+          en: "The atomic bombs are still disputed. A fact can be proved, a judgement cannot. Which statements are facts?"
         options:
           - text:
               {
@@ -185,30 +192,29 @@ blocks:
         options:
           - text:
               {
-                de: "Teilweise ja: Frühe Schritte wie Rheinland und München blieben ohne Widerstand. Wie weit Widerstand geholfen hätte, ist umstritten.",
-                en: "In part yes: early steps such as the Rhineland and Munich met no resistance. How far resistance would have helped is disputed.",
+                de: "Teilweise ja: Frühe Schritte blieben ohne Widerstand, doch wie viel er geholfen hätte, ist umstritten.",
+                en: "In part yes: early steps met no resistance, but how much it would have helped is disputed.",
               }
             correct: true
             info:
               { de: "Das Urteil nennt Belege und seine Grenzen.", en: "The judgement names evidence and its limits." }
           - text:
-              { de: "Nein, denn der Krieg war nicht zu verhindern.", en: "No, because the war could not be prevented." }
-            correct: false
-            info:
               {
-                de: "Das ist eine Behauptung ohne Beleg: Hitler testete bei jedem Schritt, ob andere ihn hinnahmen.",
-                en: "That is a claim without evidence: at every step Hitler tested whether others accepted it.",
+                de: "Ja: Ein einziger Protest 1933 hätte den Krieg sicher verhindert.",
+                en: "Yes: a single protest in 1933 would surely have prevented the war.",
               }
+            correct: false
+            info: { de: "Das ist eine Behauptung ohne Beleg.", en: "That is a claim without evidence." }
           - text:
               {
-                de: "Ja, wenn Chamberlain nur anders gesprochen hätte.",
-                en: "Yes, if only Chamberlain had spoken differently.",
+                de: "Nein: Der Krieg war unvermeidlich, weil Hitler Verträge brach.",
+                en: "No: the war was unavoidable because Hitler broke treaties.",
               }
             correct: false
             info:
               {
-                de: "Das macht aus einer Entscheidung ein Missverständnis. Es ging um Macht und Rüstung.",
-                en: "That turns a decision into a misunderstanding. It was about power and armament.",
+                de: "Dass er Verträge brach, zeigt Absicht, nicht Unvermeidlichkeit: Bei jedem Schritt testete er, ob andere ihn hinnahmen.",
+                en: "That he broke treaties shows intent, not inevitability: at every step he tested whether others accepted it.",
               }
         explanation:
           de: "Gute Antworten auf eine Leitfrage nennen Belege und Grenzen."

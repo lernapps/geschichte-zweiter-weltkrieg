@@ -43,7 +43,7 @@ Bilder liegen in `src/images/`, ihr Nachweis (Urheber, Lizenz, Quelle) steht im 
 
 ## Sources
 
-Zeugnisse nur im Wortlaut aus veröffentlichten Quellen mit Nachweis; sonst Beschreibung. Zahlen mit Quelle und Spanne (Tote des Krieges, sowjetische Kriegsgefangene, Flüchtlinge und Vertriebene). Leugner werden nicht zitiert. Der Holocaust steht in der App „Der Holocaust“ (#523).
+Zeugnisse nur im Wortlaut aus veröffentlichten Quellen mit Nachweis; sonst Beschreibung. Zahlen mit Quelle und Spanne (Tote des Krieges, sowjetische Kriegsgefangene, Flüchtlinge und Vertriebene). Leugner werden nicht zitiert. Der Holocaust steht in der App „Ausgrenzung, Verfolgung und Holocaust“ (https://lernapps.net/geschichte-holocaust/).
 
 ## Adding a chapter or round
 

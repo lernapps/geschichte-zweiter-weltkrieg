@@ -28,17 +28,17 @@ blocks:
       - type: text
         text:
           de: |
-            **Deutsche Sicht:** Für viele Deutsche bedeutete der Tag 1945 Niederlage, Hunger, Angst und Verlust. Andere waren erleichtert, dass die Kämpfe endeten. Für die Verfolgten des NS-Regimes und für Menschen im Widerstand war er die Befreiung.
+            **Sicht der Verfolgten und Besetzten:** Für Menschen, die das NS-Regime verfolgt hatte, und für Menschen im Widerstand war der Tag die Befreiung. Für Polen endete die deutsche Besatzung, unter der Millionen Menschen ermordet worden waren. Doch Polen verlor seine Gebiete im Osten an die Sowjetunion und geriet unter sowjetischen Einfluss. Befreiung und neue Abhängigkeit lagen eng beieinander.
 
             **Sowjetische Sicht:** In der Sowjetunion feierte man den Sieg über das Deutsche Reich am 9. Mai. Wegen der Zeitverschiebung war die Kapitulation dort schon nach Mitternacht. Der Sieg stand für die Opfer von Millionen Menschen.
 
-            **Polnische Sicht:** Für Polen endete die deutsche Besatzung, unter der Millionen Menschen ermordet worden waren. Doch Polen verlor seine Gebiete im Osten an die Sowjetunion und geriet unter sowjetischen Einfluss. Befreiung und neue Abhängigkeit lagen eng beieinander.
+            **Deutsche Sicht:** Für viele Deutsche bedeutete der Tag 1945 Niederlage, Hunger, Angst und Verlust. Andere waren erleichtert, dass die Kämpfe endeten.
           en: |
-            **German view:** For many Germans the day meant defeat, hunger, fear and loss in 1945. Others were relieved that the fighting ended. For the persecuted of the Nazi regime and for people in the resistance it was liberation.
+            **View of the persecuted and the occupied:** For people whom the Nazi regime had persecuted, and for people in the resistance, the day was liberation. For Poland the German occupation ended, under which millions of people had been murdered. But Poland lost its areas in the east to the Soviet Union and came under Soviet influence. Liberation and new dependence lay close together.
 
             **Soviet view:** In the Soviet Union the victory over the German Reich was celebrated on 9 May. Because of the time difference the surrender was already after midnight there. The victory stood for the sacrifice of millions of people.
 
-            **Polish view:** For Poland the German occupation ended, under which millions of people had been murdered. But Poland lost its areas in the east to the Soviet Union and came under Soviet influence. Liberation and new dependence lay close together.
+            **German view:** For many Germans the day meant defeat, hunger, fear and loss in 1945. Others were relieved that the fighting ended.
       - type: quote
         text:
           de: "Der 8. Mai war ein Tag der Befreiung. Er hat uns alle befreit von dem menschenverachtenden System der nationalsozialistischen Gewaltherrschaft. […] Wir dürfen den 8. Mai 1945 nicht vom 30. Januar 1933 trennen."
@@ -65,7 +65,7 @@ blocks:
         rowHeaders: true
         rows:
           - - { de: "Was?", en: "What?" }
-            - { de: "Zwei Sätze aus einer Rede", en: "Two sentences from a speech" }
+            - { de: "Drei Sätze aus einer Rede", en: "Three sentences from a speech" }
           - - { de: "Wer?", en: "Who?" }
             - {
                 de: "Richard von Weizsäcker, damals Bundespräsident",
@@ -88,8 +88,8 @@ blocks:
               }
           - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
             - {
-                de: "Überrest einer Erinnerungsdebatte, aber keine Quelle für das, was Menschen 1945 empfanden",
-                en: "Remains of a debate on memory, but not a source for what people felt in 1945",
+                de: "Tradition: eine spätere Deutung, keine Quelle für das, was Menschen 1945 empfanden",
+                en: "Tradition: a later interpretation, not a source for what people felt in 1945",
               }
   - type: section
     id: uebung
@@ -149,13 +149,13 @@ blocks:
       - type: single-choice
         id: rede-einordnen
         text:
-          de: "Was kann man aus Weizsäckers Rede von 1985 lernen?"
-          en: "What can you learn from Weizsäcker's speech of 1985?"
+          de: "Was zeigt Weizsäckers Rede von 1985 als Quelle?"
+          en: "What does Weizsäcker's speech of 1985 show as a source?"
         options:
           - text:
               {
-                de: "Wie die Bundesrepublik 1985 den 8. Mai deuten wollte. Was Menschen 1945 empfanden, zeigt sie nicht.",
-                en: "How the Federal Republic wanted to interpret 8 May in 1985. It does not show what people felt in 1945.",
+                de: "Sie zeigt, wie der Bundespräsident 1985 den 8. Mai deuten wollte, nicht, was Menschen 1945 empfanden.",
+                en: "It shows how the Federal President wanted to interpret 8 May in 1985, not what people felt in 1945.",
               }
             correct: true
             info:
@@ -165,8 +165,8 @@ blocks:
               }
           - text:
               {
-                de: "Dass alle Deutschen den 8. Mai 1945 als Befreiung erlebten.",
-                en: "That all Germans experienced 8 May 1945 as liberation.",
+                de: "Sie zeigt, wie die Menschen in Deutschland den 8. Mai 1945 selbst erlebt haben.",
+                en: "It shows how people in Germany themselves experienced 8 May 1945.",
               }
             correct: false
             info:
@@ -174,9 +174,17 @@ blocks:
                 de: "Die Rede deutet den Tag. Sie behauptet nicht, jeder habe ihn so empfunden.",
                 en: "The speech interprets the day. It does not claim everyone felt it so.",
               }
-          - text: { de: "Dass der Krieg 1945 in Asien zu Ende ging.", en: "That the war ended in Asia in 1945." }
+          - text:
+              {
+                de: "Sie zeigt, wie die Alliierten 1945 in ihren Berichten über die Kapitulation urteilten.",
+                en: "It shows how the Allies judged the surrender in their reports in 1945.",
+              }
             correct: false
-            info: { de: "Davon handelt die Rede nicht.", en: "The speech is not about that." }
+            info:
+              {
+                de: "Die Rede stammt von 1985 aus der Bundesrepublik.",
+                en: "The speech dates from 1985 and comes from the Federal Republic.",
+              }
         explanation:
           de: "Das Kärtchen fragt „Wann?“ und „Für wen?“: Das ist 1985 und die Bundesrepublik."
           en: 'The card asks "When?" and "For whom?": that is 1985 and the Federal Republic.'
@@ -226,8 +234,8 @@ blocks:
         options:
           - text:
               {
-                de: "Für Deutsche war es eine Niederlage, die zugleich die Befreiung von der Diktatur brachte. Für die Verfolgten und für die besetzten Länder war es vor allem eine Befreiung.",
-                en: "For Germans it was a defeat that at the same time brought liberation from dictatorship. For the persecuted and for the occupied countries it was above all a liberation.",
+                de: "Für viele Deutsche eine Niederlage, die zugleich von der Diktatur befreite; für Verfolgte und besetzte Länder vor allem Befreiung.",
+                en: "For many Germans a defeat that at the same time freed them from dictatorship; for the persecuted and occupied countries above all a liberation.",
               }
             correct: true
             info:
@@ -237,16 +245,20 @@ blocks:
               }
           - text:
               {
-                de: "Es war nur eine Niederlage, weil Deutschland den Krieg verlor.",
-                en: "It was only a defeat because Germany lost the war.",
+                de: "Eine Niederlage für alle Deutschen, weil Deutschland den Krieg verlor und besetzt wurde.",
+                en: "A defeat for all Germans because Germany lost the war and was occupied.",
               }
             correct: false
             info:
               {
-                de: "Das übersieht die Menschen, die unter dem Regime und der Besatzung litten.",
-                en: "That overlooks the people who suffered under the regime and the occupation.",
+                de: "Das übersieht die Verfolgten und die Menschen, die unter der Besatzung litten.",
+                en: "That overlooks the persecuted and the people who suffered under the occupation.",
               }
-          - text: { de: "Es war für alle Menschen in Europa dasselbe.", en: "It was the same for everyone in Europe." }
+          - text:
+              {
+                de: "Für alle Menschen in Europa dasselbe, nämlich der Tag, an dem die Waffen schwiegen.",
+                en: "The same for everyone in Europe, namely the day the weapons fell silent.",
+              }
             correct: false
             info: { de: "Die drei Sichten zeigen Unterschiede.", en: "The three views show differences." }
         explanation:

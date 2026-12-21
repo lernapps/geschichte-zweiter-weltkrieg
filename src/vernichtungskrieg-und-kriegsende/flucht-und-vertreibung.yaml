@@ -11,6 +11,13 @@ blocks:
     id: einstieg
     title: { de: Die Karte zeigt Wege, en: The map shows routes }
     blocks:
+      - type: note
+        title: { de: Hinweis, en: Note }
+        blocks:
+          - type: text
+            text:
+              de: "Diese Seite spricht von Gewalt, Tod und Verlust bei Flucht und Vertreibung. Wir zeigen keine Fotos von Toten."
+              en: "This page speaks of violence, death and loss in flight and expulsion. We show no photos of dead people."
       - type: text
         text:
           de: |
@@ -39,8 +46,8 @@ blocks:
               gebiete: [reich45, ostgebiete45, flucht-ostsee, flucht-land, flucht-schlesien]
               orte: [koenigsberg, danzig, stettin, breslau, berlin, kiel]
               satz:
-                de: "Winter 1944/45: Menschen fliehen aus Ostpreußen, Pommern und Schlesien vor der Roten Armee, über die Ostsee, über Land und aus Schlesien."
-                en: "Winter 1944/45: people flee from East Prussia, Pomerania and Silesia from the Red Army, across the Baltic, overland and from Silesia."
+                de: "Winter 1944/45: Menschen fliehen aus Ostpreußen, Pommern und Schlesien vor der Roten Armee, über die Ostsee, über Land und von Schlesien nach Westen."
+                en: "Winter 1944/45: people flee from East Prussia, Pomerania and Silesia from the Red Army, across the Baltic, overland and from Silesia to the west."
               ausschnitt: { west: 7, ost: 27, sued: 48, nord: 57 }
             - id: nach45
               name: { de: "Nach 1945", en: "After 1945" }
@@ -79,25 +86,25 @@ blocks:
       - type: text
         text:
           de: |
-            **Die Flucht im Winter 1944/45** hatte Gründe: Die Rote Armee rückte vor, und die Menschen kannten die Gewalt der deutschen Besatzung im Osten. Sie fürchteten Rache, und viele Soldaten der Roten Armee verübten tatsächlich Gewalt, auch an Zivilisten. Die NS-Führung ließ viele Orte erst spät räumen. Trecks zogen bei strenger Kälte, Tausende starben.
+            **Die Flucht im Winter 1944/45** hatte Gründe: Die Rote Armee, das Heer der Sowjetunion, rückte vor, und die Menschen kannten die Gewalt der deutschen Besatzung im Osten. Sie fürchteten Rache, und viele sowjetische Soldaten verübten tatsächlich Gewalt, auch an Zivilisten. Die NS-Führung ließ viele Orte erst spät räumen. Trecks, das sind lange Züge von Menschen mit Pferdewagen, zogen bei strenger Kälte, Tausende starben.
 
-            **Die Vertreibung nach dem Krieg** folgte aus Beschlüssen der Siegermächte. In Potsdam im Juli 1945 verständigten sie sich darauf, dass Polen und die Tschechoslowakei die deutsche Bevölkerung aussiedeln durften. Dabei gab es Gewalt. Zugleich wurden Polen aus dem Osten, den die Sowjetunion behielt, nach Westen umgesiedelt.
+            **Die Vertreibung** begann teils schon vor dem Ende der Kämpfe und teils „wild“, also ohne Beschluss. Später folgte sie auch Beschlüssen der Siegermächte, der Staaten, die den Krieg gewonnen hatten. In Potsdam im Juli 1945 verständigten sie sich darauf, dass Polen und die Tschechoslowakei die deutsche Bevölkerung aussiedeln durften. Dabei gab es Gewalt. Zugleich wurden Polen aus dem Osten, den die Sowjetunion behielt, nach Westen umgesiedelt, das heißt, sie mussten ihre Heimat verlassen und wurden anderswo angesiedelt.
 
-            **Zahlen:** Insgesamt verloren etwa 12 bis 14 Millionen Deutsche ihre Heimat. Die Schätzungen der Toten bei Flucht und Vertreibung reichen von etwa 0,5 bis 2 Millionen. Ursache war der Krieg, den das Reich begonnen hatte. Das Leid der Vertriebenen ist Unrecht. Es hebt nicht auf, was die Deutschen anderen angetan haben, und wird nicht damit aufgerechnet.
+            **Zahlen:** Insgesamt verloren etwa 12 bis 14 Millionen Deutsche ihre Heimat. Die Schätzungen der Toten bei Flucht und Vertreibung reichen von etwa 0,5 bis 2 Millionen. Beides sind Schätzungen der Forschung (Überblicke: DHM, bpb). Ursache war der Krieg, den das Reich begonnen hatte. Das Leid der Vertriebenen war Unrecht. Es hebt nicht auf, was Deutsche anderen angetan haben.
           en: |
-            **The flight in winter 1944/45** had reasons: the Red Army was advancing, and people knew the violence of the German occupation in the east. They feared revenge, and many soldiers of the Red Army did commit violence, also against civilians. The Nazi leadership had many places evacuated only late. Treks moved in severe cold, thousands died.
+            **The flight in winter 1944/45** had reasons: the Red Army, the army of the Soviet Union, was advancing, and people knew the violence of the German occupation in the east. They feared revenge, and many Soviet soldiers did commit violence, also against civilians. The Nazi leadership had many places evacuated only late. Treks, long columns of people with horse carts, moved in severe cold, thousands died.
 
-            **The expulsion after the war** followed decisions of the victorious powers. In Potsdam in July 1945 they agreed that Poland and Czechoslovakia might remove the German population. There was violence. At the same time Poles from the east, which the Soviet Union kept, were resettled to the west.
+            **The expulsion** began partly before the fighting ended and partly "wildly", without any decision. Later it also followed decisions of the victorious powers, the states that had won the war. In Potsdam in July 1945 they agreed that Poland and Czechoslovakia might expel the German population. There was violence. At the same time Poles from the east, which the Soviet Union kept, were resettled to the west, that is, they had to leave their homes and were settled elsewhere.
 
-            **Numbers:** altogether about 12 to 14 million Germans lost their homes. Estimates of the dead in flight and expulsion range from about 0.5 to 2 million. The cause was the war that the Reich had begun. The suffering of the expelled was injustice. It does not cancel what Germans did to others, and is not set against it.
+            **Numbers:** altogether about 12 to 14 million Germans lost their homes. Estimates of the dead in flight and expulsion range from about 0.5 to 2 million. Both are research estimates (overviews: DHM, bpb). The cause was the war that the Reich had begun. The suffering of the expelled was injustice. It does not cancel what Germans did to others.
       - type: figure
         image: images/potsdam-konferenztisch-1945.jpg
         alt:
           de: "Schwarzweißfoto: Politiker und Militärs sitzen an einem großen runden Tisch in einem holzgetäfelten Saal, im Hintergrund hohe Fenster."
           en: "Black-and-white photo: politicians and military men sit at a large round table in a wood-panelled hall, high windows in the background."
         caption:
-          de: "Die Delegationen der Siegermächte am Konferenztisch im Schloss Cecilienhof in Potsdam, Juli 1945. Hier wurde über Deutschland und die Umsiedlung entschieden."
-          en: "The delegations of the victorious powers at the conference table in Cecilienhof Palace in Potsdam, July 1945. Germany and the resettlement were decided here."
+          de: "Die Delegationen der Siegermächte am Konferenztisch im Schloss Cecilienhof in Potsdam, Juli 1945. Hier wurde unter anderem über die Zukunft Deutschlands beraten."
+          en: "The delegations of the victorious powers at the conference table in Cecilienhof Palace in Potsdam, July 1945. Among other things, the future of Germany was discussed here."
         source: https://www.trumanlibrary.gov/photograph-records/63-1453-7
         author: U.S. Army Signal Corps / Harry S. Truman Library
         licence: gemeinfrei
@@ -124,19 +131,19 @@ blocks:
               }
           - text:
               {
-                de: "Die Alliierten hatten schon in Potsdam die Vertreibung beschlossen.",
-                en: "The Allies had already decided on expulsion in Potsdam.",
+                de: "Die Alliierten hatten im Sommer 1944 beschlossen, alle Deutschen im Osten auszusiedeln.",
+                en: "The Allies had decided in summer 1944 to remove all Germans from the east.",
               }
             correct: false
             info:
               {
-                de: "Potsdam war im Sommer 1945, nach der Flucht.",
-                en: "Potsdam was in summer 1945, after the flight.",
+                de: "Die Konferenz von Potsdam war erst im Sommer 1945, nach der Flucht.",
+                en: "The Potsdam conference was only in summer 1945, after the flight.",
               }
           - text:
               {
-                de: "Viele Menschen erlebten Gewalt von Soldaten und flohen deshalb.",
-                en: "Many people experienced violence by soldiers and fled because of it.",
+                de: "Viele Menschen erlebten Gewalt von sowjetischen Soldaten und flohen deshalb.",
+                en: "Many people experienced violence by Soviet soldiers and fled because of it.",
               }
             correct: true
             info:
@@ -188,15 +195,8 @@ blocks:
         options:
           - text:
               {
-                de: "Sie waren Folge des Krieges, den das Reich begonnen hatte, und trotzdem für die Betroffenen Unrecht.",
-                en: "They were a result of the war the Reich had begun, and nevertheless injustice for those affected.",
-              }
-            correct: true
-            info: { de: "Beides gilt zugleich.", en: "Both hold at the same time." }
-          - text:
-              {
-                de: "Sie waren eine Strafe, die alle Betroffenen verdient hatten.",
-                en: "They were a punishment that all those affected deserved.",
+                de: "Sie waren eine gerechte Strafe für alle Deutschen, die im Osten gelebt hatten.",
+                en: "They were a just punishment for all Germans who had lived in the east.",
               }
             correct: false
             info:
@@ -204,7 +204,18 @@ blocks:
                 de: "Viele Betroffene waren Kinder oder hatten nichts verbrochen. Kollektive Strafe ist Unrecht.",
                 en: "Many of those affected were children or had done nothing. Collective punishment is an injustice.",
               }
-          - text: { de: "Sie hatten nichts mit dem Krieg zu tun.", en: "They had nothing to do with the war." }
+          - text:
+              {
+                de: "Sie waren Folge des Krieges, den das Reich begonnen hatte, und für die Betroffenen trotzdem Unrecht.",
+                en: "They were a result of the war the Reich had begun, and nevertheless injustice for those affected.",
+              }
+            correct: true
+            info: { de: "Beides gilt zugleich.", en: "Both hold at the same time." }
+          - text:
+              {
+                de: "Sie hatten mit dem Krieg nichts zu tun, sondern entstanden erst durch den Wiederaufbau.",
+                en: "They had nothing to do with the war but arose only through the reconstruction.",
+              }
             correct: false
             info:
               {
@@ -212,16 +223,16 @@ blocks:
                 en: "Without the war and the German occupation they would not have happened.",
               }
         explanation:
-          de: "Erklären heißt nicht entschuldigen und nicht aufrechnen."
-          en: "Explaining does not mean excusing or setting off against each other."
+          de: "Erklären heißt nicht entschuldigen, und das Leid der einen hebt das der anderen nicht auf."
+          en: "Explaining does not mean excusing, and the suffering of one side does not cancel that of the other."
       - type: true-false
         id: eine-gruppe
         text:
-          de: "Nur Deutsche mussten nach dem Krieg ihre Heimat verlassen."
-          en: "Only Germans had to leave their homes after the war."
-        answer: false
+          de: "Nach dem Krieg wurden auch Polen aus ihrer Heimat im Osten umgesiedelt."
+          en: "After the war Poles too were resettled from their homes in the east."
+        answer: true
         explanation:
-          de: "Auch viele Polen wurden aus dem Osten umgesiedelt, den die Sowjetunion behielt."
+          de: "Viele Polen wurden aus dem Osten umgesiedelt, den die Sowjetunion behielt."
           en: "Many Poles too were resettled from the east, which the Soviet Union kept."
   - type: section
     id: heute
@@ -230,9 +241,9 @@ blocks:
       - type: text
         text:
           de: |
-            Aus der Erfahrung von Krieg, Verfolgung und Flucht entstand das Grundgesetz: „Die Würde des Menschen ist unantastbar.“ So lautet Artikel 1. Artikel 16a schützt: „Politisch Verfolgte genießen Asylrecht.“ Orte wie das Museum Berlin-Karlshorst, in dem 1945 die Kapitulation unterzeichnet wurde, erinnern an das Kriegsende.
+            Aus der Erfahrung von Krieg, Verfolgung und Flucht entstand das Grundgesetz von 1949. Artikel 1 beginnt: „Die Würde des Menschen ist unantastbar.“ Artikel 3 verbietet, Menschen wegen ihrer Herkunft, ihres Glaubens oder ihrer Anschauungen zu benachteiligen. Orte wie das Museum Berlin-Karlshorst, in dem 1945 die Kapitulation unterzeichnet wurde, erinnern an das Kriegsende.
           en: |
-            The Basic Law came out of the experience of war, persecution and flight: "Human dignity shall be inviolable." That is article 1. Article 16a protects: "Persons persecuted on political grounds shall have the right of asylum." Places such as the Museum Berlin-Karlshorst, where the surrender was signed in 1945, recall the end of the war.
+            The Basic Law of 1949 came out of the experience of war, persecution and flight. Article 1 begins: "Human dignity shall be inviolable." Article 3 forbids disadvantaging people because of their origin, their faith or their views. Places such as the Museum Berlin-Karlshorst, where the surrender was signed in 1945, recall the end of the war.
       - type: single-choice
         id: gegenwart
         text:
@@ -241,21 +252,30 @@ blocks:
         options:
           - text:
               {
-                de: "Die Würde jedes Menschen zu schützen, ist eine Antwort auf Krieg, Verfolgung und Vertreibung.",
-                en: "Protecting the dignity of every person is an answer to war, persecution and expulsion.",
+                de: "Artikel 1 regelt, wie der Bundeskanzler gewählt wird, und steht deshalb vorn.",
+                en: "Article 1 regulates how the chancellor is elected and is therefore at the front.",
               }
-            correct: true
-            info: { de: "Artikel 1 steht bewusst am Anfang.", en: "Article 1 is deliberately at the start." }
+            correct: false
+            info:
+              {
+                de: "Er enthält die Würde des Menschen, kein Wahlrecht.",
+                en: "It contains human dignity, not an electoral rule.",
+              }
           - text:
               {
-                de: "Das Grundgesetz regelt nur, wer Bundeskanzler wird.",
-                en: "The Basic Law only regulates who becomes chancellor.",
+                de: "Artikel 1 stellt die Würde jedes Menschen an den Anfang, als Antwort auf die NS-Zeit.",
+                en: "Article 1 puts the dignity of every person at the start, as an answer to the Nazi era.",
+              }
+            correct: true
+            info: { de: "Er steht bewusst am Anfang.", en: "It is deliberately at the start." }
+          - text:
+              {
+                de: "Artikel 1 erlaubt dem Staat, Menschen aus Sicherheitsgründen ihre Rechte zu nehmen.",
+                en: "Article 1 allows the state to take away people's rights for reasons of security.",
               }
             correct: false
-            info: { de: "Es enthält vor allem Grundrechte.", en: "It contains above all fundamental rights." }
-          - text: { de: "Das Grundgesetz stammt aus dem Jahr 1933.", en: "The Basic Law dates from 1933." }
-            correct: false
-            info: { de: "Es entstand 1949, nach der NS-Zeit.", en: "It was written in 1949, after the Nazi era." }
+            info:
+              { de: "Die Würde ist unantastbar, auch für den Staat.", en: "Dignity is inviolable, also for the state." }
         explanation:
           de: "Das Grundgesetz wurde 1949 als Antwort auf die NS-Zeit geschrieben."
           en: "The Basic Law was written in 1949 as an answer to the Nazi era."

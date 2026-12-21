@@ -11,16 +11,23 @@ blocks:
     id: einstieg
     title: { de: Eine Frage zur Wende, en: A question about the turning point }
     blocks:
+      - type: note
+        title: { de: Hinweis, en: Note }
+        blocks:
+          - type: text
+            text:
+              de: "Diese Seite spricht auch von Bomben und ihren Opfern. Wir zeigen keine Fotos von Toten."
+              en: "This page also speaks of bombs and their victims. We show no photos of dead people."
       - type: text
         text:
           de: |
             Nach dieser Seite kannst du erklären, warum sich der Krieg gegen das Reich wendete, und du kennst eine Folge des Krieges für die Menschen in deutschen Städten. Du baust auf der Karte von 1942 auf.
 
-            Auf der Karte war der deutsche Machtbereich 1942 am größten. Zwei Jahre später war er schon geschrumpft. **Warum?** Es gab nicht einen Grund, sondern mehrere, die zusammenkamen.
+            Auf der Karte war der deutsche Machtbereich 1942 am größten. Zwei Jahre später war er schon geschrumpft. **Warum?** Das fragst du nun.
           en: |
             After this page you can explain why the war turned against the Reich, and you know one consequence of the war for people in German cities. You build on the map of 1942.
 
-            On the map the German sphere of power was largest in 1942. Two years later it had already shrunk. **Why?** There was not one reason but several that came together.
+            On the map the German sphere of power was largest in 1942. Two years later it had already shrunk. **Why?** That is what you ask now.
   - type: section
     id: wende
     title: { de: Mehrere Gründe, en: Several reasons }
@@ -28,14 +35,9 @@ blocks:
       - type: text
         text:
           de: |
-            Im Dezember 1941 erklärten das Reich und Japan den USA den Krieg, nachdem Japan Pearl Harbor angegriffen hatte. Damit stand eine Wirtschaft mit riesiger Industrie gegen das Reich. Im Winter 1942/43 schloss die Rote Armee die deutsche Armee in **Stalingrad** ein; sie ergab sich Anfang Februar 1943. Das Reich kämpfte nun an mehreren Fronten: in der Sowjetunion, in Nordafrika und Italien und ab Juni 1944 auch in der Normandie. Die Alliierten, so hießen die Gegner des Reichs, bauten mehr Flugzeuge, Panzer und Schiffe als das Reich.
+            Im Dezember 1941 griff Japan den Flottenstützpunkt Pearl Harbor an, vier Tage später erklärte das Reich den USA den Krieg. Damit stand eine Wirtschaft mit riesiger Industrie gegen das Reich. Im Winter 1942/43 schloss die Rote Armee, das Heer der Sowjetunion, die deutsche Armee in **Stalingrad** ein; sie ergab sich Anfang Februar 1943. Das Reich kämpfte nun an mehreren Fronten: in der Sowjetunion, in Nordafrika und Italien und ab Juni 1944 auch in der Normandie. Die Alliierten, so hießen die Gegner des Reichs, bauten mehr Flugzeuge, Panzer und Schiffe als das Reich.
           en: |
-            In December 1941 the Reich and Japan declared war on the USA after Japan had attacked Pearl Harbor. This put an economy with a huge industry against the Reich. In the winter of 1942/43 the Red Army encircled the German army in **Stalingrad**; it surrendered at the beginning of February 1943. The Reich now fought on several fronts: in the Soviet Union, in North Africa and Italy and from June 1944 also in Normandy. The Allies, as the Reich's opponents were called, built more aircraft, tanks and ships than the Reich.
-      - type: definition
-        term: { de: Alliierte, en: Allies }
-        explanation:
-          de: "Die Gegner des Deutschen Reichs im Zweiten Weltkrieg, vor allem Großbritannien, die Sowjetunion und die USA."
-          en: "The opponents of the German Reich in the Second World War, above all Britain, the Soviet Union and the USA."
+            In December 1941 Japan attacked the naval base of Pearl Harbor, and four days later the Reich declared war on the USA. This put an economy with a huge industry against the Reich. In the winter of 1942/43 the Red Army, the army of the Soviet Union, encircled the German army in **Stalingrad**; it surrendered at the beginning of February 1943. The Reich now fought on several fronts: in the Soviet Union, in North Africa and Italy and from June 1944 also in Normandy. The Allies, as the Reich's opponents were called, built more aircraft, tanks and ships than the Reich.
       - type: multiple-choice
         id: wendegruende
         text:
@@ -53,12 +55,15 @@ blocks:
                 en: "The Reich had to spread its troops and material.",
               }
           - text:
-              { de: "Ein Waffenstillstand mit der Sowjetunion 1942", en: "An armistice with the Soviet Union in 1942" }
+              {
+                de: "Ein Verzicht der USA auf Waffenlieferungen an die Alliierten 1942",
+                en: "A US decision in 1942 to stop supplying weapons to the Allies",
+              }
             correct: false
             info:
               {
-                de: "Es gab keinen Waffenstillstand, der Krieg im Osten ging weiter.",
-                en: "There was no armistice, the war in the east went on.",
+                de: "Im Gegenteil: Die USA lieferten viel Material.",
+                en: "On the contrary: the USA supplied a great deal of material.",
               }
           - text: { de: "Die Niederlage der Armee in Stalingrad", en: "The defeat of the army at Stalingrad" }
             correct: true
@@ -70,19 +75,24 @@ blocks:
         explanation:
           de: "Stalingrad allein entschied den Krieg nicht. Mehrere Gründe wirkten zusammen."
           en: "Stalingrad alone did not decide the war. Several reasons worked together."
+      - type: definition
+        term: { de: Alliierte, en: Allies }
+        explanation:
+          de: "Die Gegner des Deutschen Reichs im Zweiten Weltkrieg, vor allem Großbritannien, die Sowjetunion und die USA."
+          en: "The opponents of the German Reich in the Second World War, above all Britain, the Soviet Union and the USA."
       - type: text
         text:
           de: |
-            **Der Krieg kam nach Hause.** Britische und amerikanische Flugzeuge bombten ab 1942 deutsche Städte, um die Industrie zu treffen und die Menschen zu zermürben. Im Juli 1943 zerstörte der Feuersturm große Teile Hamburgs. Dresden wurde im Februar 1945 angegriffen; die Historikerkommission der Stadt schätzte 2010, dass dabei bis zu 25 000 Menschen starben. Insgesamt starben im Bombenkrieg in Deutschland nach Schätzungen etwa 400 000 bis 600 000 Menschen. Zuvor hatte die deutsche Luftwaffe selbst Städte bombardiert, darunter Warschau, Rotterdam, Coventry und London.
+            **Der Krieg kam nach Hause.** Britische Flugzeuge bombten schon seit 1940 deutsche Städte, ab 1942 mit amerikanischer Hilfe massiv, um die Industrie zu treffen und die Menschen zu zermürben. Im Juli 1943 zerstörte der Feuersturm große Teile Hamburgs. Dresden wurde im Februar 1945 angegriffen; die Historikerkommission der Stadt schätzte 2010, dass dabei etwa 18 000 bis 25 000 Menschen starben. Insgesamt starben im Bombenkrieg in Deutschland nach Schätzungen der Forschung etwa 350 000 bis 600 000 Menschen. Zuvor hatte die deutsche Luftwaffe selbst Städte bombardiert, darunter Warschau, Rotterdam, Coventry und London.
           en: |
-            **The war came home.** From 1942 British and American aircraft bombed German cities to hit industry and wear people down. In July 1943 a firestorm destroyed large parts of Hamburg. Dresden was attacked in February 1945; the city's commission of historians estimated in 2010 that up to 25,000 people died there. In all, an estimated 400,000 to 600,000 people died in the bombing war in Germany. Before that the German air force had itself bombed cities, among them Warsaw, Rotterdam, Coventry and London.
+            **The war came home.** British aircraft had bombed German cities since 1940, from 1942 massively and with American help, to hit industry and wear people down. In July 1943 a firestorm destroyed large parts of Hamburg. Dresden was attacked in February 1945; the city's commission of historians estimated in 2010 that about 18,000 to 25,000 people died there. In all, an estimated 350,000 to 600,000 people died in the bombing war in Germany. Before that the German air force had itself bombed cities, among them Warsaw, Rotterdam, Coventry and London.
       - type: note
         title: { de: Zahlen, en: Numbers }
         blocks:
           - type: text
             text:
-              de: "Alle Zahlen sind Schätzungen der Forschung und hängen davon ab, wen man zählt. Quelle für Dresden: Abschlussbericht der Historikerkommission zur Zahl der Opfer der Luftangriffe auf Dresden, 2010."
-              en: "All numbers are estimates by researchers and depend on whom one counts. Source for Dresden: final report of the commission of historians on the number of victims of the air raids on Dresden, 2010."
+              de: "Alle Zahlen sind Schätzungen der Forschung und hängen davon ab, wen man zählt; Überblicke bieten das Lebendige Museum Online (LeMO) des Deutschen Historischen Museums und die Bundeszentrale für politische Bildung. Quelle für Dresden: Abschlussbericht der Historikerkommission zur Zahl der Opfer der Luftangriffe auf Dresden, 2010."
+              en: "All numbers are estimates by researchers and depend on whom one counts; overviews are given by LeMO of the German Historical Museum and the Federal Agency for Civic Education. Source for Dresden: final report of the commission of historians on the number of victims of the air raids on Dresden, 2010."
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -108,8 +118,8 @@ blocks:
         options:
           - text:
               {
-                de: "Er traf auch Zivilisten in großer Zahl. Zuvor hatte die Luftwaffe selbst Städte wie Warschau und Coventry bombardiert.",
-                en: "It also hit civilians in large numbers. Before that the air force had itself bombed cities such as Warsaw and Coventry.",
+                de: "Die Angriffe trafen auch Wohngebiete, und zuvor hatte die Luftwaffe selbst Städte bombardiert.",
+                en: "The raids also hit residential areas, and before that the air force had itself bombed cities.",
               }
             correct: true
             info:
@@ -119,25 +129,59 @@ blocks:
               }
           - text:
               {
-                de: "Er begann erst 1945 mit dem Angriff auf Dresden.",
-                en: "It began only in 1945 with the attack on Dresden.",
+                de: "Die Angriffe trafen vor allem Fabriken, und die Luftwaffe hatte vorher keine Städte bombardiert.",
+                en: "The raids hit mainly factories, and the air force had not bombed cities before.",
               }
             correct: false
-            info: { de: "Er begann schon 1942, Hamburg war 1943.", en: "It began in 1942, Hamburg was in 1943." }
-          - text: { de: "Er traf nur Fabriken und Soldaten.", en: "It hit only factories and soldiers." }
+            info:
+              {
+                de: "Warschau, Rotterdam und Coventry wurden schon vorher bombardiert.",
+                en: "Warsaw, Rotterdam and Coventry had been bombed before.",
+              }
+          - text:
+              {
+                de: "Die Angriffe begannen erst 1945 und trafen vor allem Soldaten in den Städten.",
+                en: "The raids began only in 1945 and hit mainly soldiers in the cities.",
+              }
             correct: false
-            info: { de: "Die Angriffe zielten auch auf Wohngebiete.", en: "The raids also targeted residential areas." }
+            info:
+              {
+                de: "Sie begannen früher und trafen viele Zivilisten.",
+                en: "They began earlier and hit many civilians.",
+              }
         explanation:
           de: "Das Leid der Zivilbevölkerung ist real und wird nicht gegen das Leid anderer aufgerechnet."
           en: "The suffering of the civilian population is real and is not set against the suffering of others."
-      - type: number
-        id: monate-bis-stalingrad
+      - type: matching
+        id: ereignis-und-bedeutung
         text:
-          de: "Das Reich überfiel die Sowjetunion im Juni 1941, in Stalingrad endeten die Kämpfe Anfang Februar 1943. Wie viele volle Monate lagen ungefähr dazwischen?"
-          en: "The Reich invaded the Soviet Union in June 1941, the fighting at Stalingrad ended in early February 1943. About how many full months lay in between?"
-        answer: 19
-        tolerance: 1
-        unit: { de: Monate, en: months }
+          de: "Welche Bedeutung hatte das Ereignis für den Kriegsverlauf?"
+          en: "What did the event mean for the course of the war?"
+        pairs:
+          - left: { de: Kriegseintritt der USA, en: Entry of the USA }
+            right:
+              {
+                de: "Die Alliierten erhielten die Industrie einer Großmacht.",
+                en: "The Allies gained the industry of a great power.",
+              }
+          - left: { de: Stalingrad, en: Stalingrad }
+            right:
+              {
+                de: "Eine deutsche Armee ergab sich, der Vormarsch im Osten war gebrochen.",
+                en: "A German army surrendered, the advance in the east was broken.",
+              }
+          - left: { de: Landung in der Normandie, en: Landing in Normandy }
+            right:
+              {
+                de: "Im Westen entstand eine zweite Front gegen das Reich.",
+                en: "A second front against the Reich arose in the west.",
+              }
+          - left: { de: Feuersturm in Hamburg, en: Firestorm in Hamburg }
+            right:
+              {
+                de: "Der Krieg erreichte die Zivilbevölkerung in den deutschen Städten.",
+                en: "The war reached the civilian population in the German cities.",
+              }
         explanation:
-          de: "Vom Juni 1941 bis Februar 1943 sind es etwa 19 bis 20 Monate. Der angebliche Blitzkrieg im Osten dauerte weit länger als geplant."
-          en: "From June 1941 to February 1943 is about 19 to 20 months. The supposed Blitzkrieg in the east lasted far longer than planned."
+          de: "Zusammen zeigen die Ereignisse, wie sich die Kräfte verschoben."
+          en: "Together the events show how the balance of forces shifted."

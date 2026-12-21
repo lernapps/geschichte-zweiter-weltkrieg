@@ -122,9 +122,9 @@ blocks:
       - type: text
         text:
           de: |
-            Am 23. August 1939 schlossen das Deutsche Reich und die Sowjetunion einen Nichtangriffspakt, den **Hitler-Stalin-Pakt**. Er blieb nicht der einzige Teil: Ein **geheimes Zusatzprotokoll** teilte Osteuropa auf. Hier steht der wichtigste Satz.
+            Am 23. August 1939 schlossen das Deutsche Reich und die Sowjetunion einen Nichtangriffspakt, den **Hitler-Stalin-Pakt**. Zum Pakt gehörte noch ein zweiter Teil: Ein **geheimes Zusatzprotokoll** teilte Osteuropa auf. Neun Tage später, am 1. September 1939, überfiel das Reich Polen. Hier steht der wichtigste Satz.
           en: |
-            On 23 August 1939 the German Reich and the Soviet Union signed a non-aggression pact, the **Hitler-Stalin Pact**. It was not the only part: a **secret additional protocol** divided up Eastern Europe. Here is the most important sentence.
+            On 23 August 1939 the German Reich and the Soviet Union signed a non-aggression pact, the **Hitler-Stalin Pact**. The pact had a second part: a **secret additional protocol** divided up Eastern Europe. Nine days later, on 1 September 1939, the Reich invaded Poland. Here is the most important sentence.
       - type: quote
         text:
           de: "Für den Fall einer territorialen und politischen Umgestaltung der zum polnischen Staat gehörenden Gebiete werden die Interessensphären Deutschlands und der UdSSR ungefähr durch die Linie der Flüsse Narew, Weichsel und San abgegrenzt."
@@ -178,6 +178,16 @@ blocks:
                 de: "Überrest: ein Vertragstext aus der Zeit selbst",
                 en: "Remains: a treaty text from the time itself",
               }
+      - type: definition
+        term: { de: Überrest, en: Remains }
+        explanation:
+          de: "Eine Quelle, die aus der Zeit selbst stammt und nicht für spätere Leser gemacht wurde, zum Beispiel ein Vertragstext. Eine Quelle, die absichtlich für spätere Zeiten erzählt, heißt Tradition."
+          en: "A source that comes from the time itself and was not made for later readers, for example a treaty text. A source that tells deliberately for later times is called tradition."
+      - type: definition
+        term: { de: Wehrmacht, en: Wehrmacht }
+        explanation:
+          de: "Die Streitkräfte des Deutschen Reichs von 1935 bis 1945: Heer, Marine und Luftwaffe."
+          en: "The armed forces of the German Reich from 1935 to 1945: army, navy and air force."
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -226,19 +236,23 @@ blocks:
               }
         distractors:
           - { de: "Deutschland musste Reparationen zahlen.", en: "Germany had to pay reparations." }
+          - {
+              de: "Der Völkerbund musste einem Austritt zustimmen.",
+              en: "The League of Nations had to agree to a withdrawal.",
+            }
         explanation:
           de: "Jeder Schritt brach eine bestimmte Zusage. Wer Verträge Schritt für Schritt bricht, merkt, wie weit er gehen kann. Die Reparationen waren nicht Ziel dieser Schritte."
           en: "Each step broke a particular promise. Whoever breaks treaties step by step finds out how far he can go. Reparations were not the aim of these steps."
       - type: multiple-choice
         id: karte-lesen
         text:
-          de: "Die Karte zeigt das Reich 1937, 1938 und im März 1939. Welche Aussagen dazu stimmen?"
-          en: "The map shows the Reich in 1937, 1938 and in March 1939. Which statements are correct?"
+          de: "Welche Aussagen über die Ausdehnung des Reichs 1938 und im März 1939 stimmen?"
+          en: "Which statements about the extent of the Reich in 1938 and in March 1939 are correct?"
         options:
           - text:
               {
-                de: "Österreich kam 1938 zum Reich, ohne dass ein Krieg geführt wurde.",
-                en: "Austria joined the Reich in 1938 without a war being fought.",
+                de: "Österreich kam 1938 zum Reich, ohne dass es dafür einen Krieg gab.",
+                en: "Austria joined the Reich in 1938 without a war being fought for it.",
               }
             correct: true
             info:
@@ -248,8 +262,8 @@ blocks:
               }
           - text:
               {
-                de: "Das Sudetenland eroberte die Wehrmacht 1938 in einem Krieg.",
-                en: "The army conquered the Sudetenland in a war in 1938.",
+                de: "Das Sudetengebiet kam 1938 zum Reich, nachdem die Wehrmacht die Tschechoslowakei besiegt hatte.",
+                en: "The Sudetenland joined the Reich in 1938 after the army had defeated Czechoslovakia.",
               }
             correct: false
             info:
@@ -259,15 +273,15 @@ blocks:
               }
           - text:
               {
-                de: "Böhmen und Mähren kamen 1939 dazu, obwohl in München nur vom Sudetengebiet die Rede war.",
-                en: "Bohemia and Moravia were added in 1939, although Munich had only dealt with the Sudetenland.",
+                de: "Böhmen und Mähren wurden im März 1939 besetzt, obwohl das Münchner Abkommen nur das Sudetengebiet betraf.",
+                en: "Bohemia and Moravia were occupied in March 1939 although the Munich Agreement had dealt only with the Sudetenland.",
               }
             correct: true
             info: { de: "Damit war das Münchner Abkommen gebrochen.", en: "That broke the Munich Agreement." }
           - text:
               {
-                de: "Die Slowakei wurde im März 1939 ein Teil des Deutschen Reichs.",
-                en: "Slovakia became part of the German Reich in March 1939.",
+                de: "Die Slowakei wurde im März 1939 ein Teil des Reichs, so wie Österreich im Jahr davor.",
+                en: "Slovakia became part of the Reich in March 1939, like Austria the year before.",
               }
             correct: false
             info:
@@ -281,55 +295,50 @@ blocks:
       - type: single-choice
         id: zusatzprotokoll
         text:
-          de: "Das geheime Zusatzprotokoll legt eine Linie fest. Was folgt daraus für Polen?"
-          en: "The secret additional protocol fixes a line. What follows from it for Poland?"
-        material:
-          - type: text
-            text:
-              de: "Die Linie der Flüsse Narew, Weichsel und San grenzt „Interessensphären“ ab, falls Polen „umgestaltet“ wird."
-              en: 'The line of the rivers Narew, Vistula and San separates "spheres of interest" if Poland is "rearranged".'
+          de: "Das Zusatzprotokoll teilte Osteuropa in Einflussbereiche auf. Warum hielten beide Staaten es geheim?"
+          en: "The additional protocol divided Eastern Europe into spheres of influence. Why did both states keep it secret?"
         options:
           - text:
               {
-                de: "Beide Staaten rechneten damit, Polen unter sich aufzuteilen.",
-                en: "Both states counted on dividing Poland between themselves.",
+                de: "Der öffentliche Teil des Pakts sprach nur von Nichtangriff und hätte dazu im Widerspruch gestanden.",
+                en: "The public part of the pact spoke only of non-aggression and would have contradicted it.",
               }
             correct: true
             info:
               {
-                de: "Wer die Gebiete schon vorher aufteilt, plant den Angriff mit.",
-                en: "Whoever divides the areas beforehand is planning the attack.",
+                de: "Wer Gebiete heimlich aufteilt, kann nicht öffentlich Frieden versprechen.",
+                en: "Whoever secretly divides territory cannot publicly promise peace.",
               }
           - text:
               {
-                de: "Beide Staaten wollten Polens Grenzen im Krieg schützen.",
-                en: "Both states wanted to protect Poland's borders in a war.",
+                de: "Das Protokoll enthielt Truppenstärken und Marschpläne, die dem Gegner nützen konnten.",
+                en: "The protocol contained troop strengths and marching plans that could help the enemy.",
               }
             correct: false
             info:
               {
-                de: "Der Text schützt nichts, er teilt Einflussbereiche auf.",
-                en: "The text protects nothing, it divides spheres of influence.",
+                de: "Der Text legt Einflusssphären fest, keine Truppenbewegungen.",
+                en: "The text fixes spheres of influence, not troop movements.",
               }
           - text:
               {
-                de: "Die Sowjetunion sollte nur den Norden Polens zurückbekommen.",
-                en: "The Soviet Union was only to get the north of Poland back.",
+                de: "Das Protokoll sollte erst nach dem Krieg in Kraft treten und war deshalb nicht öffentlich.",
+                en: "The protocol was to take effect only after the war and was therefore not public.",
               }
             correct: false
             info:
               {
-                de: "Die Linie läuft durch das ganze Land von Nord nach Süd.",
-                en: "The line runs through the whole country from north to south.",
+                de: "Es sollte gelten, falls Polen umgestaltet wird, also bald.",
+                en: "It was to apply if Poland was rearranged, so soon.",
               }
         explanation:
-          de: "Das Protokoll blieb geheim, weil es den öffentlichen Teil des Pakts Lügen strafte: Dort war nur von Nichtangriff die Rede."
-          en: "The protocol stayed secret because it contradicted the public part of the pact, which spoke only of non-aggression."
+          de: "Das Protokoll blieb geheim, weil es den öffentlichen Teil des Pakts Lügen strafte."
+          en: "The protocol stayed secret because it contradicted the public part of the pact."
       - type: number
         id: tage-bis-zum-krieg
         text:
-          de: "Der Pakt wurde am 23. August 1939 unterzeichnet, der Überfall auf Polen begann am 1. September 1939. Wie viele Tage lagen dazwischen?"
-          en: "The pact was signed on 23 August 1939, and the invasion of Poland began on 1 September 1939. How many days lay in between?"
+          de: "Der Pakt wurde am 23. August 1939 unterzeichnet. Wie viele Tage später begann der Überfall auf Polen?"
+          en: "The pact was signed on 23 August 1939. How many days later did the invasion of Poland begin?"
         answer: 9
         tolerance: 0
         unit: { de: Tage, en: days }

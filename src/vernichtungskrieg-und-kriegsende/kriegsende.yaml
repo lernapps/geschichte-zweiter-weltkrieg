@@ -11,16 +11,23 @@ blocks:
     id: einstieg
     title: { de: Die Karte schrumpft, en: The map shrinks }
     blocks:
+      - type: note
+        title: { de: Hinweis, en: Note }
+        blocks:
+          - type: text
+            text:
+              de: "Diese Seite spricht von Tod und Zerstörung im Krieg. Wir zeigen keine Fotos von Toten."
+              en: "This page speaks of death and destruction in the war. We show no photos of dead people."
       - type: text
         text:
           de: |
             Nach dieser Seite kannst du beschreiben, wie der Krieg in Europa endete, und eine Bilanz ziehen. Du baust auf der Karte von 1942 und dem Kapitel zum Vernichtungskrieg auf.
 
-            Ab 1943 wurde der deutsche Machtbereich kleiner. Die Rote Armee drängte von Osten vor, die Westalliierten kamen 1944 in Frankreich an Land. Im Januar 1945 erreichte die Rote Armee deutsches Gebiet. Die Karte zeigt, was 1945 von 1942 übrig war.
+            Ab 1943 wurde der deutsche Machtbereich kleiner. Die Rote Armee drängte von Osten vor, die Westalliierten kamen 1944 in Frankreich an Land. Schon im Herbst 1944 erreichte die Rote Armee, das Heer der Sowjetunion, Ostpreußen. Die Karte zeigt den Machtbereich 1942 und das Land im Mai 1945.
           en: |
-            After this page you can describe how the war in Europe ended and draw up a balance. You build on the map of 1942 and the chapter on the war of annihilation.
+            After this page you can describe how the war in Europe ended and take stock. You build on the map of 1942 and the chapter on the war of annihilation.
 
-            From 1943 the German sphere of power became smaller. The Red Army pushed forward from the east, and the Western Allies landed in France in 1944. In January 1945 the Red Army reached German territory. The map shows what was left in 1945 of 1942.
+            From 1943 the German sphere of power became smaller. The Red Army pushed forward from the east, and the Western Allies landed in France in 1944. As early as autumn 1944 the Red Army, the army of the Soviet Union, reached East Prussia. The map shows the sphere of power in 1942 and the country in May 1945.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -85,13 +92,13 @@ blocks:
       - type: text
         text:
           de: |
-            Am 30. April 1945 nahm sich Hitler in Berlin das Leben. Die Wehrmacht unterschrieb am 7. Mai in Reims und am 8. Mai in Berlin-Karlshorst die **bedingungslose Kapitulation**. Das heißt: Sie ergab sich, ohne Bedingungen stellen zu können. Die Alliierten übernahmen die Regierungsgewalt und teilten Deutschland in Besatzungszonen. In Asien ging der Krieg noch bis zum September weiter.
+            Am 30. April 1945 nahm sich Hitler in Berlin das Leben. Die Wehrmacht unterschrieb am 7. Mai in Reims und am 8. Mai in Berlin-Karlshorst die **bedingungslose Kapitulation**. Das heißt: Sie ergab sich, ohne Bedingungen stellen zu können. Am 5. Juni 1945 übernahmen die Alliierten förmlich die Regierungsgewalt und teilten Deutschland in Besatzungszonen. In Asien ging der Krieg noch bis zum September weiter.
 
-            **Bilanz:** Schätzungen der Forschung reichen von etwa 60 bis über 80 Millionen Toten, die meisten Zivilisten. Besonders viele Opfer hatten die Sowjetunion und Polen. Viele Städte lagen in Trümmern, Millionen Menschen hatten ihre Heimat verloren. Die Verbrechen, vor allem der Mord an den Jüdinnen und Juden Europas, waren ungeheuer.
+            **Bilanz:** Schätzungen der Forschung reichen von etwa 60 bis über 80 Millionen Toten, die meisten Zivilisten. Besonders viele Opfer hatten die Sowjetunion und Polen. Die Schätzungen stammen aus Überblicken des Deutschen Historischen Museums und der Bundeszentrale für politische Bildung. Viele Städte lagen in Trümmern, Millionen Menschen hatten ihre Heimat verloren. Die Verbrechen, vor allem der Mord an den Jüdinnen und Juden Europas, waren unfassbar.
           en: |
-            On 30 April 1945 Hitler took his own life in Berlin. The Wehrmacht signed the **unconditional surrender** on 7 May in Reims and on 8 May in Berlin-Karlshorst. That means it surrendered without being able to set conditions. The Allies took over the government and divided Germany into occupation zones. In Asia the war went on until September.
+            On 30 April 1945 Hitler took his own life in Berlin. The Wehrmacht signed the **unconditional surrender** on 7 May in Reims and on 8 May in Berlin-Karlshorst. That means it surrendered without being able to set conditions. On 5 June 1945 the Allies formally took over the government and divided Germany into occupation zones. In Asia the war went on until September.
 
-            **Balance:** estimates of research range from about 60 to over 80 million dead, most of them civilians. The Soviet Union and Poland had especially many victims. Many cities lay in ruins, millions of people had lost their homes. The crimes, above all the murder of the Jews of Europe, were immense.
+            **Toll:** estimates of research range from about 60 to over 80 million dead, most of them civilians. The Soviet Union and Poland had especially many victims. The estimates come from overviews by the German Historical Museum and the Federal Agency for Civic Education. Many cities lay in ruins, millions of people had lost their homes. The crimes, above all the murder of the Jews of Europe, were beyond comprehension.
       - type: definition
         term: { de: Bedingungslose Kapitulation, en: Unconditional surrender }
         explanation:
@@ -108,22 +115,22 @@ blocks:
           en: "Put these events in order, earliest first."
         items:
           - { de: Die Alliierten landen in der Normandie, en: The Allies land in Normandy }
-          - { de: Die Rote Armee erreicht deutsches Gebiet, en: The Red Army reaches German territory }
+          - { de: Die Rote Armee erreicht Ostpreußen, en: The Red Army reaches East Prussia }
           - { de: Hitler nimmt sich das Leben, en: Hitler takes his own life }
           - { de: Die Wehrmacht kapituliert bedingungslos, en: The Wehrmacht surrenders unconditionally }
         explanation:
-          de: "Normandie Juni 1944, deutsches Gebiet Januar 1945, Hitlers Tod 30. April, Kapitulation 8. Mai 1945."
-          en: "Normandy June 1944, German territory January 1945, Hitler's death 30 April, surrender 8 May 1945."
+          de: "Normandie Juni 1944, Ostpreußen Oktober 1944, Hitlers Tod 30. April, Kapitulation 8. Mai 1945."
+          en: "Normandy June 1944, East Prussia October 1944, Hitler's death 30 April, surrender 8 May 1945."
       - type: multiple-choice
         id: karte-vergleich
         text:
-          de: "Die Karte zeigt den Machtbereich 1942 und Mai 1945. Welche Aussagen stimmen?"
-          en: "The map shows the sphere of power in 1942 and May 1945. Which statements are correct?"
+          de: "Welche Aussagen über den deutschen Machtbereich 1942 und das Land im Mai 1945 stimmen?"
+          en: "Which statements about the German sphere of power in 1942 and the country in May 1945 are correct?"
         options:
           - text:
               {
-                de: "1945 liegt nur noch Deutschland auf der Karte, und es ist besetzt.",
-                en: "In 1945 only Germany is left on the map, and it is occupied.",
+                de: "Im Mai 1945 stand von den eroberten Ländern keines mehr unter deutscher Herrschaft, und Deutschland war besetzt.",
+                en: "In May 1945 none of the conquered countries was under German rule any more, and Germany was occupied.",
               }
             correct: true
             info:
@@ -133,26 +140,22 @@ blocks:
               }
           - text:
               {
-                de: "Das Gebiet östlich von Oder und Neiße gehört 1945 noch zum Deutschen Reich.",
-                en: "The area east of the Oder and Neisse still belongs to the German Reich in 1945.",
+                de: "Das Gebiet östlich von Oder und Neiße stand im Mai 1945 noch unter deutscher Verwaltung.",
+                en: "The area east of the Oder and Neisse was still under German administration in May 1945.",
               }
             correct: false
             info:
               {
-                de: "Es steht unter polnischer und sowjetischer Verwaltung.",
-                en: "It is under Polish and Soviet administration.",
+                de: "Die Rote Armee hatte es besetzt, es kam unter polnische und sowjetische Verwaltung.",
+                en: "The Red Army had occupied it, and it came under Polish and Soviet administration.",
               }
           - text:
               {
-                de: "Italien, Ungarn und Rumänien sind 1945 keine Verbündeten des Reichs mehr.",
-                en: "Italy, Hungary and Romania are no longer allies of the Reich in 1945.",
+                de: "Rumänien und Bulgarien kämpften 1945 nicht mehr an der Seite des Reichs.",
+                en: "Romania and Bulgaria no longer fought on the side of the Reich in 1945.",
               }
             correct: true
-            info:
-              {
-                de: "Sie waren 1943 und 1944 ausgeschieden oder auf die andere Seite gewechselt.",
-                en: "They had dropped out or changed sides in 1943 and 1944.",
-              }
+            info: { de: "Beide wechselten 1944 die Seite.", en: "Both changed sides in 1944." }
         explanation:
           de: "Die Karte zeigt den Zusammenbruch: erst fiel der Machtbereich zurück, dann Deutschland selbst."
           en: "The map shows the collapse: first the sphere of power fell back, then Germany itself."
@@ -164,38 +167,38 @@ blocks:
         options:
           - text:
               {
-                de: "Die Wehrmacht ergab sich, ohne Bedingungen stellen zu können, und die Alliierten übernahmen die Gewalt.",
-                en: "The Wehrmacht surrendered without being able to set conditions and the Allies took over power.",
+                de: "Die Wehrmacht ergab sich ohne Bedingungen, und die Alliierten bestimmten, was geschah.",
+                en: "The Wehrmacht surrendered without conditions, and the Allies decided what happened.",
               }
             correct: true
             info: { de: "Es gab keinen Verhandlungsfrieden.", en: "There was no negotiated peace." }
           - text:
               {
-                de: "Deutschland schloss mit den Alliierten einen Friedensvertrag.",
-                en: "Germany made a peace treaty with the Allies.",
+                de: "Die Wehrmacht ergab sich, nachdem beide Seiten einen Waffenstillstand ausgehandelt hatten.",
+                en: "The Wehrmacht surrendered after both sides had negotiated an armistice.",
+              }
+            correct: false
+            info: { de: "Es wurde nichts ausgehandelt.", en: "Nothing was negotiated." }
+          - text:
+              {
+                de: "Deutschland und die Alliierten schlossen im Mai 1945 gemeinsam einen Friedensvertrag.",
+                en: "Germany and the Allies made a peace treaty together in May 1945.",
               }
             correct: false
             info:
               {
-                de: "Einen Friedensvertrag gab es erst viel später, 1990 im Zwei-plus-Vier-Vertrag.",
-                en: "A peace settlement came much later, in 1990 in the Two-plus-Four Treaty.",
+                de: "Die Kriegsfolgen regelte erst 1990 der Zwei-plus-Vier-Vertrag, der „Vertrag über die abschließende Regelung in bezug auf Deutschland“.",
+                en: "The consequences of the war were settled only in 1990 by the Two-plus-Four Treaty, the Treaty on the Final Settlement with Respect to Germany.",
               }
-          - text:
-              {
-                de: "Nur das Heer ergab sich, die Regierung blieb im Amt.",
-                en: "Only the army surrendered, the government stayed in office.",
-              }
-            correct: false
-            info: { de: "Die Alliierten übernahmen die Regierungsgewalt.", en: "The Allies took over government." }
         explanation:
           de: "Das Wort sagt, dass der Besiegte nichts aushandeln kann."
           en: "The word says the defeated side can negotiate nothing."
       - type: true-false
-        id: krieg-uebermall-aus
+        id: krieg-ueberall-aus
         text:
-          de: "Mit der Kapitulation vom 8. Mai 1945 war der Zweite Weltkrieg überall beendet."
-          en: "With the surrender of 8 May 1945 the Second World War was over everywhere."
-        answer: false
+          de: "Nach der Kapitulation vom 8. Mai 1945 wurde in Asien noch gekämpft."
+          en: "After the surrender of 8 May 1945 fighting still went on in Asia."
+        answer: true
         explanation:
           de: "In Asien kämpfte Japan weiter. Der Krieg endete dort erst im August und September 1945."
           en: "In Asia Japan went on fighting. The war ended there only in August and September 1945."
