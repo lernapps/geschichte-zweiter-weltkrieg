@@ -1,0 +1,254 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Der 8. Mai: Niederlage oder Befreiung?"
+  en: "8 May: defeat or liberation?"
+description:
+  de: "Ein Datum aus drei Sichten lesen und ein begründetes Urteil fällen."
+  en: "Reading one date from three views and forming a reasoned judgement."
+competencies: [kriegsende-1945]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Die Leitfrage, en: The key question }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage dieses Kapitels: War der 8. Mai 1945 eine Niederlage oder eine Befreiung?**
+
+            Nach dieser Seite kannst du sagen, wie Menschen in Deutschland, in der Sowjetunion und in Polen den Tag sehen, und dein Urteil begründen. Du baust auf der Kapitulation von der Seite davor auf.
+          en: |
+            **Key question of this chapter: Was 8 May 1945 a defeat or a liberation?**
+
+            After this page you can say how people in Germany, in the Soviet Union and in Poland see the day, and justify your judgement. You build on the surrender from the page before.
+  - type: section
+    id: quelle
+    title: { de: Drei Sichten, en: Three views }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Deutsche Sicht:** Für viele Deutsche bedeutete der Tag 1945 Niederlage, Hunger, Angst und Verlust. Andere waren erleichtert, dass die Kämpfe endeten. Für die Verfolgten des NS-Regimes und für Menschen im Widerstand war er die Befreiung.
+
+            **Sowjetische Sicht:** In der Sowjetunion feierte man den Sieg über das Deutsche Reich am 9. Mai. Wegen der Zeitverschiebung war die Kapitulation dort schon nach Mitternacht. Der Sieg stand für die Opfer von Millionen Menschen.
+
+            **Polnische Sicht:** Für Polen endete die deutsche Besatzung, unter der Millionen Menschen ermordet worden waren. Doch Polen verlor seine Gebiete im Osten an die Sowjetunion und geriet unter sowjetischen Einfluss. Befreiung und neue Abhängigkeit lagen eng beieinander.
+          en: |
+            **German view:** For many Germans the day meant defeat, hunger, fear and loss in 1945. Others were relieved that the fighting ended. For the persecuted of the Nazi regime and for people in the resistance it was liberation.
+
+            **Soviet view:** In the Soviet Union the victory over the German Reich was celebrated on 9 May. Because of the time difference the surrender was already after midnight there. The victory stood for the sacrifice of millions of people.
+
+            **Polish view:** For Poland the German occupation ended, under which millions of people had been murdered. But Poland lost its areas in the east to the Soviet Union and came under Soviet influence. Liberation and new dependence lay close together.
+      - type: quote
+        text:
+          de: "Der 8. Mai war ein Tag der Befreiung. Er hat uns alle befreit von dem menschenverachtenden System der nationalsozialistischen Gewaltherrschaft. […] Wir dürfen den 8. Mai 1945 nicht vom 30. Januar 1933 trennen."
+          en: "8 May was a day of liberation. It freed all of us from the inhuman system of Nazi tyranny. […] We must not separate 8 May 1945 from 30 January 1933."
+        origin:
+          author: Richard von Weizsäcker
+          work:
+            {
+              de: "Rede im Bundestag zum 40. Jahrestag der Beendigung des Zweiten Weltkrieges",
+              en: "Speech in the Bundestag on the 40th anniversary of the end of the Second World War",
+            }
+          year: 1985
+        source:
+          {
+            de: "Zitat nach § 51 UrhG, Abschrift der Chronik der Mauer, https://www.chronik-der-mauer.de/system/files/dokument_pdf/57369_cdm-850508-weizsaecker-rede.pdf; englisch: eigene Übersetzung",
+            en: "Quotation under § 51 of the German copyright act, transcript by the Chronik der Mauer, https://www.chronik-der-mauer.de/system/files/dokument_pdf/57369_cdm-850508-weizsaecker-rede.pdf; English: own translation",
+          }
+        licence: Zitat
+      - type: table
+        caption: { de: Quellenkärtchen zur Rede von 1985, en: Source card for the speech of 1985 }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Zwei Sätze aus einer Rede", en: "Two sentences from a speech" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Richard von Weizsäcker, damals Bundespräsident",
+                en: "Richard von Weizsäcker, then Federal President",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - {
+                de: "8. Mai 1985, vierzig Jahre nach dem Kriegsende",
+                en: "8 May 1985, forty years after the end of the war",
+              }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für den Bundestag und die Öffentlichkeit der Bundesrepublik",
+                en: "For the Bundestag and the public of the Federal Republic",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Er wollte eine gemeinsame Sicht auf den 8. Mai anbieten: erst Befreiung, und zugleich ein Anlass zu fragen, wie es zur Diktatur kam.",
+                en: "He wanted to offer a shared view of 8 May: first liberation, and at the same time a reason to ask how the dictatorship came about.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Überrest einer Erinnerungsdebatte, aber keine Quelle für das, was Menschen 1945 empfanden",
+                en: "Remains of a debate on memory, but not a source for what people felt in 1945",
+              }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: matching
+        id: sicht-und-aussage
+        text:
+          de: "Welche Aussage passt zu welcher Sicht auf den 8. Mai?"
+          en: "Which statement fits which view of 8 May?"
+        pairs:
+          - left: { de: Sowjetische Sicht, en: Soviet view }
+            right:
+              {
+                de: "Der Sieg wird am 9. Mai gefeiert und erinnert an die Opfer.",
+                en: "The victory is celebrated on 9 May and recalls the victims.",
+              }
+          - left: { de: Polnische Sicht, en: Polish view }
+            right:
+              {
+                de: "Die Besatzung endet, aber das Land verliert den Osten und gerät unter sowjetischen Einfluss.",
+                en: "The occupation ends, but the country loses the east and comes under Soviet influence.",
+              }
+          - left: { de: Sicht der Verfolgten, en: View of the persecuted }
+            right:
+              {
+                de: "Der Tag beendet die Herrschaft, die sie verfolgt hat.",
+                en: "The day ends the rule that persecuted them.",
+              }
+          - left: { de: Sicht vieler Deutscher 1945, en: View of many Germans in 1945 }
+            right:
+              {
+                de: "Die Niederlage bringt Hunger, Angst und Verlust, aber auch das Ende der Kämpfe.",
+                en: "Defeat brings hunger, fear and loss, but also the end of the fighting.",
+              }
+        explanation:
+          de: "Dasselbe Datum, verschiedene Erfahrungen. Keine Sicht macht die anderen ungültig."
+          en: "The same date, different experiences. No view cancels the others."
+      - type: number
+        id: jahre-diktatur
+        text:
+          de: "Weizsäcker sagt, man dürfe den 8. Mai 1945 nicht vom 30. Januar 1933 trennen, dem Tag, an dem Hitler Reichskanzler wurde. Wie viele volle Jahre lagen dazwischen?"
+          en: "Weizsäcker says one must not separate 8 May 1945 from 30 January 1933, the day Hitler became chancellor. How many full years lay in between?"
+        answer: 12
+        tolerance: 0
+        unit: { de: Jahre, en: years }
+        mistakes:
+          - answer: 13
+            message:
+              {
+                de: "Von Januar 1933 bis Mai 1945 sind es zwölf Jahre und gut drei Monate, also zwölf volle Jahre.",
+                en: "From January 1933 to May 1945 is twelve years and a little over three months, so twelve full years.",
+              }
+        explanation:
+          de: "Zwölf volle Jahre: Die Diktatur war die Vorgeschichte der Kapitulation."
+          en: "Twelve full years: the dictatorship was the prehistory of the surrender."
+      - type: single-choice
+        id: rede-einordnen
+        text:
+          de: "Was kann man aus Weizsäckers Rede von 1985 lernen?"
+          en: "What can you learn from Weizsäcker's speech of 1985?"
+        options:
+          - text:
+              {
+                de: "Wie die Bundesrepublik 1985 den 8. Mai deuten wollte. Was Menschen 1945 empfanden, zeigt sie nicht.",
+                en: "How the Federal Republic wanted to interpret 8 May in 1985. It does not show what people felt in 1945.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Rede ist vierzig Jahre später gehalten, ein Urteil im Rückblick.",
+                en: "The speech was given forty years later, a judgement in hindsight.",
+              }
+          - text:
+              {
+                de: "Dass alle Deutschen den 8. Mai 1945 als Befreiung erlebten.",
+                en: "That all Germans experienced 8 May 1945 as liberation.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Rede deutet den Tag. Sie behauptet nicht, jeder habe ihn so empfunden.",
+                en: "The speech interprets the day. It does not claim everyone felt it so.",
+              }
+          - text: { de: "Dass der Krieg 1945 in Asien zu Ende ging.", en: "That the war ended in Asia in 1945." }
+            correct: false
+            info: { de: "Davon handelt die Rede nicht.", en: "The speech is not about that." }
+        explanation:
+          de: "Das Kärtchen fragt „Wann?“ und „Für wen?“: Das ist 1985 und die Bundesrepublik."
+          en: 'The card asks "When?" and "For whom?": that is 1985 and the Federal Republic.'
+      - type: multiple-choice
+        id: urteilsbelege
+        text:
+          de: "Welche Belege stützen das Urteil „Der 8. Mai war auch eine Befreiung“?"
+          en: 'Which pieces of evidence support the judgement "8 May was also a liberation"?'
+        options:
+          - text:
+              {
+                de: "Das nationalsozialistische Regime verlor seine Macht und verfolgte niemanden mehr.",
+                en: "The Nazi regime lost its power and persecuted no one any more.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das war für die Verfolgten das Ende der Verfolgung.",
+                en: "For the persecuted it was the end of persecution.",
+              }
+          - text: { de: "In Polen endete die deutsche Besatzung.", en: "In Poland the German occupation ended." }
+            correct: true
+            info:
+              {
+                de: "Das Morden und der Terror der Besatzung endeten.",
+                en: "The killing and terror of the occupation ended.",
+              }
+          - text:
+              {
+                de: "Viele Deutsche verloren 1945 ihre Heimat im Osten.",
+                en: "Many Germans lost their homes in the east in 1945.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das ist ein Beleg für Leid, spricht aber für das Urteil Niederlage, nicht für Befreiung.",
+                en: "That is evidence of suffering, but it supports the judgement of defeat, not liberation.",
+              }
+        explanation:
+          de: "Ein Beleg muss zu dem Urteil passen, das er stützen soll."
+          en: "Evidence must fit the judgement it is meant to support."
+      - type: single-choice
+        id: urteil-kapitel
+        text:
+          de: "Welche Antwort auf die Leitfrage ist am besten begründet?"
+          en: "Which answer to the key question is best supported?"
+        options:
+          - text:
+              {
+                de: "Für Deutsche war es eine Niederlage, die zugleich die Befreiung von der Diktatur brachte. Für die Verfolgten und für die besetzten Länder war es vor allem eine Befreiung.",
+                en: "For Germans it was a defeat that at the same time brought liberation from dictatorship. For the persecuted and for the occupied countries it was above all a liberation.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das Urteil unterscheidet, für wen und in welcher Hinsicht.",
+                en: "The judgement distinguishes for whom and in what respect.",
+              }
+          - text:
+              {
+                de: "Es war nur eine Niederlage, weil Deutschland den Krieg verlor.",
+                en: "It was only a defeat because Germany lost the war.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das übersieht die Menschen, die unter dem Regime und der Besatzung litten.",
+                en: "That overlooks the people who suffered under the regime and the occupation.",
+              }
+          - text: { de: "Es war für alle Menschen in Europa dasselbe.", en: "It was the same for everyone in Europe." }
+            correct: false
+            info: { de: "Die drei Sichten zeigen Unterschiede.", en: "The three views show differences." }
+        explanation:
+          de: "Ein gutes Urteil lässt Verschiedenes nebeneinander stehen und begründet seine Gewichtung."
+          en: "A good judgement lets different things stand side by side and justifies its weighting."

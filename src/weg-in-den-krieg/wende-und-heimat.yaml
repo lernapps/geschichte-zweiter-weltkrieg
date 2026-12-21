@@ -36,23 +36,6 @@ blocks:
         explanation:
           de: "Die Gegner des Deutschen Reichs im Zweiten Weltkrieg, vor allem Großbritannien, die Sowjetunion und die USA."
           en: "The opponents of the German Reich in the Second World War, above all Britain, the Soviet Union and the USA."
-      - type: text
-        text:
-          de: |
-            **Der Krieg kam nach Hause.** Britische und amerikanische Flugzeuge bombten ab 1942 deutsche Städte, um die Industrie zu treffen und die Menschen zu zermürben. Im Juli 1943 zerstörte der Feuersturm große Teile Hamburgs. Dresden wurde im Februar 1945 angegriffen; die Historikerkommission der Stadt schätzte 2010, dass dabei bis zu 25 000 Menschen starben. Insgesamt starben im Bombenkrieg in Deutschland nach Schätzungen etwa 400 000 bis 600 000 Menschen. Zuvor hatte die deutsche Luftwaffe selbst Städte bombardiert, darunter Warschau, Rotterdam, Coventry und London.
-          en: |
-            **The war came home.** From 1942 British and American aircraft bombed German cities to hit industry and wear people down. In July 1943 a firestorm destroyed large parts of Hamburg. Dresden was attacked in February 1945; the city's commission of historians estimated in 2010 that up to 25,000 people died there. In all, an estimated 400,000 to 600,000 people died in the bombing war in Germany. Before that the German air force had itself bombed cities, among them Warsaw, Rotterdam, Coventry and London.
-      - type: note
-        title: { de: Zahlen, en: Numbers }
-        blocks:
-          - type: text
-            text:
-              de: "Alle Zahlen sind Schätzungen der Forschung und hängen davon ab, wen man zählt. Quelle für Dresden: Abschlussbericht der Historikerkommission zur Zahl der Opfer der Luftangriffe auf Dresden, 2010."
-              en: "All numbers are estimates by researchers and depend on whom one counts. Source for Dresden: final report of the commission of historians on the number of victims of the air raids on Dresden, 2010."
-  - type: section
-    id: uebung
-    title: { de: Übung, en: Practice }
-    blocks:
       - type: multiple-choice
         id: wendegruende
         text:
@@ -87,6 +70,23 @@ blocks:
         explanation:
           de: "Stalingrad allein entschied den Krieg nicht. Mehrere Gründe wirkten zusammen."
           en: "Stalingrad alone did not decide the war. Several reasons worked together."
+      - type: text
+        text:
+          de: |
+            **Der Krieg kam nach Hause.** Britische und amerikanische Flugzeuge bombten ab 1942 deutsche Städte, um die Industrie zu treffen und die Menschen zu zermürben. Im Juli 1943 zerstörte der Feuersturm große Teile Hamburgs. Dresden wurde im Februar 1945 angegriffen; die Historikerkommission der Stadt schätzte 2010, dass dabei bis zu 25 000 Menschen starben. Insgesamt starben im Bombenkrieg in Deutschland nach Schätzungen etwa 400 000 bis 600 000 Menschen. Zuvor hatte die deutsche Luftwaffe selbst Städte bombardiert, darunter Warschau, Rotterdam, Coventry und London.
+          en: |
+            **The war came home.** From 1942 British and American aircraft bombed German cities to hit industry and wear people down. In July 1943 a firestorm destroyed large parts of Hamburg. Dresden was attacked in February 1945; the city's commission of historians estimated in 2010 that up to 25,000 people died there. In all, an estimated 400,000 to 600,000 people died in the bombing war in Germany. Before that the German air force had itself bombed cities, among them Warsaw, Rotterdam, Coventry and London.
+      - type: note
+        title: { de: Zahlen, en: Numbers }
+        blocks:
+          - type: text
+            text:
+              de: "Alle Zahlen sind Schätzungen der Forschung und hängen davon ab, wen man zählt. Quelle für Dresden: Abschlussbericht der Historikerkommission zur Zahl der Opfer der Luftangriffe auf Dresden, 2010."
+              en: "All numbers are estimates by researchers and depend on whom one counts. Source for Dresden: final report of the commission of historians on the number of victims of the air raids on Dresden, 2010."
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
       - type: ordering
         id: wendepunkte
         text:

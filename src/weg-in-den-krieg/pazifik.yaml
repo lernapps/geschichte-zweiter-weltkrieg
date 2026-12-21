@@ -76,6 +76,24 @@ blocks:
         explanation:
           de: "China 1937, Pearl Harbor 7. Dezember 1941, Kriegserklärung des Reichs vier Tage später, Midway Juni 1942, Kapitulation August 1945."
           en: "China 1937, Pearl Harbor 7 December 1941, the Reich's declaration of war four days later, Midway June 1942, surrender August 1945."
+      - type: number
+        id: jahre-china
+        text:
+          de: "Japan führte seit 1937 Krieg gegen China. Wie viele Jahre dauerte dieser Krieg bis zum Angriff auf Pearl Harbor im Dezember 1941?"
+          en: "Japan had been at war with China since 1937. How many years did this war last until the attack on Pearl Harbor in December 1941?"
+        answer: 4
+        tolerance: 0
+        unit: { de: Jahre, en: years }
+        mistakes:
+          - answer: 5
+            message:
+              {
+                de: "Von 1937 bis 1941 sind es vier Jahre, nicht fünf.",
+                en: "From 1937 to 1941 is four years, not five.",
+              }
+        explanation:
+          de: "Vier Jahre: Der Krieg in Asien begann also lange vor dem in Europa und vor dem Kriegseintritt der USA."
+          en: "Four years: the war in Asia began long before the one in Europe and before the entry of the USA."
       - type: single-choice
         id: warum-weltkrieg
         text:

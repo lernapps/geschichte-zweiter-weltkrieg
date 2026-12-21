@@ -1,0 +1,229 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Vernichtungskrieg im Osten
+  en: War of annihilation in the East
+description:
+  de: Warum der Krieg gegen die Sowjetunion kein Krieg wie jeder andere war und was er für die Zivilbevölkerung bedeutete.
+  en: Why the war against the Soviet Union was not a war like any other and what it meant for civilians.
+competencies: [vernichtungskrieg]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Worum es geht, en: What this is about }
+    blocks:
+      - type: note
+        title: { de: Hinweis, en: Note }
+        blocks:
+          - type: text
+            text:
+              de: "Dieses Kapitel handelt von Gewalt und Mord im Krieg. Wir zeigen keine Fotos von Toten. Der Mord an den Jüdinnen und Juden Europas steht in der eigenen App „Der Holocaust“."
+              en: 'This chapter is about violence and killing in the war. We show no photos of dead people. The murder of the Jews of Europe is in the separate app "The Holocaust".'
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1939, bis: 1945, name: { de: Zweiter Weltkrieg, en: Second World War } }
+          frueher:
+            - { name: { de: Erster Weltkrieg, en: First World War }, jahr: 1914 }
+            - { name: { de: Weimarer Republik, en: Weimar Republic }, jahr: 1919 }
+          ereignisse:
+            - { name: { de: Überfall auf Polen, en: Invasion of Poland }, jahr: 1939 }
+            - { name: { de: Überfall auf die Sowjetunion, en: Invasion of the Soviet Union }, jahr: 1941 }
+            - { name: { de: Kriegsende in Europa, en: End of the war in Europe }, jahr: 1945 }
+          texte:
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
+            kaestchen:
+              { de: "Die Epochen von der Urgeschichte bis heute.", en: "The periods from prehistory to today." }
+            satz:
+              de: "Zeitstrahl: Der Zweite Weltkrieg von 1939 bis 1945, nach dem Ersten Weltkrieg 1914 und der Weimarer Republik 1919. Eingetragen sind der Überfall auf Polen 1939, der Überfall auf die Sowjetunion 1941 und das Kriegsende in Europa 1945."
+              en: "Timeline: the Second World War from 1939 to 1945, after the First World War in 1914 and the Weimar Republic in 1919. Marked are the invasion of Poland in 1939, the invasion of the Soviet Union in 1941 and the end of the war in Europe in 1945."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl von der Urgeschichte bis heute. Am rechten Ende der Neuzeit ist der Zweite Weltkrieg von 1939 bis 1945 markiert. Davor stehen der Erste Weltkrieg (1914) und die Weimarer Republik (1919). Eingetragen sind: 1939 Überfall auf Polen, 1941 Überfall auf die Sowjetunion, 1945 Kriegsende in Europa."
+          en: "Timeline from prehistory to today. At the right end of modern times the Second World War from 1939 to 1945 is marked. Before it come the First World War (1914) and the Weimar Republic (1919). Marked: 1939 invasion of Poland, 1941 invasion of the Soviet Union, 1945 end of the war in Europe."
+      - type: text
+        text:
+          de: |
+            Nach dieser Seite kannst du erklären, warum der Krieg gegen die Sowjetunion ein **Vernichtungskrieg** war und was er für die Zivilbevölkerung bedeutete. Du baust auf der Karte von 1942 und den Seiten des ersten Kapitels auf.
+
+            Am 22. Juni 1941 überfiel das Deutsche Reich die Sowjetunion, ohne Kriegserklärung und entgegen dem Pakt von 1939. Die Nationalsozialisten wollten im Osten „Lebensraum“ erobern: Sie wollten Land für deutsche Siedler gewinnen und die dort lebenden Menschen als „minderwertig“ behandeln.
+          en: |
+            After this page you can explain why the war against the Soviet Union was a **war of annihilation** and what it meant for the civilian population. You build on the map of 1942 and the pages of the first chapter.
+
+            On 22 June 1941 the German Reich invaded the Soviet Union, without a declaration of war and against the pact of 1939. The Nazis wanted to conquer "living space" in the east: they wanted land for German settlers and treated the people living there as "inferior".
+      - type: definition
+        term: { de: Vernichtungskrieg, en: War of annihilation }
+        explanation:
+          de: "Ein Krieg, der nicht nur das Heer des Gegners besiegen will, sondern große Teile der Bevölkerung töten, vertreiben oder verhungern lassen will. Er verletzte das Kriegsrecht, das Zivilisten und Gefangene schützt."
+          en: "A war that aims not only to defeat the enemy army but to kill, expel or starve large parts of the population. It broke the laws of war that protect civilians and prisoners."
+  - type: section
+    id: quelle
+    title: { de: Ein Erlass als Quelle, en: A decree as a source }
+    blocks:
+      - type: quote
+        text:
+          de: "Auch alle anderen Angriffe feindlicher Zivilpersonen gegen die Wehrmacht, ihre Angehörigen und das Gefolge sind von der Truppe auf der Stelle mit den äußersten Mitteln bis zur Vernichtung des Angreifers niederzukämpfen."
+          en: "Also all other attacks by enemy civilians against the Wehrmacht, its members and its followers are to be fought down by the troops on the spot with the most extreme means, up to the destruction of the attacker."
+        origin:
+          author:
+            {
+              de: "Oberkommando der Wehrmacht (Wilhelm Keitel) im Auftrag Hitlers",
+              en: "High Command of the Wehrmacht (Wilhelm Keitel) on Hitler's behalf",
+            }
+          work:
+            {
+              de: "Erlass über die Ausübung der Kriegsgerichtsbarkeit im Gebiet „Barbarossa“, Abschnitt I, Ziffer 3",
+              en: 'Decree on the exercise of military jurisdiction in the "Barbarossa" area, section I, point 3',
+            }
+          year: 1941
+        source:
+          {
+            de: "Abdruck in Aus Politik und Zeitgeschichte 1957/27, Dokument 22, https://www.bpb.de/system/files/apuz_files/1957-27/APuZ_1957_27.pdf; englisch: eigene Übersetzung",
+            en: "Printed in Aus Politik und Zeitgeschichte 1957/27, document 22, https://www.bpb.de/system/files/apuz_files/1957-27/APuZ_1957_27.pdf; English: own translation",
+          }
+        licence: gemeinfrei
+      - type: table
+        caption: { de: Quellenkärtchen zum Erlass, en: Source card for the decree }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Ein Befehl der Wehrmachtführung für den Krieg im Osten",
+                en: "An order of the Wehrmacht leadership for the war in the east",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Das Oberkommando der Wehrmacht, im Auftrag Hitlers",
+                en: "The High Command of the Wehrmacht, on Hitler's behalf",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "13. Mai 1941, vor dem Überfall", en: "13 May 1941, before the invasion" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für die Soldaten und Offiziere des Heeres", en: "For the soldiers and officers of the army" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Die Truppe sollte hart gegen Zivilisten vorgehen dürfen, ohne bestraft zu werden. Soldaten, die Zivilisten Gewalt antaten, mussten kaum Strafe fürchten.",
+                en: "The troops were to be allowed to act harshly against civilians without being punished. Soldiers who did violence to civilians had little to fear.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Überrest: ein amtlicher Befehl aus der Zeit selbst",
+                en: "Remains: an official order from the time itself",
+              }
+      - type: text
+        text:
+          de: |
+            Weitere Befehle folgten, etwa der Befehl, gefangene politische Kommissare der Roten Armee zu erschießen. Die Verpflegung der Truppe sollte aus dem besetzten Land kommen, die Planer nahmen den Hunger vieler Zivilisten in Kauf. Von etwa 5,7 Millionen sowjetischen Kriegsgefangenen starben etwa 3,3 Millionen, die meisten durch Hunger, Kälte und Krankheit in den Lagern (Schätzung der Forschung nach Christian Streit). Die Sowjetunion verlor insgesamt nach Schätzungen 24 bis 27 Millionen Menschen, mehr als die Hälfte Zivilisten. Auch die Wehrmacht, nicht nur die SS, war an diesen Verbrechen beteiligt.
+          en: |
+            Further orders followed, for example the order to shoot captured political commissars of the Red Army. The troops were to be supplied from the occupied land, and the planners accepted that many civilians would starve. Of about 5.7 million Soviet prisoners of war about 3.3 million died, most of them from hunger, cold and disease in the camps (estimate of research following Christian Streit). The Soviet Union lost in all, by estimates, 24 to 27 million people, more than half of them civilians. The Wehrmacht, not only the SS, took part in these crimes.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: erlass-einordnen
+        text:
+          de: "Was zeigt der Erlass vom 13. Mai 1941 über die Kriegsführung im Osten?"
+          en: "What does the decree of 13 May 1941 show about the conduct of the war in the east?"
+        options:
+          - text:
+              {
+                de: "Schon vor dem Überfall wurde geplant, Zivilisten ohne Rücksicht auf das Kriegsrecht zu bekämpfen.",
+                en: "Even before the invasion it was planned to fight civilians without regard for the laws of war.",
+              }
+            correct: true
+            info:
+              {
+                de: "Datum und Adressat auf dem Kärtchen zeigen: Es war ein geplanter Befehl, keine spontane Reaktion.",
+                en: "The date and addressee on the card show: it was a planned order, not a spontaneous reaction.",
+              }
+          - text:
+              {
+                de: "Es war eine Reaktion auf Angriffe sowjetischer Zivilisten im Sommer 1941.",
+                en: "It was a reaction to attacks by Soviet civilians in summer 1941.",
+              }
+            correct: false
+            info:
+              {
+                de: "Der Erlass ist vom Mai, der Überfall begann erst im Juni.",
+                en: "The decree dates from May, the invasion began only in June.",
+              }
+          - text:
+              {
+                de: "Er schützte die Zivilbevölkerung nach dem Kriegsrecht.",
+                en: "It protected the civilian population under the laws of war.",
+              }
+            correct: false
+            info:
+              {
+                de: "Er nahm Zivilisten das Recht auf ein Gerichtsverfahren.",
+                en: "It took away civilians' right to a trial.",
+              }
+        explanation:
+          de: "Ein Befehl vor dem Überfall zeigt Absicht und Planung."
+          en: "An order before the invasion shows intent and planning."
+      - type: matching
+        id: massnahme-und-wirkung
+        text:
+          de: "Welche Maßnahme hatte welche Wirkung?"
+          en: "Which measure had which effect?"
+        pairs:
+          - left: { de: Erlass zur Kriegsgerichtsbarkeit, en: Decree on military jurisdiction }
+            right:
+              {
+                de: "Gewalt von Soldaten gegen Zivilisten blieb meist ungestraft.",
+                en: "Violence by soldiers against civilians mostly went unpunished.",
+              }
+          - left: { de: Befehl zu den politischen Kommissaren, en: Order on political commissars }
+            right:
+              {
+                de: "Gefangene Funktionäre der Roten Armee wurden erschossen.",
+                en: "Captured officials of the Red Army were shot.",
+              }
+          - left: { de: Versorgung der Truppe aus dem Land, en: Supplying the troops from the land }
+            right:
+              {
+                de: "Der Hunger vieler Zivilisten wurde in Kauf genommen.",
+                en: "The hunger of many civilians was accepted.",
+              }
+          - left: { de: Lager für sowjetische Kriegsgefangene, en: Camps for Soviet prisoners of war }
+            right:
+              {
+                de: "Mehrere Millionen Gefangene starben an Hunger, Kälte und Krankheit.",
+                en: "Several million prisoners died of hunger, cold and disease.",
+              }
+        explanation:
+          de: "Zusammen zeigen die Maßnahmen, dass Zivilisten und Gefangene nicht geschont werden sollten."
+          en: "Together the measures show that civilians and prisoners were not to be spared."
+      - type: true-false
+        id: krieg-wie-jeder
+        text:
+          de: "Der Krieg gegen die Sowjetunion wurde nach den Regeln des Kriegsrechts geführt, wie ein Krieg gegen Frankreich."
+          en: "The war against the Soviet Union was fought under the laws of war, like a war against France."
+        answer: false
+        explanation:
+          de: "Im Westen galt das Kriegsrecht meist weiter. Im Osten wurde es bewusst gebrochen, deshalb heißt er Vernichtungskrieg."
+          en: "In the west the laws of war mostly still applied. In the east they were deliberately broken, which is why it is called a war of annihilation."
+      - type: number
+        id: anteil-gefangene
+        text:
+          de: "Von etwa 5,7 Millionen sowjetischen Kriegsgefangenen starben etwa 3,3 Millionen. Wie viel Prozent sind das ungefähr?"
+          en: "Of about 5.7 million Soviet prisoners of war about 3.3 million died. About what percentage is that?"
+        answer: 58
+        tolerance: 2
+        unit: { de: "%", en: "%" }
+        explanation:
+          de: "3,3 geteilt durch 5,7 ergibt etwa 0,58, also etwa 58 Prozent. Mehr als die Hälfte der Gefangenen überlebte die Gefangenschaft nicht."
+          en: "3.3 divided by 5.7 gives about 0.58, so about 58 per cent. More than half the prisoners did not survive captivity."

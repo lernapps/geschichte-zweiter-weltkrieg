@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Vernichtungskrieg und Kriegsende, en: War of annihilation and the end of the war }
+summary:
+  de: Was der Krieg im Osten war, wie der Krieg 1945 endete und was Flucht und Vertreibung für Millionen bedeuteten.
+  en: What the war in the East was, how the war ended in 1945 and what flight and expulsion meant for millions.
+pages: [vernichtungskrieg, kriegsende, achter-mai, flucht-und-vertreibung]

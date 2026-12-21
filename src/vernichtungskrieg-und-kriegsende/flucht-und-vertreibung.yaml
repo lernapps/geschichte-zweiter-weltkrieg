@@ -1,0 +1,261 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Flucht und Vertreibung
+  en: Flight and expulsion
+description:
+  de: Warum Millionen Menschen am Ende des Krieges und danach ihre Heimat verlassen mussten.
+  en: Why millions of people had to leave their homes at the end of the war and afterwards.
+competencies: [flucht-und-vertreibung]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Die Karte zeigt Wege, en: The map shows routes }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dieser Seite kannst du erklären, warum Millionen Deutsche fliehen mussten oder vertrieben wurden und was das für sie bedeutete. Du baust auf dem Kriegsende von der Seite davor auf.
+
+            **Flucht** heißt: Menschen verlassen ihre Heimat aus Angst, in der Regel bevor sie dazu gezwungen werden. **Vertreibung** heißt: Sie werden gezwungen zu gehen. Beides geschah, oft nacheinander. Die Karte zeigt Wege der Flucht und Vertreibung. Die Pfeile sind grob, wirkliche Wege waren viele.
+          en: |
+            After this page you can explain why millions of Germans had to flee or were expelled and what that meant for them. You build on the end of the war from the page before.
+
+            **Flight** means: people leave their homes out of fear, usually before they are forced to. **Expulsion** means: they are forced to go. Both happened, often one after the other. The map shows routes of flight and expulsion. The arrows are rough; real routes were many.
+      - type: definition
+        term: { de: Vertreibung, en: Expulsion }
+        explanation:
+          de: "Das erzwungene Verlassen der Heimat. Menschen werden von Staaten oder Gruppen zum Gehen gezwungen."
+          en: "The forced leaving of one's home. People are made to go by states or groups."
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: ww2-gebiete }
+          orte: { data: ww2-orte }
+          start: winter
+          staende:
+            - id: winter
+              name: { de: "Winter 1944/45", en: "Winter 1944/45" }
+              gebiete: [reich45, ostgebiete45, flucht-ostsee, flucht-land, flucht-schlesien]
+              orte: [koenigsberg, danzig, stettin, breslau, berlin, kiel]
+              satz:
+                de: "Winter 1944/45: Menschen fliehen aus Ostpreußen, Pommern und Schlesien vor der Roten Armee, über die Ostsee, über Land und aus Schlesien."
+                en: "Winter 1944/45: people flee from East Prussia, Pomerania and Silesia from the Red Army, across the Baltic, overland and from Silesia."
+              ausschnitt: { west: 7, ost: 27, sued: 48, nord: 57 }
+            - id: nach45
+              name: { de: "Nach 1945", en: "After 1945" }
+              gebiete:
+                [
+                  reich45,
+                  ostgebiete45,
+                  flucht-ostsee,
+                  flucht-land,
+                  flucht-schlesien,
+                  vertreibung-boehmen,
+                  umsiedlung-polen,
+                ]
+              orte: [koenigsberg, danzig, stettin, breslau, krakau, lemberg, prag, dresden]
+              satz:
+                de: "Nach 1945: dazu Vertreibung aus der Tschechoslowakei und die Umsiedlung von Polen aus Ostpolen nach Westen."
+                en: "After 1945: expulsion from Czechoslovakia and the resettlement of Poles from eastern Poland to the west are added."
+              ausschnitt: { west: 7, ost: 27, sued: 48, nord: 57 }
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
+              en: "The letters are in the map, the names in the list."
+            karte: { de: "Karte von Europa.", en: "Map of Europe." }
+        nojs:
+          de: "Karte von Mitteleuropa mit Fluchtwegen. Winter 1944/45: Flucht aus Ostpreußen über die Ostsee und über Land nach Westen sowie aus Schlesien nach Sachsen und Niedersachsen. Nach 1945: dazu die Vertreibung aus der Tschechoslowakei nach Bayern und die Umsiedlung von Polen aus Ostpolen nach Schlesien."
+          en: "Map of central Europe with routes of flight. Winter 1944/45: flight from East Prussia across the Baltic and overland to the west, and from Silesia towards Saxony and Lower Saxony. After 1945: expulsion from Czechoslovakia to Bavaria and the resettlement of Poles from eastern Poland to Silesia."
+  - type: section
+    id: gruende
+    title: { de: Gründe und Zahlen, en: Reasons and numbers }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Die Flucht im Winter 1944/45** hatte Gründe: Die Rote Armee rückte vor, und die Menschen kannten die Gewalt der deutschen Besatzung im Osten. Sie fürchteten Rache, und viele Soldaten der Roten Armee verübten tatsächlich Gewalt, auch an Zivilisten. Die NS-Führung ließ viele Orte erst spät räumen. Trecks zogen bei strenger Kälte, Tausende starben.
+
+            **Die Vertreibung nach dem Krieg** folgte aus Beschlüssen der Siegermächte. In Potsdam im Juli 1945 verständigten sie sich darauf, dass Polen und die Tschechoslowakei die deutsche Bevölkerung aussiedeln durften. Dabei gab es Gewalt. Zugleich wurden Polen aus dem Osten, den die Sowjetunion behielt, nach Westen umgesiedelt.
+
+            **Zahlen:** Insgesamt verloren etwa 12 bis 14 Millionen Deutsche ihre Heimat. Die Schätzungen der Toten bei Flucht und Vertreibung reichen von etwa 0,5 bis 2 Millionen. Ursache war der Krieg, den das Reich begonnen hatte. Das Leid der Vertriebenen ist Unrecht. Es hebt nicht auf, was die Deutschen anderen angetan haben, und wird nicht damit aufgerechnet.
+          en: |
+            **The flight in winter 1944/45** had reasons: the Red Army was advancing, and people knew the violence of the German occupation in the east. They feared revenge, and many soldiers of the Red Army did commit violence, also against civilians. The Nazi leadership had many places evacuated only late. Treks moved in severe cold, thousands died.
+
+            **The expulsion after the war** followed decisions of the victorious powers. In Potsdam in July 1945 they agreed that Poland and Czechoslovakia might remove the German population. There was violence. At the same time Poles from the east, which the Soviet Union kept, were resettled to the west.
+
+            **Numbers:** altogether about 12 to 14 million Germans lost their homes. Estimates of the dead in flight and expulsion range from about 0.5 to 2 million. The cause was the war that the Reich had begun. The suffering of the expelled was injustice. It does not cancel what Germans did to others, and is not set against it.
+      - type: figure
+        image: images/potsdam-konferenztisch-1945.jpg
+        alt:
+          de: "Schwarzweißfoto: Politiker und Militärs sitzen an einem großen runden Tisch in einem holzgetäfelten Saal, im Hintergrund hohe Fenster."
+          en: "Black-and-white photo: politicians and military men sit at a large round table in a wood-panelled hall, high windows in the background."
+        caption:
+          de: "Die Delegationen der Siegermächte am Konferenztisch im Schloss Cecilienhof in Potsdam, Juli 1945. Hier wurde über Deutschland und die Umsiedlung entschieden."
+          en: "The delegations of the victorious powers at the conference table in Cecilienhof Palace in Potsdam, July 1945. Germany and the resettlement were decided here."
+        source: https://www.trumanlibrary.gov/photograph-records/63-1453-7
+        author: U.S. Army Signal Corps / Harry S. Truman Library
+        licence: gemeinfrei
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: multiple-choice
+        id: fluchtgruende
+        text:
+          de: "Welche Gründe führten im Winter 1944/45 zur Flucht aus den Ostgebieten?"
+          en: "Which reasons led to flight from the eastern areas in winter 1944/45?"
+        options:
+          - text:
+              {
+                de: "Die Rote Armee rückte vor, und die Menschen fürchteten Rache.",
+                en: "The Red Army was advancing and people feared revenge.",
+              }
+            correct: true
+            info:
+              {
+                de: "Sie kannten die Gewalt des Krieges im Osten und erlebten sie nun selbst.",
+                en: "They knew the violence of the war in the east and now experienced it themselves.",
+              }
+          - text:
+              {
+                de: "Die Alliierten hatten schon in Potsdam die Vertreibung beschlossen.",
+                en: "The Allies had already decided on expulsion in Potsdam.",
+              }
+            correct: false
+            info:
+              {
+                de: "Potsdam war im Sommer 1945, nach der Flucht.",
+                en: "Potsdam was in summer 1945, after the flight.",
+              }
+          - text:
+              {
+                de: "Viele Menschen erlebten Gewalt von Soldaten und flohen deshalb.",
+                en: "Many people experienced violence by soldiers and fled because of it.",
+              }
+            correct: true
+            info:
+              {
+                de: "Gewalt gegen Zivilisten war ein Grund und eine Erfahrung.",
+                en: "Violence against civilians was a reason and an experience.",
+              }
+        explanation:
+          de: "Die Flucht kam vor der Vertreibung, und beide hatten verschiedene Gründe."
+          en: "Flight came before expulsion, and the two had different reasons."
+      - type: matching
+        id: weg-und-ort
+        text:
+          de: "Welche Karte-Beschriftung beschreibt welchen Weg?"
+          en: "Which label on the map describes which route?"
+        pairs:
+          - left: { de: "Flucht über die Ostsee", en: "Flight across the Baltic Sea" }
+            right:
+              {
+                de: "Menschen aus Ostpreußen fuhren per Schiff nach Westen, etwa nach Schleswig-Holstein und Dänemark.",
+                en: "People from East Prussia went west by ship, for example to Schleswig-Holstein and Denmark.",
+              }
+          - left: { de: "Flucht aus Schlesien", en: "Flight from Silesia" }
+            right:
+              {
+                de: "Menschen zogen aus Breslau und Umgebung nach Westen, zum Beispiel nach Sachsen.",
+                en: "People moved west from Breslau and the area, for example to Saxony.",
+              }
+          - left: { de: "Umsiedlung von Polen", en: "Resettlement of Poles" }
+            right:
+              {
+                de: "Menschen aus Lemberg und Umgebung wurden nach Westen umgesiedelt, auch nach Schlesien.",
+                en: "People from Lviv and the area were resettled to the west, also to Silesia.",
+              }
+          - left: { de: "Vertreibung aus der Tschechoslowakei", en: "Expulsion from Czechoslovakia" }
+            right:
+              {
+                de: "Deutsche aus Böhmen mussten nach Bayern und Sachsen.",
+                en: "Germans from Bohemia had to go to Bavaria and Saxony.",
+              }
+        explanation:
+          de: "Die Umsiedlung der Polen zeigt: Auch auf der anderen Seite verloren Menschen ihre Heimat."
+          en: "The resettlement of the Poles shows: on the other side too, people lost their homes."
+      - type: single-choice
+        id: ursache
+        text:
+          de: "Welche Aussage über Ursache und Bewertung von Flucht und Vertreibung ist richtig?"
+          en: "Which statement about the cause and assessment of flight and expulsion is correct?"
+        options:
+          - text:
+              {
+                de: "Sie waren Folge des Krieges, den das Reich begonnen hatte, und trotzdem für die Betroffenen Unrecht.",
+                en: "They were a result of the war the Reich had begun, and nevertheless injustice for those affected.",
+              }
+            correct: true
+            info: { de: "Beides gilt zugleich.", en: "Both hold at the same time." }
+          - text:
+              {
+                de: "Sie waren eine Strafe, die alle Betroffenen verdient hatten.",
+                en: "They were a punishment that all those affected deserved.",
+              }
+            correct: false
+            info:
+              {
+                de: "Viele Betroffene waren Kinder oder hatten nichts verbrochen. Kollektive Strafe ist Unrecht.",
+                en: "Many of those affected were children or had done nothing. Collective punishment is an injustice.",
+              }
+          - text: { de: "Sie hatten nichts mit dem Krieg zu tun.", en: "They had nothing to do with the war." }
+            correct: false
+            info:
+              {
+                de: "Ohne den Krieg und die deutsche Besatzung hätte es sie nicht gegeben.",
+                en: "Without the war and the German occupation they would not have happened.",
+              }
+        explanation:
+          de: "Erklären heißt nicht entschuldigen und nicht aufrechnen."
+          en: "Explaining does not mean excusing or setting off against each other."
+      - type: true-false
+        id: eine-gruppe
+        text:
+          de: "Nur Deutsche mussten nach dem Krieg ihre Heimat verlassen."
+          en: "Only Germans had to leave their homes after the war."
+        answer: false
+        explanation:
+          de: "Auch viele Polen wurden aus dem Osten umgesiedelt, den die Sowjetunion behielt."
+          en: "Many Poles too were resettled from the east, which the Soviet Union kept."
+  - type: section
+    id: heute
+    title: { de: Was das heute bedeutet, en: What this means today }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Aus der Erfahrung von Krieg, Verfolgung und Flucht entstand das Grundgesetz: „Die Würde des Menschen ist unantastbar.“ So lautet Artikel 1. Artikel 16a schützt: „Politisch Verfolgte genießen Asylrecht.“ Orte wie das Museum Berlin-Karlshorst, in dem 1945 die Kapitulation unterzeichnet wurde, erinnern an das Kriegsende.
+          en: |
+            The Basic Law came out of the experience of war, persecution and flight: "Human dignity shall be inviolable." That is article 1. Article 16a protects: "Persons persecuted on political grounds shall have the right of asylum." Places such as the Museum Berlin-Karlshorst, where the surrender was signed in 1945, recall the end of the war.
+      - type: single-choice
+        id: gegenwart
+        text:
+          de: "Welcher Satz verbindet die Geschichte dieser App mit dem Grundgesetz?"
+          en: "Which sentence links the history in this app with the Basic Law?"
+        options:
+          - text:
+              {
+                de: "Die Würde jedes Menschen zu schützen, ist eine Antwort auf Krieg, Verfolgung und Vertreibung.",
+                en: "Protecting the dignity of every person is an answer to war, persecution and expulsion.",
+              }
+            correct: true
+            info: { de: "Artikel 1 steht bewusst am Anfang.", en: "Article 1 is deliberately at the start." }
+          - text:
+              {
+                de: "Das Grundgesetz regelt nur, wer Bundeskanzler wird.",
+                en: "The Basic Law only regulates who becomes chancellor.",
+              }
+            correct: false
+            info: { de: "Es enthält vor allem Grundrechte.", en: "It contains above all fundamental rights." }
+          - text: { de: "Das Grundgesetz stammt aus dem Jahr 1933.", en: "The Basic Law dates from 1933." }
+            correct: false
+            info: { de: "Es entstand 1949, nach der NS-Zeit.", en: "It was written in 1949, after the Nazi era." }
+        explanation:
+          de: "Das Grundgesetz wurde 1949 als Antwort auf die NS-Zeit geschrieben."
+          en: "The Basic Law was written in 1949 as an answer to the Nazi era."

@@ -16,20 +16,16 @@ blocks:
           de: |
             Nach dieser Seite kannst du das Münchner Abkommen beurteilen und dein Urteil mit Belegen begründen. Du baust auf der Karte der letzten Seite auf.
 
-            Am 29. und 30. September 1938 trafen sich in München Hitler, Mussolini, der britische Premier Chamberlain und der französische Premier Daladier. Sie beschlossen: Die Tschechoslowakei muss das **Sudetengebiet** an das Deutsche Reich abtreten. Die Tschechoslowakei war nicht eingeladen. Hitler hatte für den 1. Oktober einen Angriff geplant. Die Politik, einem Aggressor nachzugeben, um den Frieden zu retten, heißt **Appeasement** („Beschwichtigung“).
+            Am 29. und 30. September 1938 trafen sich in München Hitler, Mussolini, der britische Premier Chamberlain und der französische Premier Daladier. Sie beschlossen: Die Tschechoslowakei muss das **Sudetengebiet** an das Deutsche Reich abtreten. Die Tschechoslowakei war nicht eingeladen. Hitler hatte für den 1. Oktober einen Angriff geplant. Die Politik, einem Aggressor nachzugeben, um den Frieden zu retten, heißt **Appeasement** („Beschwichtigung“). Ein Foto der Teilnehmer (Bundesarchiv, Bild 183-R69173) kannst du im Bildportal des Bundesarchivs ansehen; wir zeigen es nicht, weil die Nutzungsrechte nicht geklärt sind.
           en: |
             After this page you can judge the Munich Agreement and support your judgement with evidence. You build on the map of the last page.
 
-            On 29 and 30 September 1938 Hitler, Mussolini, the British prime minister Chamberlain and the French prime minister Daladier met in Munich. They decided that Czechoslovakia had to hand the **Sudetenland** over to the German Reich. Czechoslovakia was not invited. Hitler had planned an attack for 1 October. The policy of giving in to an aggressor in order to save the peace is called **appeasement**.
+            On 29 and 30 September 1938 Hitler, Mussolini, the British prime minister Chamberlain and the French prime minister Daladier met in Munich. They decided that Czechoslovakia had to hand the **Sudetenland** over to the German Reich. Czechoslovakia was not invited. Hitler had planned an attack for 1 October. The policy of giving in to an aggressor in order to save the peace is called **appeasement**. You can look at a photo of those taking part (Federal Archives, picture 183-R69173) in the picture portal of the German Federal Archives; we do not show it because the usage rights are not clear.
       - type: definition
         term: { de: Appeasement, en: Appeasement }
         explanation:
           de: "Eine Politik, die einem Aggressor entgegenkommt, um einen Krieg zu vermeiden. Das englische Wort meint „beschwichtigen“."
           en: 'A policy of giving way to an aggressor to avoid a war. The word means "calming down".'
-      - type: text
-        text:
-          de: "Ein Foto der Teilnehmer (Bundesarchiv, Bild 183-R69173, „Münchener Abkommen“) kannst du im Bildportal des Bundesarchivs ansehen. Hier zeigen wir es nicht, weil die Nutzungsrechte nicht geklärt sind."
-          en: "You can look at a photo of those taking part (Federal Archives, picture 183-R69173) in the picture portal of the German Federal Archives. We do not show it here because the usage rights are not clear."
   - type: section
     id: quelle
     title: { de: Eine Quelle und drei Sichten, en: One source and three views }
@@ -235,3 +231,16 @@ blocks:
         explanation:
           de: "Die Forschung ist sich uneinig. Ein gutes Urteil sagt, was dafür und was dagegen spricht."
           en: "Historians disagree. A good judgement says what speaks for and what against."
+      - type: ordering
+        id: muenchen-ordnen
+        text:
+          de: "Ordne diese Ereignisse um das Münchner Abkommen von früh nach spät."
+          en: "Put these events around the Munich Agreement in order, earliest first."
+        items:
+          - { de: Hitler plant den Angriff auf die Tschechoslowakei, en: Hitler plans the attack on Czechoslovakia }
+          - { de: Die Konferenz von München beschließt die Abtretung, en: The Munich conference decides on the cession }
+          - { de: Die Wehrmacht besetzt das Sudetengebiet, en: The army occupies the Sudetenland }
+          - { de: Die Wehrmacht besetzt Prag, en: The army occupies Prague }
+        explanation:
+          de: "Angriffsplan für den 1. Oktober 1938, Konferenz 29. und 30. September, Besetzung im Oktober, Prag im März 1939."
+          en: "Attack plan for 1 October 1938, conference 29 and 30 September, occupation in October, Prague in March 1939."
