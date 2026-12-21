@@ -127,24 +127,24 @@ blocks:
             On 23 August 1939 the German Reich and the Soviet Union signed a non-aggression pact, the **Hitler-Stalin Pact**. It was not the only part: a **secret additional protocol** divided up Eastern Europe. Here is the most important sentence.
       - type: quote
         text:
-          de: "Für den Fall einer territorial-politischen Umgestaltung der zum polnischen Staate gehörenden Gebiete werden die Interessensphären Deutschlands und der UdSSR ungefähr durch die Linie der Flüsse Narew, Weichsel und San abgegrenzt."
-          en: "In the event of a territorial and political rearrangement of the areas belonging to the Polish state, the spheres of interest of Germany and the USSR shall be bounded approximately by the line of the rivers Narew, Vistula and San."
+          de: "Für den Fall einer territorialen und politischen Umgestaltung der zum polnischen Staat gehörenden Gebiete werden die Interessensphären Deutschlands und der UdSSR ungefähr durch die Linie der Flüsse Narew, Weichsel und San abgegrenzt."
+          en: "In the event of a territorial and political rearrangement of the areas belonging to the Polish state the spheres of influence of Germany and the U.S.S.R. shall be bounded approximately by the line of the rivers Narew, Vistula, and San."
         origin:
           author:
             {
-              de: "Deutschland und Sowjetunion (Ribbentrop und Molotow)",
-              en: "Germany and the Soviet Union (Ribbentrop and Molotov)",
+              de: "Joachim von Ribbentrop und Wjatscheslaw Molotow",
+              en: "Joachim von Ribbentrop and Vyacheslav Molotov",
             }
           work:
             {
-              de: "Geheimes Zusatzprotokoll zum Nichtangriffspakt, Artikel 2",
-              en: "Secret additional protocol to the non-aggression pact, article 2",
+              de: "Geheimes Zusatzprotokoll zum Nichtangriffspakt, Ziffer 2",
+              en: "Secret additional protocol to the non-aggression pact, point 2",
             }
           year: 1939
         source:
           {
-            de: "amtlicher Vertragstext, deutscher Wortlaut; englisch: eigene Übersetzung",
-            en: "official treaty text, German wording; English: own translation",
+            de: "Avalon Project, Yale Law School, https://avalon.law.yale.edu/20th_century/addsepro.asp (englischer Text); deutsche Fassung: eigene Übersetzung",
+            en: "Avalon Project, Yale Law School, https://avalon.law.yale.edu/20th_century/addsepro.asp",
           }
         licence: gemeinfrei
       - type: table

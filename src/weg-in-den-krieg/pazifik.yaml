@@ -1,0 +1,197 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Der Krieg im Pazifik
+  en: The war in the Pacific
+description:
+  de: Wie die USA in den Krieg eintraten und wie er in Asien mit den Atombomben endete.
+  en: How the USA entered the war and how it ended in Asia with the atomic bombs.
+competencies: [krieg-im-pazifik]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Ein Angriff und seine Folgen, en: An attack and its consequences }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dieser Seite kannst du erklären, wie die USA in den Krieg eintraten und wie der Krieg in Asien endete. Du baust auf der Seite zur Wende auf.
+
+            Japan führte schon seit 1937 Krieg gegen China und hatte weite Teile des Landes besetzt. Es verbündete sich mit dem Deutschen Reich und Italien (**Achsenmächte**). Am 7. Dezember 1941 griff Japan den Flottenstützpunkt Pearl Harbor auf Hawaii an.
+          en: |
+            After this page you can explain how the USA entered the war and how the war in Asia ended. You build on the page on the turning point.
+
+            Japan had been at war with China since 1937 and had occupied large parts of the country. It allied itself with the German Reich and Italy (the **Axis powers**). On 7 December 1941 Japan attacked the naval base of Pearl Harbor in Hawaii.
+      - type: figure
+        image: images/uss-arizona-pearl-harbor-1941.jpg
+        alt:
+          de: "Schwarzweißfoto: verbogene Stahlaufbauten und ein Ladekran des versenkten Schlachtschiffs USS Arizona ragen aus dem Hafenwasser von Pearl Harbor."
+          en: "Black-and-white photo: bent steel structures and a loading crane of the sunken battleship USS Arizona stick out of the water of Pearl Harbor."
+        caption:
+          de: "Das Wrack des Schlachtschiffs USS Arizona nach dem Angriff, 1941. Das Bild zeigt den Ort, nicht die Menschen. Mit dem Schiff starben mehr als tausend Seeleute."
+          en: "The wreck of the battleship USS Arizona after the attack, 1941. The image shows the place, not the people. More than a thousand sailors died with the ship."
+        source: https://www.loc.gov/pictures/item/2002719512/
+        author: U.S. Navy / Library of Congress
+        licence: gemeinfrei
+      - type: definition
+        term: { de: Achsenmächte, en: Axis powers }
+        explanation:
+          de: "Das Bündnis des Deutschen Reichs, Italiens und Japans im Zweiten Weltkrieg."
+          en: "The alliance of the German Reich, Italy and Japan in the Second World War."
+  - type: section
+    id: verlauf
+    title: { de: Vom Angriff bis zum Atombombenabwurf, en: From the attack to the atomic bomb }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach Pearl Harbor traten die USA in den Krieg ein. Hitler erklärte ihnen vier Tage später den Krieg, so wurde aus zwei Kriegen ein **Weltkrieg**. Im Juni 1942 gewannen die USA die Seeschlacht bei Midway und brachen Japans Vormarsch. Sie eroberten Insel für Insel zurück. Als Japan nicht aufgab, warfen die USA am 6. August 1945 eine Atombombe auf Hiroshima und am 9. August auf Nagasaki. Fast alle Opfer waren Zivilisten; die Zahlen werden auf bis zu 140 000 in Hiroshima und etwa 70 000 in Nagasaki geschätzt. Am 15. August erklärte Japan die Kapitulation, am 2. September 1945 wurde sie unterzeichnet.
+          en: |
+            After Pearl Harbor the USA entered the war. Hitler declared war on them four days later, so two wars became a **world war**. In June 1942 the USA won the naval battle of Midway and stopped Japan's advance. They won back island after island. When Japan did not give up, the USA dropped an atomic bomb on Hiroshima on 6 August 1945 and on Nagasaki on 9 August. Almost all the victims were civilians; the numbers are estimated at up to 140,000 in Hiroshima and about 70,000 in Nagasaki. On 15 August Japan announced its surrender, and it was signed on 2 September 1945.
+      - type: figure
+        image: images/genbaku-dom-hiroshima-2023.jpg
+        alt:
+          de: "Die Ruine der Atombombenkuppel von Hiroshima mit freiliegendem Kuppelgerüst, gerahmt vom Bogen des Friedensdenkmals, davor Blumen."
+          en: "The ruin of the Atomic Bomb Dome in Hiroshima with its bare dome frame, framed by the arch of the peace memorial, flowers in front."
+        caption:
+          de: "Die Atombombenkuppel in Hiroshima heute, ein Gedenkort. Das Bild zeigt den Ort, an den die Stadt erinnert, nicht die Opfer."
+          en: "The Atomic Bomb Dome in Hiroshima today, a memorial. The image shows the place the city remembers, not the victims."
+        source: https://www.dvidshub.net/image/8185692/hiroshima-peace-memorial
+        author: U.S. Navy photo by MC2 Ange-Olivier Clement
+        licence: gemeinfrei
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: ordering
+        id: weg-zum-weltkrieg
+        text:
+          de: "Ordne die Schritte, durch die aus einem Krieg in Asien und einem in Europa ein Weltkrieg wurde und der endete."
+          en: "Put the steps in order by which a war in Asia and one in Europe became a world war, and then ended."
+        items:
+          - { de: Japan führt Krieg gegen China, en: Japan wages war against China }
+          - { de: Japan greift Pearl Harbor an, en: Japan attacks Pearl Harbor }
+          - { de: Das Reich erklärt den USA den Krieg, en: The Reich declares war on the USA }
+          - { de: Die USA gewinnen die Seeschlacht bei Midway, en: The USA win the naval battle of Midway }
+          - { de: Japan erklärt die Kapitulation, en: Japan announces its surrender }
+        explanation:
+          de: "China 1937, Pearl Harbor 7. Dezember 1941, Kriegserklärung des Reichs vier Tage später, Midway Juni 1942, Kapitulation August 1945."
+          en: "China 1937, Pearl Harbor 7 December 1941, the Reich's declaration of war four days later, Midway June 1942, surrender August 1945."
+      - type: single-choice
+        id: warum-weltkrieg
+        text:
+          de: "Warum wurde der Krieg nach Pearl Harbor erst richtig zu einem Weltkrieg?"
+          en: "Why did the war only truly become a world war after Pearl Harbor?"
+        options:
+          - text:
+              {
+                de: "Der Krieg in Asien und der in Europa verbanden sich: Japan und das Reich standen nun gemeinsam gegen die USA und ihre Verbündeten.",
+                en: "The war in Asia and the one in Europe joined: Japan and the Reich now stood together against the USA and its allies.",
+              }
+            correct: true
+            info: { de: "Aus zwei getrennten Kriegen wurde ein gemeinsamer.", en: "Two separate wars became one." }
+          - text:
+              {
+                de: "Vorher hatte nur das Reich Krieg geführt, kein anderer Staat.",
+                en: "Before that only the Reich had waged war, no other state.",
+              }
+            correct: false
+            info:
+              {
+                de: "Japan führte schon seit 1937 Krieg, Polen, Frankreich, Großbritannien und andere schon seit 1939 oder 1940.",
+                en: "Japan had been waging war since 1937, and Poland, France, Britain and others since 1939 or 1940.",
+              }
+          - text:
+              {
+                de: "Die USA griffen Japan an, weil sie Hawaii zurückerobern wollten.",
+                en: "The USA attacked Japan because they wanted to win Hawaii back.",
+              }
+            correct: false
+            info: { de: "Japan griff zuerst an.", en: "Japan attacked first." }
+        explanation:
+          de: "Der Angriff auf Pearl Harbor brachte die USA in den Krieg, und die Kriegserklärung des Reichs verband die Kriege."
+          en: "The attack on Pearl Harbor brought the USA into the war, and the Reich's declaration of war joined the wars."
+      - type: multiple-choice
+        id: atombombe-urteil
+        text:
+          de: "Über die Atombomben wird bis heute gestritten. Welche Aussagen sind Tatsachen und keine Wertung?"
+          en: "The atomic bombs are still disputed. Which statements are facts and not judgements?"
+        options:
+          - text:
+              {
+                de: "Die USA warfen Anfang August 1945 zwei Atombomben auf japanische Städte.",
+                en: "At the beginning of August 1945 the USA dropped two atomic bombs on Japanese cities.",
+              }
+            correct: true
+            info: { de: "Das lässt sich belegen.", en: "This can be proved." }
+          - text:
+              {
+                de: "Der Abwurf war notwendig, um den Krieg zu beenden.",
+                en: "The dropping was necessary to end the war.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das ist eine Wertung, über die Historiker streiten.",
+                en: "That is a judgement over which historians argue.",
+              }
+          - text:
+              {
+                de: "Japan erklärte nach den Abwürfen die Kapitulation.",
+                en: "Japan announced its surrender after the bombs.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ob die Bomben der einzige Grund waren, ist umstritten. Dass es danach geschah, ist belegt.",
+                en: "Whether the bombs were the only reason is disputed. That it happened afterwards is proved.",
+              }
+          - text: { de: "Die Bomben waren ein Verbrechen.", en: "The bombs were a crime." }
+            correct: false
+            info: { de: "Auch das ist eine Wertung.", en: "That is also a judgement." }
+        explanation:
+          de: "Tatsachen kann man belegen. Wertungen brauchen Begründungen, und Historiker gewichten sie verschieden."
+          en: "Facts can be proved. Judgements need reasons, and historians weigh them differently."
+  - type: section
+    id: rueckblick
+    title: { de: Rückblick auf das Kapitel, en: Looking back at the chapter }
+    blocks:
+      - type: text
+        text:
+          de: "**Leitfrage: Hätte man Hitler aufhalten können?** Du hast gesehen: Hitler brach Schritt für Schritt Verträge, und andere Staaten ließen es zu. Das nächste Kapitel zeigt, was der Krieg im Osten war und wie er endete."
+          en: "**Key question: Could Hitler have been stopped?** You have seen that Hitler broke treaties step by step and other states let it happen. The next chapter shows what the war in the east was and how it ended."
+      - type: single-choice
+        id: kapitel-urteil
+        text:
+          de: "Welche Antwort auf die Leitfrage passt zu dem, was du in diesem Kapitel erfahren hast?"
+          en: "Which answer to the key question fits what you learned in this chapter?"
+        options:
+          - text:
+              {
+                de: "Teilweise ja: Frühe Schritte wie Rheinland und München blieben ohne Widerstand. Wie weit Widerstand geholfen hätte, ist umstritten.",
+                en: "In part yes: early steps such as the Rhineland and Munich met no resistance. How far resistance would have helped is disputed.",
+              }
+            correct: true
+            info:
+              { de: "Das Urteil nennt Belege und seine Grenzen.", en: "The judgement names evidence and its limits." }
+          - text:
+              { de: "Nein, denn der Krieg war nicht zu verhindern.", en: "No, because the war could not be prevented." }
+            correct: false
+            info:
+              {
+                de: "Das ist eine Behauptung ohne Beleg: Hitler testete bei jedem Schritt, ob andere ihn hinnahmen.",
+                en: "That is a claim without evidence: at every step Hitler tested whether others accepted it.",
+              }
+          - text:
+              {
+                de: "Ja, wenn Chamberlain nur anders gesprochen hätte.",
+                en: "Yes, if only Chamberlain had spoken differently.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das macht aus einer Entscheidung ein Missverständnis. Es ging um Macht und Rüstung.",
+                en: "That turns a decision into a misunderstanding. It was about power and armament.",
+              }
+        explanation:
+          de: "Gute Antworten auf eine Leitfrage nennen Belege und Grenzen."
+          en: "Good answers to a key question name evidence and limits."

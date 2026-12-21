@@ -1,0 +1,237 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das Münchner Abkommen
+  en: The Munich Agreement
+description:
+  de: "Eine Entscheidung beurteilen: Hätte man Hitler 1938 aufhalten können?"
+  en: "Judging a decision: could Hitler have been stopped in 1938?"
+competencies: [weg-in-den-krieg]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Eine Entscheidung ohne die Betroffenen, en: A decision without those concerned }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dieser Seite kannst du das Münchner Abkommen beurteilen und dein Urteil mit Belegen begründen. Du baust auf der Karte der letzten Seite auf.
+
+            Am 29. und 30. September 1938 trafen sich in München Hitler, Mussolini, der britische Premier Chamberlain und der französische Premier Daladier. Sie beschlossen: Die Tschechoslowakei muss das **Sudetengebiet** an das Deutsche Reich abtreten. Die Tschechoslowakei war nicht eingeladen. Hitler hatte für den 1. Oktober einen Angriff geplant. Die Politik, einem Aggressor nachzugeben, um den Frieden zu retten, heißt **Appeasement** („Beschwichtigung“).
+          en: |
+            After this page you can judge the Munich Agreement and support your judgement with evidence. You build on the map of the last page.
+
+            On 29 and 30 September 1938 Hitler, Mussolini, the British prime minister Chamberlain and the French prime minister Daladier met in Munich. They decided that Czechoslovakia had to hand the **Sudetenland** over to the German Reich. Czechoslovakia was not invited. Hitler had planned an attack for 1 October. The policy of giving in to an aggressor in order to save the peace is called **appeasement**.
+      - type: definition
+        term: { de: Appeasement, en: Appeasement }
+        explanation:
+          de: "Eine Politik, die einem Aggressor entgegenkommt, um einen Krieg zu vermeiden. Das englische Wort meint „beschwichtigen“."
+          en: 'A policy of giving way to an aggressor to avoid a war. The word means "calming down".'
+      - type: text
+        text:
+          de: "Ein Foto der Teilnehmer (Bundesarchiv, Bild 183-R69173, „Münchener Abkommen“) kannst du im Bildportal des Bundesarchivs ansehen. Hier zeigen wir es nicht, weil die Nutzungsrechte nicht geklärt sind."
+          en: "You can look at a photo of those taking part (Federal Archives, picture 183-R69173) in the picture portal of the German Federal Archives. We do not show it here because the usage rights are not clear."
+  - type: section
+    id: quelle
+    title: { de: Eine Quelle und drei Sichten, en: One source and three views }
+    blocks:
+      - type: quote
+        text:
+          de: "Meine guten Freunde, zum zweiten Mal in unserer Geschichte ist aus Deutschland Friede in Ehren nach Downing Street zurückgekehrt. Ich glaube, es ist Friede für unsere Zeit."
+          en: "My good friends, this is the second time in our history that there has come back from Germany to Downing Street peace with honour. I believe it is peace for our time."
+        origin:
+          author: Neville Chamberlain
+          work:
+            {
+              de: "Rede vor Downing Street 10 in London, Abend des 30. September",
+              en: "Speech outside 10 Downing Street, evening of 30 September",
+            }
+          year: 1938
+        source:
+          {
+            de: "englischer Wortlaut nach https://emersonkent.com/speeches/peace_in_our_time.htm; deutsche Übersetzung: eigene",
+            en: "https://emersonkent.com/speeches/peace_in_our_time.htm",
+          }
+        licence: gemeinfrei
+      - type: table
+        caption: { de: Quellenkärtchen zu Chamberlains Satz, en: Source card for Chamberlain's sentence }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Zwei Sätze aus einer Rede", en: "Two sentences from a speech" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Neville Chamberlain, britischer Premierminister",
+                en: "Neville Chamberlain, British prime minister",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "30. September 1938", en: "30 September 1938" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für die britische Öffentlichkeit", en: "For the British public" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Er wollte die Menschen beruhigen und das Abkommen rechtfertigen.",
+                en: "He wanted to calm people and justify the agreement.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - { de: "Überrest: ein Zeugnis aus der Zeit selbst", en: "Remains: a witness from the time itself" }
+      - type: text
+        text:
+          de: |
+            **Sicht Chamberlains:** Er wollte einen neuen Krieg wie 1914 verhindern. Großbritannien rüstete noch auf, und viele Briten waren kriegsmüde.
+
+            **Sicht der Tschechoslowakei:** Sie hatte eine große Armee, starke Grenzbefestigungen und ein Bündnis mit Frankreich. Sie fühlte sich verraten und musste ihr Grenzgebiet mit den Befestigungen räumen.
+
+            **Sicht der Kritiker in Großbritannien:** Sie hielten das Abkommen für eine Niederlage, weil es Hitler nur stärker machte.
+          en: |
+            **Chamberlain's view:** He wanted to prevent a new war like 1914. Britain was still arming, and many Britons were tired of war.
+
+            **Czechoslovakia's view:** It had a large army, strong border fortifications and an alliance with France. It felt betrayed and had to give up its border area with the fortifications.
+
+            **View of critics in Britain:** They thought the agreement was a defeat because it only made Hitler stronger.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: chamberlain-einordnen
+        text:
+          de: "Wie ist Chamberlains Satz als Quelle richtig einzuordnen?"
+          en: "How should Chamberlain's sentence be classified as a source?"
+        options:
+          - text:
+              {
+                de: "Er zeigt, was Chamberlain 1938 hoffte und der Öffentlichkeit sagen wollte. Dass der Friede hielt, beweist er nicht.",
+                en: "It shows what Chamberlain hoped in 1938 and wanted to tell the public. It does not prove that the peace would last.",
+              }
+            correct: true
+            info:
+              {
+                de: "Eine Quelle zeigt die Sicht und Absicht ihres Verfassers.",
+                en: "A source shows its author's view and aim.",
+              }
+          - text:
+              {
+                de: "Er beweist, dass der Friede 1938 tatsächlich gesichert war.",
+                en: "It proves that peace really was secured in 1938.",
+              }
+            correct: false
+            info: { de: "Elf Monate später begann der Krieg.", en: "Eleven months later the war began." }
+          - text:
+              {
+                de: "Er ist eine spätere Darstellung eines Historikers über 1938.",
+                en: "It is a later account by a historian about 1938.",
+              }
+            correct: false
+            info:
+              { de: "Es ist eine Rede von 1938, also eine Quelle.", en: "It is a speech of 1938, so it is a source." }
+        explanation:
+          de: "Die Frage „Für wen?“ auf dem Kärtchen zeigt: Er sprach zur Öffentlichkeit und wollte beruhigen."
+          en: 'The question "For whom?" on the card shows: he spoke to the public and wanted to reassure it.'
+      - type: matching
+        id: sichten-zuordnen
+        text:
+          de: "Welche Sicht gehört zu welchem Argument?"
+          en: "Which view goes with which argument?"
+        pairs:
+          - left: { de: Chamberlain, en: Chamberlain }
+            right:
+              {
+                de: "Ein Krieg muss vermieden werden, solange Großbritannien nicht bereit ist.",
+                en: "A war must be avoided while Britain is not ready.",
+              }
+          - left: { de: Tschechoslowakei, en: Czechoslovakia }
+            right:
+              {
+                de: "Wir hätten uns mit Armee und Befestigungen gewehrt, wurden aber nicht gefragt.",
+                en: "We would have defended ourselves with army and fortifications but were not asked.",
+              }
+          - left: { de: Kritiker in Großbritannien, en: Critics in Britain }
+            right:
+              { de: "Nachgeben macht den Angreifer nur stärker.", en: "Giving in only makes the aggressor stronger." }
+        distractors:
+          - {
+              de: "Wir wollen das Sudetengebiet für Deutschland und keinen Krieg.",
+              en: "We want the Sudetenland for Germany and no war.",
+            }
+        explanation:
+          de: "Jede Sicht hat ihren Grund. Dass Hitler in München nur die Zusage brauchte, aber den Krieg wollte, sieht man erst im Rückblick."
+          en: "Each view has its reason. That Hitler only needed the promise but wanted war is clear only in hindsight."
+      - type: multiple-choice
+        id: belege
+        text:
+          de: "Welche Tatsachen stützen das Urteil, dass man Hitler hätte aufhalten können?"
+          en: "Which facts support the judgement that Hitler could have been stopped?"
+        options:
+          - text:
+              {
+                de: "Die Tschechoslowakei hatte Befestigungen und ein Bündnis mit Frankreich.",
+                en: "Czechoslovakia had fortifications and an alliance with France.",
+              }
+            correct: true
+            info: { de: "Das macht einen Widerstand denkbar.", en: "This makes resistance conceivable." }
+          - text:
+              {
+                de: "Hitler besetzte im März 1939 trotz des Abkommens Böhmen und Mähren.",
+                en: "In March 1939 Hitler occupied Bohemia and Moravia despite the agreement.",
+              }
+            correct: true
+            info:
+              {
+                de: "Er hielt sich nicht an das Abkommen. Nachgeben hatte ihn nicht beruhigt.",
+                en: "He did not keep to the agreement. Giving in had not calmed him.",
+              }
+          - text:
+              { de: "Großbritannien war 1938 schon voll aufgerüstet.", en: "Britain was already fully armed in 1938." }
+            correct: false
+            info:
+              {
+                de: "Es rüstete noch auf. Das spricht eher für die Sicht Chamberlains.",
+                en: "It was still arming. That rather supports Chamberlain's view.",
+              }
+          - text:
+              {
+                de: "Die Tschechoslowakei war in München am Tisch beteiligt.",
+                en: "Czechoslovakia took part at the table in Munich.",
+              }
+            correct: false
+            info: { de: "Sie war nicht eingeladen.", en: "It was not invited." }
+        explanation:
+          de: "Belege nennen Tatsachen, keine Meinungen. Zwei Tatsachen sprechen für ein Eingreifen, zwei nicht."
+          en: "Evidence names facts, not opinions. Two facts speak for acting, two do not."
+      - type: single-choice
+        id: urteil
+        text:
+          de: "Welche Antwort auf „Hätte man Hitler 1938 aufhalten können?“ ist am besten begründet?"
+          en: 'Which answer to "Could Hitler have been stopped in 1938?" is best supported?'
+        options:
+          - text:
+              {
+                de: "Wahrscheinlich ja, weil die Tschechoslowakei Befestigungen hatte und Hitler sich später nicht an das Abkommen hielt. Sicher ist es nicht: Großbritannien rüstete noch auf.",
+                en: "Probably yes, because Czechoslovakia had fortifications and Hitler later did not keep to the agreement. It is not certain: Britain was still arming.",
+              }
+            correct: true
+            info: { de: "Ein Urteil nennt Belege und Grenzen.", en: "A judgement names evidence and limits." }
+          - text:
+              {
+                de: "Nein, weil Chamberlain ein schwacher Politiker war.",
+                en: "No, because Chamberlain was a weak politician.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das ist eine Meinung über eine Person, kein Beleg.",
+                en: "That is an opinion about a person, not evidence.",
+              }
+          - text:
+              {
+                de: "Ja, denn Frankreich hätte allein in zwei Wochen den Krieg gewonnen.",
+                en: "Yes, because France alone would have won the war in two weeks.",
+              }
+            correct: false
+            info: { de: "Das ist eine Behauptung ohne Beleg.", en: "That is a claim without evidence." }
+        explanation:
+          de: "Die Forschung ist sich uneinig. Ein gutes Urteil sagt, was dafür und was dagegen spricht."
+          en: "Historians disagree. A good judgement says what speaks for and what against."

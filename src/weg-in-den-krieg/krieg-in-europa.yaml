@@ -1,0 +1,289 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Der Krieg in Europa bis 1942
+  en: The war in Europe until 1942
+description:
+  de: Von Polen bis zur größten Ausdehnung des deutschen Machtbereichs, gelesen auf der Karte.
+  en: From Poland to the greatest extent of German power, read on the map.
+competencies: [zweiter-weltkrieg]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Ein Satz und seine Wahrheit, en: A sentence and its truth }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dieser Seite kannst du den Verlauf des Krieges bis 1942 in groben Zügen beschreiben und auf der Karte zeigen. Du baust auf dem Weg in den Krieg von der Seite davor auf.
+
+            Am 1. September 1939 überfiel das Deutsche Reich Polen. Hitler erklärte dem Reichstag den Angriff so:
+          en: |
+            After this page you can describe the course of the war until 1942 in broad outline and show it on the map. You build on the road to war from the page before.
+
+            On 1 September 1939 the German Reich invaded Poland. Hitler explained the attack to the Reichstag like this:
+      - type: quote
+        text:
+          de: "Polen hat nun heute nacht zum erstenmal auf unserem eigenen Territorium auch durch reguläre Soldaten geschossen. Seit 5 Uhr 45 wird jetzt zurückgeschossen!"
+          en: "Poland has now fired for the first time tonight on our own territory, also with regular soldiers. Since 5.45 a.m. we have been firing back!"
+        origin:
+          author: Adolf Hitler
+          work: { de: Rede vor dem Reichstag am 1. September, en: Speech to the Reichstag on 1 September }
+          year: 1939
+        source:
+          {
+            de: "Stenographischer Bericht des Reichstags, Seite 47, https://www.reichstagsprotokolle.de/Blatt2_n4_bsb00000613_00046.html; englisch: eigene Übersetzung",
+            en: "Stenographic report of the Reichstag, page 47, https://www.reichstagsprotokolle.de/Blatt2_n4_bsb00000613_00046.html; English: own translation",
+          }
+        licence: gemeinfrei
+      - type: table
+        caption:
+          { de: Quellenkärtchen zu Hitlers Satz (Propaganda), en: Source card for Hitler's sentence (propaganda) }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Satz aus einer Reichstagsrede", en: "A sentence from a Reichstag speech" }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Adolf Hitler, Diktator des Deutschen Reichs", en: "Adolf Hitler, dictator of the German Reich" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1. September 1939", en: "1 September 1939" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für die Reichstagsabgeordneten und die deutsche Bevölkerung am Radio",
+                en: "For the members of the Reichstag and the German public on the radio",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Der Angriff sollte wie Verteidigung aussehen. Die Behauptung ist falsch: Der angebliche polnische Angriff, zum Beispiel auf den Sender Gleiwitz, war von der SS inszeniert.",
+                en: "The attack was meant to look like defence. The claim is false: the supposed Polish attack, for example on the Gleiwitz radio station, was staged by the SS.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Überrest: ein Zeugnis der Propaganda, keine Tatsachenschilderung",
+                en: "Remains: a witness to propaganda, not an account of facts",
+              }
+  - type: section
+    id: karte
+    title: { de: Die Karte in drei Etappen, en: The map in three stages }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Der Krieg begann mit **„Blitzkrieg“**, so nannten die Nationalsozialisten ihre Taktik schneller Vorstöße mit Panzern und Flugzeugen. Polen wurde im Herbst 1939 besiegt und zwischen dem Reich und der Sowjetunion geteilt. Großbritannien und Frankreich erklärten dem Reich zwei Tage nach dem Überfall den Krieg. 1940 besetzte die Wehrmacht Dänemark, Norwegen, die Niederlande, Belgien und Frankreich. Großbritannien hielt stand. Im Juni 1941 überfiel das Reich die Sowjetunion; 1941 und 1942 kamen Jugoslawien, Griechenland und große Teile der Sowjetunion dazu. Dazu kamen Verbündete wie Italien, Ungarn, Rumänien und Bulgarien. Die Karte zeigt den Osten nur bis zum Kartenrand.
+          en: |
+            The war began with **"Blitzkrieg"**, the Nazis' name for fast advances with tanks and aircraft. Poland was defeated in autumn 1939 and divided between the Reich and the Soviet Union. Britain and France declared war on the Reich two days after the invasion. In 1940 the army occupied Denmark, Norway, the Netherlands, Belgium and France. Britain held out. In June 1941 the Reich invaded the Soviet Union; in 1941 and 1942 Yugoslavia, Greece and large parts of the Soviet Union were added. There were also allies such as Italy, Hungary, Romania and Bulgaria. The map shows the east only up to the edge of the map.
+      - type: definition
+        term: { de: "„Blitzkrieg“", en: '"Blitzkrieg"' }
+        explanation:
+          de: "Das Wort der Nationalsozialisten für ihre schnelle Angriffstaktik: Das Heer sollte den Gegner mit Panzern und Flugzeugen überrennen, ehe er sich ordnen konnte."
+          en: "The Nazis' word for their fast attack tactic: the army was to overrun the enemy with tanks and aircraft before he could organise himself."
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: ww2-gebiete }
+          orte: { data: ww2-orte }
+          start: s1939
+          staende:
+            - id: s1939
+              name: { de: "Herbst 1939", en: "Autumn 1939" }
+              gebiete:
+                [
+                  reich37,
+                  oesterreich,
+                  sudeten,
+                  memel,
+                  boehmen-maehren,
+                  slowakei,
+                  polen-eingegliedert,
+                  generalgouvernement,
+                  ostpolen-udssr,
+                ]
+              satz:
+                de: "Herbst 1939: dazu der Westen und das Zentrum Polens; der Osten Polens ist von der Sowjetunion besetzt."
+                en: "Autumn 1939: the west and centre of Poland are added; the east of Poland is occupied by the Soviet Union."
+            - id: s1940
+              name: { de: "1940", en: "1940" }
+              gebiete:
+                [
+                  reich37,
+                  oesterreich,
+                  sudeten,
+                  memel,
+                  boehmen-maehren,
+                  slowakei,
+                  polen-eingegliedert,
+                  generalgouvernement,
+                  ostpolen-udssr,
+                  daenemark,
+                  norwegen,
+                  niederlande,
+                  belgien,
+                  frankreich-besetzt,
+                  vichy,
+                  elsass,
+                ]
+              satz:
+                de: "1940: dazu Dänemark, Norwegen, die Niederlande, Belgien, Nordfrankreich und die Atlantikküste; Vichy-Frankreich ist abhängig."
+                en: "1940: Denmark, Norway, the Netherlands, Belgium, northern France and the Atlantic coast are added; Vichy France is dependent."
+            - id: s1942
+              name: { de: "1942", en: "1942" }
+              gebiete:
+                [
+                  reich37,
+                  oesterreich,
+                  sudeten,
+                  memel,
+                  boehmen-maehren,
+                  slowakei,
+                  polen-eingegliedert,
+                  generalgouvernement,
+                  daenemark,
+                  norwegen,
+                  niederlande,
+                  belgien,
+                  frankreich-besetzt,
+                  vichy,
+                  elsass,
+                  jugoslawien,
+                  griechenland,
+                  ostgebiete,
+                  italien,
+                  ungarn,
+                  rumaenien,
+                  bulgarien,
+                ]
+              satz:
+                de: "1942: größte Ausdehnung. Dazu Jugoslawien, Griechenland, große Teile der Sowjetunion und die Verbündeten Italien, Ungarn, Rumänien und Bulgarien."
+                en: "1942: greatest extent. Yugoslavia, Greece, large parts of the Soviet Union and the allies Italy, Hungary, Romania and Bulgaria are added."
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
+              en: "The letters are in the map, the names in the list."
+            karte: { de: "Karte von Europa.", en: "Map of Europe." }
+        nojs:
+          de: "Karte von Europa in drei Ständen. Herbst 1939: Polen ist geteilt. 1940: dazu Dänemark, Norwegen, die Niederlande, Belgien, Nordfrankreich, Vichy-Frankreich als abhängiges Gebiet. 1942: dazu Jugoslawien, Griechenland, ein großer Teil der Sowjetunion und die Verbündeten Italien, Ungarn, Rumänien, Bulgarien."
+          en: "Map of Europe in three stages. Autumn 1939: Poland is divided. 1940: Denmark, Norway, the Netherlands, Belgium, northern France and Vichy France as a dependent area are added. 1942: Yugoslavia, Greece, a large part of the Soviet Union and the allies Italy, Hungary, Romania, Bulgaria are added."
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: zurueckgeschossen
+        text:
+          de: "Warum behauptete Hitler am 1. September 1939, es werde „zurückgeschossen“?"
+          en: 'Why did Hitler claim on 1 September 1939 that "we were firing back"?'
+        options:
+          - text:
+              {
+                de: "Der Angriff sollte als Verteidigung erscheinen, damit er im Reich und im Ausland gerechtfertigt wirkte.",
+                en: "The attack was meant to look like defence so it would seem justified at home and abroad.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das passt zum Kärtchen: Die Behauptung war eine Lüge, der angebliche Angriff war inszeniert.",
+                en: "That fits the card: the claim was a lie, the supposed attack was staged.",
+              }
+          - text:
+              {
+                de: "Polen hatte tatsächlich zuerst geschossen, was Historiker belegen.",
+                en: "Poland really had fired first, which historians confirm.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Überfälle an der Grenze waren von der SS gestellt.",
+                en: "The border incidents were staged by the SS.",
+              }
+          - text:
+              {
+                de: "Er wollte die Sowjetunion davon überzeugen, den Pakt zu halten.",
+                en: "He wanted to convince the Soviet Union to keep to the pact.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Rede richtete sich an den Reichstag und die Bevölkerung.",
+                en: "The speech was aimed at the Reichstag and the public.",
+              }
+        explanation:
+          de: "Propaganda ist als Quelle nützlich, aber nicht, um Tatsachen zu erfahren. Sie zeigt, was die Machthaber glauben machen wollten."
+          en: "Propaganda is useful as a source, but not to learn facts. It shows what the rulers wanted people to believe."
+      - type: multiple-choice
+        id: karte-1940
+        text:
+          de: "Auf der Karte kommen zwischen Herbst 1939 und 1940 Gebiete dazu. Welche gehören dazu?"
+          en: "On the map, areas are added between autumn 1939 and 1940. Which are among them?"
+        options:
+          - text: { de: Dänemark, en: Denmark }
+            correct: true
+            info: { de: "Im April 1940 besetzt.", en: "Occupied in April 1940." }
+          - text: { de: Norwegen, en: Norway }
+            correct: true
+            info: { de: "Im April 1940 angegriffen und besetzt.", en: "Attacked and occupied in April 1940." }
+          - text: { de: Schweden, en: Sweden }
+            correct: false
+            info: { de: "Schweden blieb neutral.", en: "Sweden stayed neutral." }
+          - text: { de: "Nordfrankreich und die Atlantikküste", en: "Northern France and the Atlantic coast" }
+            correct: true
+            info:
+              {
+                de: "Nach dem Waffenstillstand im Juni 1940. Der Süden blieb zunächst unbesetzt.",
+                en: "After the armistice in June 1940. The south stayed unoccupied at first.",
+              }
+          - text: { de: Ungarn, en: Hungary }
+            correct: false
+            info:
+              {
+                de: "Ungarn war ein Verbündeter, kein besetztes Land.",
+                en: "Hungary was an ally, not an occupied country.",
+              }
+        explanation:
+          de: "In den Gebieten, die dazukommen, regierte die deutsche Besatzung oder eine vom Reich abhängige Regierung."
+          en: "In the areas that were added, a German occupation or a government dependent on the Reich ruled."
+      - type: matching
+        id: stellung-1942
+        text:
+          de: "Welche Stellung hatte das Land 1942 gegenüber dem Deutschen Reich?"
+          en: "What was the country's position towards the German Reich in 1942?"
+        pairs:
+          - left: { de: Italien, en: Italy }
+            right: { de: "Verbündet: kämpfte an der Seite des Reichs", en: "Allied: fought on the side of the Reich" }
+          - left: { de: Norwegen, en: Norway }
+            right:
+              {
+                de: "Besetzt: von einer deutschen Verwaltung beherrscht",
+                en: "Occupied: ruled by a German administration",
+              }
+          - left: { de: Vichy-Frankreich, en: Vichy France }
+            right:
+              {
+                de: "Dem Namen nach selbstständig, aber vom Reich abhängig",
+                en: "Independent in name, but dependent on the Reich",
+              }
+          - left: { de: Schweden, en: Sweden }
+            right: { de: "Neutral: weder besetzt noch verbündet", en: "Neutral: neither occupied nor allied" }
+        explanation:
+          de: "Die Legende der Karte unterscheidet das. Die Stellung entschied, wie viel das Land noch selbst bestimmen konnte."
+          en: "The legend of the map distinguishes this. The position decided how much the country could still decide for itself."
+      - type: ordering
+        id: kriegsverlauf-ordnen
+        text:
+          de: "Ordne diese Schritte des Krieges von früh nach spät."
+          en: "Put these steps of the war in order, earliest first."
+        items:
+          - { de: Überfall auf Polen, en: Invasion of Poland }
+          - { de: Besetzung von Dänemark und Norwegen, en: Occupation of Denmark and Norway }
+          - { de: Waffenstillstand mit Frankreich, en: Armistice with France }
+          - { de: Überfall auf die Sowjetunion, en: Invasion of the Soviet Union }
+        explanation:
+          de: "Polen 1939, Dänemark und Norwegen April 1940, Waffenstillstand mit Frankreich Juni 1940, Sowjetunion Juni 1941."
+          en: "Poland 1939, Denmark and Norway April 1940, armistice with France June 1940, Soviet Union June 1941."
