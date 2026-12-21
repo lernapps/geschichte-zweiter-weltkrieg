@@ -87,6 +87,7 @@ blocks:
         text:
           de: "Der Volkssturm war das letzte Aufgebot des NS-Staates: Männer und Jungen ohne Ausbildung mussten kämpfen. Im Januar 1945 wurde die Stadt Lyck in Ostpreußen geräumt. Eine Jugendliche oder ein Jugendlicher berichtet von der Flucht über das Frische Haff, eine Meeresbucht, die im Winter zugefroren war:"
           en: "The Volkssturm was the last call-up of the Nazi state: men and boys without training had to fight. In January 1945 the town of Lyck in East Prussia was evacuated. A young person reports on the flight across the Frisches Haff, a lagoon that was frozen in winter:"
+      # reading-text
       - type: quote
         text:
           de: "Am 21. Januar 1945 musste Lyck geräumt werden. Meine Mutter, meine Schwester und ich nahmen traurig Abschied von meinem Vater, der zum Volkssturm einberufen worden war, und auch von meinen Großeltern. […] Wir erreichten das Ufer des Frischen Haffs, verschnauften einige Minuten und marschierten dann weiter zur Nehrung auf der anderen Seite. Das Eis brach, und an manchen Stellen mussten wir uns mühsam durch 25 Zentimeter tiefes Wasser schleppen. Wir prüften die Eisfläche ständig mit Stöcken."

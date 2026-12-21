@@ -79,6 +79,7 @@ blocks:
         text:
           de: "Wie erlebte ein Soldat den Winter an der Wolga? Ein Brief nach Weihnachten 1942:"
           en: "How did a soldier experience the winter on the Volga? A letter after Christmas 1942:"
+      # reading-text
       - type: quote
         text:
           de: "Leider war es kein schönes Weihnachtsfest, von dem ich Dir berichten muß, aber wir hatten es recht gemütlich warm. Unsere Stellung liegt direkt an der Wolga. Wir haben Rum erwischt, er war etwas dünn, hat aber vortrefflich geschmeckt. […] Viermal habe ich jetzt schon Weihnachten im Kriege gefeiert, aber dieses Mal war es das traurigste Fest. Das muß alles nachgeholt werden, wenn der Krieg aus ist, und hoffentlich können wir das nächste Jahr Weihnachten zu Hause feiern."
@@ -141,6 +142,7 @@ blocks:
         text:
           de: "Eine Hamburgerin schrieb ihren Kindern über einen Angriff im Sommer 1943:"
           en: "A woman from Hamburg wrote to her children about a raid in the summer of 1943:"
+      # reading-text
       - type: quote
         text:
           de: "In der Nacht vom Dienstag auf Mittwoch war nämlich wieder ein ganz schwerer Terrorangriff, mir schien er noch viel fürchterlicher als der am Sonnabend. […] Das Licht ging sofort aus, und wir saßen erst im Dunkeln, dann bei einem flackernden Lichtchen, alle mit nassen Tüchern um Nase und Mund, und das Getöse war derartig, die Einschläge so unausgesetzt, daß das ganze Haus wackelte und Mörtel herunterrieselte und Scheiben klirrten. […] Ich habe noch nie solche richtige Todesangst empfunden, solche Todesnähe."
