@@ -80,6 +80,104 @@ blocks:
           de: "Karte von Mitteleuropa mit Fluchtwegen. Winter 1944/45: Flucht aus Ostpreußen über die Ostsee und über Land nach Westen sowie aus Schlesien nach Sachsen und Niedersachsen. Nach 1945: dazu die Vertreibung aus der Tschechoslowakei nach Bayern und die Umsiedlung von Polen aus Ostpolen nach Schlesien."
           en: "Map of central Europe with routes of flight. Winter 1944/45: flight from East Prussia across the Baltic and overland to the west, and from Silesia towards Saxony and Lower Saxony. After 1945: expulsion from Czechoslovakia to Bavaria and the resettlement of Poles from eastern Poland to Silesia."
   - type: section
+    id: zeugnis
+    title: { de: Ein Bericht von der Flucht, en: A report of the flight }
+    blocks:
+      - type: text
+        text:
+          de: "Der Volkssturm war das letzte Aufgebot des NS-Staates: Männer und Jungen ohne Ausbildung mussten kämpfen. Im Januar 1945 wurde die Stadt Lyck in Ostpreußen geräumt. Eine Jugendliche oder ein Jugendlicher berichtet von der Flucht über das Frische Haff, eine Meeresbucht, die im Winter zugefroren war:"
+          en: "The Volkssturm was the last call-up of the Nazi state: men and boys without training had to fight. In January 1945 the town of Lyck in East Prussia was evacuated. A young person reports on the flight across the Frisches Haff, a lagoon that was frozen in winter:"
+      - type: quote
+        text:
+          de: "Am 21. Januar 1945 musste Lyck geräumt werden. Meine Mutter, meine Schwester und ich nahmen traurig Abschied von meinem Vater, der zum Volkssturm einberufen worden war, und auch von meinen Großeltern. […] Wir erreichten das Ufer des Frischen Haffs, verschnauften einige Minuten und marschierten dann weiter zur Nehrung auf der anderen Seite. Das Eis brach, und an manchen Stellen mussten wir uns mühsam durch 25 Zentimeter tiefes Wasser schleppen. Wir prüften die Eisfläche ständig mit Stöcken."
+          en: "On the 21. January 1945 Lyck had to be evacuated. My mother, my sister and I took a sad farewell from my father, who had been called up to the Volkssturm, and also from my grandparents. […] We reached the shore of the Frisches Haff, took a breathing space of a few minutes and then proceeded on our march to the Nehrung on the other side. The ice was breaking and at some places we had to drag ourselves with pains through water 25 centimetres deep. We continually tried the surface with sticks."
+        origin:
+          author:
+            {
+              de: "M. M. aus Lyck, Ostpreußen (anonymer Bericht)",
+              en: "M. M. from Lyck, East Prussia (anonymous report)",
+            }
+          work:
+            {
+              de: "Bericht Nr. 20, in: The Expulsion of the German Population from the Territories East of the Oder-Neisse-Line",
+              en: "Report no. 20, in: The Expulsion of the German Population from the Territories East of the Oder-Neisse-Line",
+            }
+          year: 1945
+        source:
+          {
+            de: "Bonn 1960, S. 133–134, https://archive.org/details/documents-on-the-expulsion-of-the-german-population-from-the-territories-east-of ; englischer Wortlaut der Übersetzung; deutsche Fassung: eigene Übersetzung; kurzes Zitat nach § 51 UrhG",
+            en: "Bonn 1960, pp. 133–134, https://archive.org/details/documents-on-the-expulsion-of-the-german-population-from-the-territories-east-of ; English wording of the translation; short quotation under § 51 of the German copyright act",
+          }
+        licence: Zitat
+      - type: table
+        caption: { de: "Quellenkärtchen zum Bericht aus Lyck", en: "Source card for the report from Lyck" }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Bericht über die Flucht über das Eis", en: "A report on the flight across the ice" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Eine Person aus Lyck, wohl eine Abiturientin oder ein Abiturient; der Name ist abgekürzt",
+                en: "A person from Lyck, probably a school-leaver; the name is abbreviated",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - {
+                de: "Erlebt im Januar 1945, aufgeschrieben 1951",
+                en: "Experienced in January 1945, written down in 1951",
+              }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für eine staatliche Dokumentation der Vertreibung",
+                en: "For an official documentation of the expulsion",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Das Bundesvertriebenenministerium sammelte Berichte, um die Vertreibung zu dokumentieren. Zwischen Erlebnis und Bericht liegen sechs Jahre.",
+                en: "The federal ministry for expellees collected reports to document the expulsion. Six years lie between the experience and the report.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Tradition: eine spätere Erinnerung, absichtlich für die Nachwelt festgehalten",
+                en: "Tradition: a later memory deliberately recorded for posterity",
+              }
+      - type: single-choice
+        id: lyck-bericht
+        text:
+          de: "Was zeigt der Bericht aus Lyck, und was zeigt er nicht?"
+          en: "What does the report from Lyck show, and what does it not show?"
+        options:
+          - text:
+              {
+                de: "Er zeigt, wie eine Familie die Flucht erlebte. Er ist sechs Jahre später aufgeschrieben und für eine Dokumentation gesammelt worden.",
+                en: "It shows how one family experienced the flight. It was written down six years later and collected for a documentation.",
+              }
+            correct: true
+            info: { de: "Das Kärtchen nennt Zeitpunkt und Zweck.", en: "The card names the time and purpose." }
+          - text:
+              {
+                de: "Er zeigt, dass die Flucht für alle Flüchtlinge über das Eis führte.",
+                en: "It shows that the flight led across the ice for all refugees.",
+              }
+            correct: false
+            info:
+              {
+                de: "Es gab viele Wege, die Karte zeigt mehrere.",
+                en: "There were many routes, the map shows several.",
+              }
+          - text:
+              {
+                de: "Er beweist, dass die Flüchtlinge selbst die Schuld am Krieg trugen.",
+                en: "It proves that the refugees themselves were to blame for the war.",
+              }
+            correct: false
+            info: { de: "Der Bericht sagt darüber nichts.", en: "The report says nothing about that." }
+        explanation:
+          de: "Ein Bericht zeigt ein Erleben. Die Ursachen der Flucht erklären die Gründe auf dieser Seite."
+          en: "A report shows an experience. The reasons on this page explain the causes of the flight."
+  - type: section
     id: gruende
     title: { de: Gründe und Zahlen, en: Reasons and numbers }
     blocks:

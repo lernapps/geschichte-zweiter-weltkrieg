@@ -75,6 +75,57 @@ blocks:
         explanation:
           de: "Stalingrad allein entschied den Krieg nicht. Mehrere Gründe wirkten zusammen."
           en: "Stalingrad alone did not decide the war. Several reasons worked together."
+      - type: text
+        text:
+          de: "Wie erlebte ein Soldat den Winter an der Wolga? Ein Brief nach Weihnachten 1942:"
+          en: "How did a soldier experience the winter on the Volga? A letter after Christmas 1942:"
+      - type: quote
+        text:
+          de: "Leider war es kein schönes Weihnachtsfest, von dem ich Dir berichten muß, aber wir hatten es recht gemütlich warm. Unsere Stellung liegt direkt an der Wolga. Wir haben Rum erwischt, er war etwas dünn, hat aber vortrefflich geschmeckt. […] Viermal habe ich jetzt schon Weihnachten im Kriege gefeiert, aber dieses Mal war es das traurigste Fest. Das muß alles nachgeholt werden, wenn der Krieg aus ist, und hoffentlich können wir das nächste Jahr Weihnachten zu Hause feiern."
+          en: "Unfortunately it was not a lovely Christmas that I have to tell you about, but we were quite cosily warm. Our position lies right on the Volga. We got hold of rum, it was a bit thin but tasted excellent. […] Four times now I have celebrated Christmas in the war, but this time it was the saddest festival. It all has to be made up when the war is over, and hopefully we can celebrate next Christmas at home."
+        origin:
+          author:
+            {
+              de: "Ein deutscher Soldat im Kessel von Stalingrad (Name unbekannt)",
+              en: "A German soldier in the Stalingrad pocket (name unknown)",
+            }
+          work:
+            {
+              de: "Brief nach Weihnachten 1942, in: Letzte Briefe aus Stalingrad",
+              en: "Letter after Christmas 1942, in: Letzte Briefe aus Stalingrad",
+            }
+          year: 1942
+        source:
+          {
+            de: "Abdruck in Aus Politik und Zeitgeschichte B 52/1955, S. 796, https://www.bpb.de/system/files/apuz_files/1955-52/APuZ_1955_52.pdf; kurzes Zitat nach § 51 UrhG; englisch: eigene Übersetzung",
+            en: "Printed in Aus Politik und Zeitgeschichte B 52/1955, p. 796, https://www.bpb.de/system/files/apuz_files/1955-52/APuZ_1955_52.pdf; short quotation under § 51 of the German copyright act; English: own translation",
+          }
+        licence: Zitat
+      - type: table
+        caption: { de: "Quellenkärtchen zum Stalingrad-Brief", en: "Source card for the Stalingrad letter" }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Ein Teil eines Briefes aus dem Kessel von Stalingrad",
+                en: "Part of a letter from the Stalingrad pocket",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Ein deutscher Soldat, den Namen kennt man nicht", en: "A German soldier whose name is not known" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "Nach Weihnachten 1942", en: "After Christmas 1942" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für seine Familie zu Hause", en: "For his family at home" }
+          - - { de: "Warum?", en: "Why?" }
+            - { de: "Er wollte berichten und die Seinen beruhigen.", en: "He wanted to report and to calm his family." }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Überrest, aber mit Vorbehalt: Die Briefe wurden beschlagnahmt, Anschrift und Absender entfernt. Die Sammlung „Letzte Briefe aus Stalingrad“ wurde von Herausgebern ausgewählt und bearbeitet, ihre Echtheit ist umstritten.",
+                en: 'Remains, but with reservations: the letters were confiscated, address and sender removed. The collection "Last letters from Stalingrad" was selected and edited by editors, and its authenticity is disputed.',
+              }
       - type: definition
         term: { de: Alliierte, en: Allies }
         explanation:
@@ -86,6 +137,59 @@ blocks:
             **Der Krieg kam nach Hause.** Britische Flugzeuge bombten schon seit 1940 deutsche Städte, ab 1942 mit amerikanischer Hilfe massiv, um die Industrie zu treffen und die Menschen zu zermürben. Im Juli 1943 zerstörte der Feuersturm große Teile Hamburgs. Dresden wurde im Februar 1945 angegriffen; die Historikerkommission der Stadt schätzte 2010, dass dabei etwa 18 000 bis 25 000 Menschen starben. Insgesamt starben im Bombenkrieg in Deutschland nach Schätzungen der Forschung etwa 350 000 bis 600 000 Menschen. Zuvor hatte die deutsche Luftwaffe selbst Städte bombardiert, darunter Warschau, Rotterdam, Coventry und London.
           en: |
             **The war came home.** British aircraft had bombed German cities since 1940, from 1942 massively and with American help, to hit industry and wear people down. In July 1943 a firestorm destroyed large parts of Hamburg. Dresden was attacked in February 1945; the city's commission of historians estimated in 2010 that about 18,000 to 25,000 people died there. In all, an estimated 350,000 to 600,000 people died in the bombing war in Germany. Before that the German air force had itself bombed cities, among them Warsaw, Rotterdam, Coventry and London.
+      - type: text
+        text:
+          de: "Eine Hamburgerin schrieb ihren Kindern über einen Angriff im Sommer 1943:"
+          en: "A woman from Hamburg wrote to her children about a raid in the summer of 1943:"
+      - type: quote
+        text:
+          de: "In der Nacht vom Dienstag auf Mittwoch war nämlich wieder ein ganz schwerer Terrorangriff, mir schien er noch viel fürchterlicher als der am Sonnabend. […] Das Licht ging sofort aus, und wir saßen erst im Dunkeln, dann bei einem flackernden Lichtchen, alle mit nassen Tüchern um Nase und Mund, und das Getöse war derartig, die Einschläge so unausgesetzt, daß das ganze Haus wackelte und Mörtel herunterrieselte und Scheiben klirrten. […] Ich habe noch nie solche richtige Todesangst empfunden, solche Todesnähe."
+          en: 'In the night from Tuesday to Wednesday there was another very heavy "terror raid", it seemed to me even much more terrible than the one on Saturday. […] The light went out at once, and we sat first in the dark, then by a flickering little light, all with wet cloths around nose and mouth, and the din was such, the impacts so incessant, that the whole house shook and mortar trickled down and windowpanes rattled. […] I have never felt such real fear of death, such nearness of death.'
+        origin:
+          author: { de: "Mathilde Wolff-Mönckeberg", en: "Mathilde Wolff-Mönckeberg" }
+          work:
+            {
+              de: "Brief an ihre Kinder, in: Briefe, die sie nicht erreichten",
+              en: "Letter to her children, in: Briefe, die sie nicht erreichten",
+            }
+          year: 1943
+        source:
+          {
+            de: "Briefe, die sie nicht erreichten, hg. von Ruth Evans, Hamburg 1980, S. 91–92, nach https://germanhistorydocs.org/de/deutschland-nationalsozialismus-1933-1945/ghdi:document-1588; kurzes Zitat nach § 51 UrhG, Rechte nicht frei lizenziert; englisch: eigene Übersetzung",
+            en: "Briefe, die sie nicht erreichten, ed. Ruth Evans, Hamburg 1980, pp. 91–92, after https://germanhistorydocs.org/de/deutschland-nationalsozialismus-1933-1945/ghdi:document-1588; short quotation under § 51 of the German copyright act, not under a free licence; English: own translation",
+          }
+        licence: Zitat
+      - type: table
+        caption: { de: "Quellenkärtchen zum Brief aus Hamburg", en: "Source card for the letter from Hamburg" }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Teil eines Briefes", en: "Part of a letter" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Mathilde Wolff-Mönckeberg, eine Hamburgerin",
+                en: "Mathilde Wolff-Mönckeberg, a woman from Hamburg",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - {
+                de: "Sommer 1943, vermutlich nach dem Feuersturm vom Juli",
+                en: "Summer 1943, probably after the firestorm of July",
+              }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für ihre erwachsenen Kinder; der Brief wurde nie abgeschickt",
+                en: "For her grown-up children; the letter was never sent",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Sie hielt fest, was sie erlebt hatte. „Terrorangriff“ ist ihr Wort, nicht unseres.",
+                en: 'She recorded what she had experienced. "Terror raid" is her word, not ours.',
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - { de: "Überrest: ein persönliches Zeugnis aus der Zeit", en: "Remains: a personal witness from the time" }
       - type: note
         title: { de: Zahlen, en: Numbers }
         blocks:
@@ -97,6 +201,74 @@ blocks:
     id: uebung
     title: { de: Übung, en: Practice }
     blocks:
+      - type: single-choice
+        id: stalingrad-brief-einordnen
+        text:
+          de: "Was kann man aus dem Stalingrad-Brief sicher ableiten und was nicht?"
+          en: "What can you safely conclude from the Stalingrad letter and what not?"
+        options:
+          - text:
+              {
+                de: "Wie ein Soldat im Kessel schrieb, wenn er die Familie beruhigen wollte. Ob die Sammlung unverändert ist, bleibt wegen der Bearbeitung offen.",
+                en: "How a soldier in the pocket wrote when he wanted to calm his family. Whether the collection is unchanged remains open because of the editing.",
+              }
+            correct: true
+            info:
+              {
+                de: "Quellenkritik fragt nach Urheber, Weg der Überlieferung und Absicht.",
+                en: "Source criticism asks about author, the path of transmission and purpose.",
+              }
+          - text:
+              {
+                de: "Wie die Lage in Stalingrad wirklich war, denn ein Brief aus dem Kessel kann nicht irren.",
+                en: "What the situation in Stalingrad was really like, because a letter from the pocket cannot be wrong.",
+              }
+            correct: false
+            info:
+              {
+                de: "Ein Brief zeigt nur die Sicht und Absicht des Schreibenden, und dieser wollte beruhigen.",
+                en: "A letter shows only the view and purpose of the writer, and he wanted to calm.",
+              }
+          - text:
+              {
+                de: "Dass alle Soldaten in Stalingrad zu Weihnachten warm und gut versorgt waren.",
+                en: "That all soldiers in Stalingrad were warm and well supplied at Christmas.",
+              }
+            correct: false
+            info: { de: "Ein einzelner Brief sagt nichts über alle.", en: "A single letter says nothing about all." }
+        explanation:
+          de: "Die Kärtchenzeile „Überrest oder Tradition?“ hält den Vorbehalt fest: Die Auswahl der Briefe ist von Herausgebern gemacht, die Echtheit der Sammlung ist umstritten."
+          en: 'The card line "Remains or tradition?" notes the reservation: the letters were selected by editors, and the authenticity of the collection is disputed.'
+      - type: single-choice
+        id: hamburg-brief
+        text:
+          de: "Was zeigt der Brief aus Hamburg über den Bombenkrieg?"
+          en: "What does the letter from Hamburg show about the bombing war?"
+        options:
+          - text:
+              {
+                de: "Wie ein Mensch einen Angriff erlebte: Angst, Dunkelheit und ein Haus, das wackelte.",
+                en: "How one person experienced a raid: fear, darkness and a house that shook.",
+              }
+            correct: true
+            info: { de: "Es ist ein persönliches Zeugnis.", en: "It is a personal witness." }
+          - text:
+              {
+                de: "Wie viele Menschen Hamburg 1943 insgesamt verloren hat.",
+                en: "How many people Hamburg lost in all in 1943.",
+              }
+            correct: false
+            info: { de: "Der Brief nennt keine Zahlen.", en: "The letter names no numbers." }
+          - text:
+              {
+                de: "Welche Stadtteile die Flugzeuge trafen und warum.",
+                en: "Which districts the aircraft hit and why.",
+              }
+            correct: false
+            info: { de: "Darüber sagt der Brief nichts.", en: "The letter says nothing about that." }
+        explanation:
+          de: "Ein Zeugnis zeigt Erleben, keine Statistik. Beides zusammen gibt ein genaueres Bild."
+          en: "A witness shows experience, not statistics. Both together give a more exact picture."
       - type: ordering
         id: wendepunkte
         text:
