@@ -5,59 +5,51 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Der Zweite Weltkrieg“ (Strang `geschichte/nationalsozialismus`), Repo `geschichte-zweiter-weltkrieg`. Deutsch und Englisch, beide vollständig. Regeln des Epics: `konzepte/epic/regeln.md` im Branch `vorgaben` (Nachtrag 5 gilt für alles, was Gewalt und Täter betrifft).
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Orientierung: Lernlandkarte Geschichte (https://lernapps.net/apps/map/geschichte.json) und die Lehrpläne HE, BY, NW laut `.vibe/research-geschichte.md` in lernapps/apps. Keine Klassenstufe in Texten, Titeln, README oder Katalog.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel 1 `weg-in-den-krieg` („Weg in den Krieg und Weltkrieg“): `weg-in-den-krieg` (Seiten `bis-1939`, `muenchen`), `zweiter-weltkrieg` (`krieg-in-europa`, `wende-und-heimat`), `krieg-im-pazifik` (`pazifik`). Eine Wiederholungsseite `recap` zu `ns-ideologie` und `neuordnung-europas-1919`.
+Kapitel 2 `vernichtungskrieg-und-kriegsende`: `vernichtungskrieg` (`vernichtungskrieg`), `kriegsende-1945` (`kriegsende`, `achter-mai`), `flucht-und-vertreibung` (`flucht-und-vertreibung`).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Eine Seite: Abschnitte `einstieg` (Ziel, Karte oder Quelle), `quelle` oder `erklaerung`, `uebung` (mindestens vier Übungen verschiedener Art). Die erste Seite jedes Kapitels beginnt mit `ZeitstrahlAnzeige`. Kapitel 2 beginnt mit einem Hinweis in einem Satz, dass es um Gewalt und Mord geht. Höchstens 350 Wörter Lesetext je Seite.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+„Du“ (Deutsch) und „you“ (Englisch). Täterwörter („Lebensraum“, „Blitzkrieg“, „Volksgemeinschaft“) stehen in Anführungszeichen und werden erklärt. NS-Symbole erscheinen nie in eigenen Grafiken. Glossar: `definition`-Blöcke, je Begriff nur einmal (die Seite, die ihn zuerst erklärt). „Vertreibung“ und „Flucht“ werden unterschieden, Leid und Schuld nicht gegeneinander aufgerechnet.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Quelle einordnen: `quote` mit Quellenkärtchen (`table`, `rowHeaders`) + `single-choice`.
+- Chronologie: `ordering` ohne Zahl in den Optionen, Jahre in `explanation`.
+- Sichten: `matching` (Sicht ↔ Aussage).
+- Urteil: `multiple-choice` (Belege) und `single-choice` (Urteilsart).
+- Karte: Frage bringt den Stand als Text mit (die Komponente ist kein Material).
+- Verboten (Nachtrag 3 und 5): triviale Übungen, Rollenspiel als Opfer oder Täter, Spielelemente, Witz.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- `ZeitstrahlAnzeige` (G-01, Kopie aus `vorgaben`, mit `zs-name-rechts`) und `KarteAnzeige` (G-02). Beide nur Anzeige. Gebiete der Karte in `src/data/ww2-gebiete.yaml` (Längen- und Breitengrad in Plattkarte, x = (Länge + 11) · 19,6, y = (60 − Breite) · 29), Grundkarte `src/data/europa-grundkarte.yaml`.
+- Muster der Karte: 1 Deutsches Reich und Annexionen, 2 besetzt, 3 Verbündete, 4 sowjetisch besetzt 1939, 5 Fluchtwege (Band, `meer: true`).
+- Originalbilder aus `nachweis.yaml` der Bilder-Session mit `source`, `author`, `licence`. Keine Fotos von Toten, Gewalt oder erniedrigten Menschen.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Zeugnisse nur im Wortlaut aus veröffentlichten Quellen mit Nachweis; sonst Beschreibung. Zahlen mit Quelle und Spanne (Tote des Krieges, sowjetische Kriegsgefangene, Flüchtlinge und Vertriebene). Leugner werden nicht zitiert. Der Holocaust steht in der App „Der Holocaust“ (#523).
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Seite als YAML im Kapitelordner anlegen, in `pages` von `chapter.yaml` eintragen.
+2. Kompetenz aus der Lernlandkarte, `competencies` setzen.
+3. Karte: Gebiet in `ww2-gebiete.yaml`, Stand in `staende` der Seite.
+4. Deutsch und Englisch, Übungen nach den Mustern, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Plan-Datei nie von Hand ändern; Aufgaben nur mit `lernapps plan` (sonst lehnt der Hook den Commit ab).
