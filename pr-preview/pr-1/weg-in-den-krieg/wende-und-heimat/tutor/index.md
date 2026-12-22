@@ -39,7 +39,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Die Wende und der Krieg zu Hause“
 
-Warum sich der Krieg 1942 und 1943 drehte und was der Bombenkrieg für die Menschen bedeutete.
+Warum sich der Krieg 1942 und 1943 gegen Deutschland wendete und was der Bombenkrieg für die Menschen bedeutete.
 
 ### Eine Frage zur Wende
 
@@ -47,21 +47,29 @@ Warum sich der Krieg 1942 und 1943 drehte und was der Bombenkrieg für die Mensc
 
 Diese Seite spricht auch von Bomben und ihren Opfern. Wir zeigen keine Fotos von Toten.
 
-Nach dieser Seite kannst du erklären, warum sich der Krieg gegen das Reich wendete, und du kennst eine Folge des Krieges für die Menschen in deutschen Städten. Du baust auf der Karte von 1942 auf.
+Nach dieser Seite kannst du erklären, warum sich der Krieg gegen Deutschland wendete, und du kennst eine Folge des Krieges für die Menschen in deutschen Städten. Du baust auf der Karte von 1942 auf.
 
-Auf der Karte war der deutsche Machtbereich 1942 am größten. Zwei Jahre später war er schon geschrumpft. **Warum?** Das fragst du nun.
+1942 war der deutsche Machtbereich am größten. Zwei Jahre später war er schon stark geschrumpft. **Warum?** Darum geht es zuerst.
 
 ### Mehrere Gründe
 
-Im Dezember 1941 griff Japan den Flottenstützpunkt Pearl Harbor an, vier Tage später erklärte das Reich den USA den Krieg. Damit stand eine Wirtschaft mit riesiger Industrie gegen das Reich. Im Winter 1942/43 schloss die Rote Armee, das Heer der Sowjetunion, die deutsche Armee in **Stalingrad** ein; sie ergab sich Anfang Februar 1943. Das Reich kämpfte nun an mehreren Fronten: in der Sowjetunion, in Nordafrika und Italien und ab Juni 1944 auch in der Normandie. Die Alliierten, so hießen die Gegner des Reichs, bauten mehr Flugzeuge, Panzer und Schiffe als das Reich.
+**Die USA.** Im Dezember 1941 griff Japan, ein Verbündeter Deutschlands, den US-Flottenstützpunkt Pearl Harbor an. Vier Tage später erklärte Deutschland den USA den Krieg. Hitler stellte sich damit an die Seite Japans, weil er einen Krieg mit den USA ohnehin erwartete. Nun stand auch die riesige Industrie der USA gegen Deutschland.
+
+**Stalingrad.** Im Winter 1942/43 schloss die Rote Armee, die Armee der Sowjetunion, eine deutsche Armee in der Stadt **Stalingrad** ein. Das eingeschlossene Gebiet nennt man **Kessel**. Die sowjetischen Soldaten verteidigten ihr eigenes Land. Die eingeschlossene Armee ergab sich Anfang Februar 1943.
+
+**Mehrere Fronten.** Deutschland musste nun an mehreren Fronten zugleich kämpfen. Eine **Front** ist dort, wo sich die Armeen bekämpfen. Fronten gab es in der Sowjetunion, in Nordafrika und Italien und ab Juni 1944 auch in der Normandie in Frankreich.
+
+**Mehr Waffen.** Die Gegner Deutschlands, die **Alliierten**, wollten Hitlers Herrschaft beenden. Sie bauten zusammen mehr Flugzeuge, Panzer und Schiffe als Deutschland.
 
 - Aufgabe `wendegruende` (unten)
 
-Wie erlebte ein Soldat den Winter an der Wolga? Ein Brief nach Weihnachten 1942:
+Wie erlebte ein deutscher Soldat den Winter in Stalingrad an der Wolga, einem großen Fluss? Er gehörte zu der Armee, die die Sowjetunion überfallen hatte. Nach Weihnachten 1942 schrieb er in einem Brief:
 
 > Leider war es kein schönes Weihnachtsfest, von dem ich Dir berichten muß, aber wir hatten es recht gemütlich warm. Unsere Stellung liegt direkt an der Wolga. Wir haben Rum erwischt, er war etwas dünn, hat aber vortrefflich geschmeckt. […] Viermal habe ich jetzt schon Weihnachten im Kriege gefeiert, aber dieses Mal war es das traurigste Fest. Das muß alles nachgeholt werden, wenn der Krieg aus ist, und hoffentlich können wir das nächste Jahr Weihnachten zu Hause feiern.
 >
 > – Ein deutscher Soldat im Kessel von Stalingrad (Name unbekannt), Brief nach Weihnachten 1942, in: Letzte Briefe aus Stalingrad, 1942
+
+Wie weit kann man diesem Brief trauen? Das Quellenkärtchen gibt Hinweise.
 
 Quellenkärtchen zum Stalingrad-Brief:
 - Frage | Antwort
@@ -69,18 +77,24 @@ Quellenkärtchen zum Stalingrad-Brief:
 - Wer? | Ein deutscher Soldat, den Namen kennt man nicht
 - Wann? | Nach Weihnachten 1942
 - Für wen? | Für seine Familie zu Hause
-- Warum? | Er wollte berichten und die Seinen beruhigen.
+- Warum? | Er wollte berichten und seine Familie beruhigen.
 - Überrest oder Tradition? | Überrest, aber mit Vorbehalt: Die Briefe wurden beschlagnahmt, Anschrift und Absender entfernt. Die Sammlung „Letzte Briefe aus Stalingrad“ wurde von Herausgebern ausgewählt und bearbeitet, ihre Echtheit ist umstritten.
 
-- **Alliierte**: Die Gegner des Deutschen Reichs im Zweiten Weltkrieg, vor allem Großbritannien, die Sowjetunion und die USA.
+- **Alliierte**: Die Gegner Deutschlands im Zweiten Weltkrieg, vor allem Großbritannien, die Sowjetunion und die USA.
 
-**Der Krieg kam nach Hause.** Britische Flugzeuge bombten schon seit 1940 deutsche Städte, ab 1942 mit amerikanischer Hilfe massiv, um die Industrie zu treffen und die Menschen zu zermürben. Im Juli 1943 zerstörte der Feuersturm große Teile Hamburgs. Dresden wurde im Februar 1945 angegriffen; die Historikerkommission der Stadt schätzte 2010, dass dabei etwa 18 000 bis 25 000 Menschen starben. Insgesamt starben im Bombenkrieg in Deutschland nach Schätzungen der Forschung etwa 350 000 bis 600 000 Menschen. Zuvor hatte die deutsche Luftwaffe selbst Städte bombardiert, darunter Warschau, Rotterdam, Coventry und London.
+**Der Krieg kam nach Hause.** Zuerst hatte die deutsche Luftwaffe Städte in anderen Ländern bombardiert, darunter Warschau, Rotterdam, Coventry und London.
+
+Britische Flugzeuge bombten seit 1940 auch deutsche Städte. Ab 1942 griffen sie viel stärker an, später zusammen mit den Amerikanern. So wollten die Alliierten die Rüstungsindustrie treffen und den Menschen den Mut zum Weiterkämpfen nehmen.
+
+Im Juli 1943 zerstörte ein Feuersturm große Teile Hamburgs. Dresden wurde im Februar 1945 angegriffen. Die Historikerkommission der Stadt schätzte 2010, dass dabei etwa 18 000 bis 25 000 Menschen starben. Im Bombenkrieg starben in Deutschland nach Schätzungen der Forschung insgesamt etwa 350 000 bis 600 000 Menschen.
 
 Eine Hamburgerin schrieb ihren Kindern über einen Angriff im Sommer 1943:
 
 > In der Nacht vom Dienstag auf Mittwoch war nämlich wieder ein ganz schwerer Terrorangriff, mir schien er noch viel fürchterlicher als der am Sonnabend. […] Das Licht ging sofort aus, und wir saßen erst im Dunkeln, dann bei einem flackernden Lichtchen, alle mit nassen Tüchern um Nase und Mund, und das Getöse war derartig, die Einschläge so unausgesetzt, daß das ganze Haus wackelte und Mörtel herunterrieselte und Scheiben klirrten. […] Ich habe noch nie solche richtige Todesangst empfunden, solche Todesnähe.
 >
 > – Mathilde Wolff-Mönckeberg, Brief an ihre Kinder, in: Briefe, die sie nicht erreichten, 1943
+
+Wer schrieb hier, für wen und warum? Das Quellenkärtchen antwortet darauf.
 
 Quellenkärtchen zum Brief aus Hamburg:
 - Frage | Antwort
@@ -93,7 +107,7 @@ Quellenkärtchen zum Brief aus Hamburg:
 
 **Merke: Zahlen**
 
-Alle Zahlen sind Schätzungen der Forschung und hängen davon ab, wen man zählt; Überblicke bieten das Lebendige Museum Online (LeMO) des Deutschen Historischen Museums und die Bundeszentrale für politische Bildung. Quelle für Dresden: Abschlussbericht der Historikerkommission zur Zahl der Opfer der Luftangriffe auf Dresden, 2010.
+Alle Zahlen sind Schätzungen der Forschung. Sie hängen davon ab, wen man zählt. Überblicke bieten das Lebendige Museum Online (LeMO) des Deutschen Historischen Museums und die Bundeszentrale für politische Bildung. Quelle für Dresden: Abschlussbericht der Historikerkommission zur Zahl der Opfer der Luftangriffe auf Dresden, 2010.
 
 ### Übung
 
@@ -109,39 +123,39 @@ Alle Zahlen sind Schätzungen der Forschung und hängen davon ab, wen man zählt
 
 ### Aufgabe wendegruende
 
-- Aufgabe: Welche Entwicklungen trugen dazu bei, dass sich der Krieg gegen das Reich wendete?
+- Aufgabe: Welche Entwicklungen trugen dazu bei, dass sich der Krieg gegen Deutschland wendete?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Kriegseintritt der USA nach Pearl Harbor – Die Alliierten hatten nun viel mehr Industrie.
-  - ✓ Der Krieg an mehreren Fronten zugleich – Das Reich musste Truppen und Material verteilen.
-  - ✗ Ein Verzicht der USA auf Waffenlieferungen an die Alliierten 1942 – Im Gegenteil: Die USA lieferten viel Material.
-  - ✓ Die Niederlage der Armee in Stalingrad – Sie war ein Wendepunkt im Osten, aber nicht der einzige.
-- Lösung: Der Kriegseintritt der USA nach Pearl Harbor; Der Krieg an mehreren Fronten zugleich; Die Niederlage der Armee in Stalingrad
-- Erklärung: Stalingrad allein entschied den Krieg nicht. Mehrere Gründe wirkten zusammen.
+  - ✓ Die USA traten nach Pearl Harbor in den Krieg ein. – Nun stand auch ihre riesige Industrie gegen Deutschland.
+  - ✓ Deutschland musste an mehreren Fronten zugleich kämpfen. – Deutschland musste Truppen und Material verteilen.
+  - ✗ Japan griff die Sowjetunion an und band so die Rote Armee. – Japan griff die USA an, nicht die Sowjetunion.
+  - ✓ Eine deutsche Armee ergab sich in Stalingrad. – Das war ein Grund, aber nicht der einzige.
+- Lösung: Die USA traten nach Pearl Harbor in den Krieg ein.; Deutschland musste an mehreren Fronten zugleich kämpfen.; Eine deutsche Armee ergab sich in Stalingrad.
+- Erklärung: Stalingrad allein entschied den Krieg nicht, denn mehrere Gründe wirkten zusammen.
 - Link: [../?via=tutor#wendegruende](../?via=tutor#wendegruende)
 
 ### Aufgabe stalingrad-brief-einordnen
 
-- Aufgabe: Was kann man aus dem Stalingrad-Brief sicher ableiten und was nicht?
+- Aufgabe: Warum muss man beim Brief aus Stalingrad besonders vorsichtig sein?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wie ein Soldat im Kessel schrieb, wenn er die Familie beruhigen wollte. Ob die Sammlung unverändert ist, bleibt wegen der Bearbeitung offen. – Quellenkritik fragt nach Urheber, Weg der Überlieferung und Absicht.
-  - ✗ Wie die Lage in Stalingrad wirklich war, denn ein Brief aus dem Kessel kann nicht irren. – Ein Brief zeigt nur die Sicht und Absicht des Schreibenden, und dieser wollte beruhigen.
-  - ✗ Dass alle Soldaten in Stalingrad zu Weihnachten warm und gut versorgt waren. – Ein einzelner Brief sagt nichts über alle.
-- Lösung: Wie ein Soldat im Kessel schrieb, wenn er die Familie beruhigen wollte. Ob die Sammlung unverändert ist, bleibt wegen der Bearbeitung offen.
-- Erklärung: Die Kärtchenzeile „Überrest oder Tradition?“ hält den Vorbehalt fest: Die Auswahl der Briefe ist von Herausgebern gemacht, die Echtheit der Sammlung ist umstritten.
+  - ✓ Herausgeber haben die Briefe ausgewählt und bearbeitet, die Echtheit ist umstritten. – Das steht in der letzten Zeile des Kärtchens.
+  - ✗ Der Soldat schrieb den Brief erst viele Jahre nach dem Krieg aus der Erinnerung. – Er schrieb ihn nach Weihnachten 1942.
+  - ✗ Der Soldat richtete den Brief an seine Vorgesetzten, die ihn loben sollten. – Er schrieb an seine Familie.
+- Lösung: Herausgeber haben die Briefe ausgewählt und bearbeitet, die Echtheit ist umstritten.
+- Erklärung: Quellenkritik fragt, wer schrieb, für wen und auf welchem Weg der Text zu uns kam.
 - Link: [../?via=tutor#stalingrad-brief-einordnen](../?via=tutor#stalingrad-brief-einordnen)
 
 ### Aufgabe hamburg-brief
 
-- Aufgabe: Was zeigt der Brief aus Hamburg über den Bombenkrieg?
+- Aufgabe: Was weiß man über den Brief aus Hamburg?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wie ein Mensch einen Angriff erlebte: Angst, Dunkelheit und ein Haus, das wackelte. – Es ist ein persönliches Zeugnis.
-  - ✗ Wie viele Menschen Hamburg 1943 insgesamt verloren hat. – Der Brief nennt keine Zahlen.
-  - ✗ Welche Stadtteile die Flugzeuge trafen und warum. – Darüber sagt der Brief nichts.
-- Lösung: Wie ein Mensch einen Angriff erlebte: Angst, Dunkelheit und ein Haus, das wackelte.
-- Erklärung: Ein Zeugnis zeigt Erleben, keine Statistik. Beides zusammen gibt ein genaueres Bild.
+  - ✓ Die Schreiberin richtete ihn an ihre Kinder, er wurde aber nie abgeschickt. – So steht es auf dem Kärtchen.
+  - ✗ Die Schreiberin verfasste ihn Jahre nach dem Krieg für ein Geschichtsbuch. – Sie schrieb im Sommer 1943.
+  - ✗ Die Schreiberin ließ ihn in der Zeitung drucken, um anderen Mut zu machen. – Er war für ihre Kinder bestimmt.
+- Lösung: Die Schreiberin richtete ihn an ihre Kinder, er wurde aber nie abgeschickt.
+- Erklärung: Ein persönliches Zeugnis zeigt, was ein Mensch erlebte. Wie viele betroffen waren, zeigt es nicht.
 - Link: [../?via=tutor#hamburg-brief](../?via=tutor#hamburg-brief)
 
 ### Aufgabe wendepunkte
@@ -159,15 +173,15 @@ Alle Zahlen sind Schätzungen der Forschung und hängen davon ab, wen man zählt
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Angriffe trafen auch Wohngebiete, und zuvor hatte die Luftwaffe selbst Städte bombardiert. – Beides gehört zusammen: das Leid in deutschen Städten und die Vorgeschichte.
   - ✗ Die Angriffe trafen vor allem Fabriken, und die Luftwaffe hatte vorher keine Städte bombardiert. – Warschau, Rotterdam und Coventry wurden schon vorher bombardiert.
-  - ✗ Die Angriffe begannen erst 1945 und trafen vor allem Soldaten in den Städten. – Sie begannen früher und trafen viele Zivilisten.
+  - ✗ Die Angriffe begannen erst 1945 und trafen vor allem Soldaten in den Städten. – Sie begannen früher und trafen viele Menschen, die nicht kämpften.
 - Lösung: Die Angriffe trafen auch Wohngebiete, und zuvor hatte die Luftwaffe selbst Städte bombardiert.
-- Erklärung: Das Leid der Zivilbevölkerung ist real und wird nicht gegen das Leid anderer aufgerechnet.
+- Erklärung: Das Leid der Menschen in den bombardierten Städten ist wirklich geschehen. Man rechnet es nicht gegen das Leid anderer auf.
 - Link: [../?via=tutor#bombenkrieg-sicht](../?via=tutor#bombenkrieg-sicht)
 
 ### Aufgabe ereignis-und-bedeutung
 
-- Aufgabe: Welche Bedeutung hatte das Ereignis für den Kriegsverlauf?
+- Aufgabe: Was geschah an welchem Ort?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Kriegseintritt der USA – Die Alliierten erhielten die Industrie einer Großmacht.; Stalingrad – Eine deutsche Armee ergab sich, der Vormarsch im Osten war gebrochen.; Landung in der Normandie – Im Westen entstand eine zweite Front gegen das Reich.; Feuersturm in Hamburg – Der Krieg erreichte die Zivilbevölkerung in den deutschen Städten.
-- Erklärung: Zusammen zeigen die Ereignisse, wie sich die Kräfte verschoben.
+- Lösung: Pearl Harbor – Ein Angriff, nach dem Deutschland einem weiteren Staat den Krieg erklärte.; Stalingrad – Eine eingeschlossene Armee gab auf.; Hamburg – Im Sommer 1943 zerstörte ein Feuersturm große Teile der Stadt.; Dresden – Im Februar 1945 starben bei Luftangriffen etwa 18 000 bis 25 000 Menschen.
+- Erklärung: Die Orte zeigen, wie sich der Krieg wendete und wie er nach Deutschland kam.
 - Link: [../?via=tutor#ereignis-und-bedeutung](../?via=tutor#ereignis-und-bedeutung)

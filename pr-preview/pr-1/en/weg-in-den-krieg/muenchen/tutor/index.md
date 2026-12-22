@@ -45,15 +45,25 @@ Judging a decision: could Hitler have been stopped in 1938?
 
 After this page you can judge the Munich Agreement and support your judgement with evidence. You build on the map of the last page.
 
-On 29 and 30 September 1938 Hitler, Mussolini, the British prime minister Chamberlain and the French prime minister Daladier met in Munich. They decided that Czechoslovakia had to hand the **Sudetenland** over to the German Reich. Czechoslovakia was not invited. Hitler had planned an attack for 1 October. The policy of giving in to an aggressor in order to save the peace is called **appeasement**. You can look at a photo of those taking part (Federal Archives, picture 183-R69173) in the picture portal of the German Federal Archives; we do not show it because the usage rights are not clear.
+**Hitler's demand.** In 1938 Hitler demanded the **Sudetenland** from Czechoslovakia. His reason was that many German-speaking people lived there. In truth he wanted to break up the whole of Czechoslovakia. He had planned an attack for 1 October.
 
-- **Appeasement**: A policy of giving way to an aggressor to avoid a war. The word means "calming down".
+**The conference.** On 29 and 30 September 1938 four heads of government met in Munich: Hitler, the Italian dictator Mussolini, the British prime minister Chamberlain and the French prime minister Daladier. Hitler had given an assurance beforehand that the Sudetenland was his last territorial demand in Europe. The four decided that Czechoslovakia had to hand the Sudetenland over to Germany. Czechoslovakia itself was not invited.
+
+**Giving in.** Britain and France gave way to Hitler in order to save the peace. This policy is called **appeasement**.
+
+You can look at a photo of those taking part (Federal Archives, picture 183-R69173) in the picture portal of the German Federal Archives; we do not show it because the usage rights are not clear.
+
+- **Appeasement**: A policy of giving way to an aggressor, that is an attacker, to avoid a war. The word means "calming down".
 
 ### One source and three views
+
+When Chamberlain came back from Munich, he said outside his official home in London:
 
 > My good friends, this is the second time in our history that there has come back from Germany to Downing Street peace with honour. I believe it is peace for our time.
 >
 > – Neville Chamberlain, Speech outside 10 Downing Street, evening of 30 September, 1938
+
+Who said this, to whom and why? The source card answers this.
 
 Source card for Chamberlain's sentence:
 - Question | Answer
@@ -62,11 +72,15 @@ Source card for Chamberlain's sentence:
 - When? | 30 September 1938
 - For whom? | For the British public
 - Why? | He wanted to calm people and justify the agreement.
-- Remains or tradition? | Remains: testimony from the time itself
+- Remains or tradition? | Remains: a source from the time itself
 
-**Chamberlain's view:** He wanted to prevent a new war like 1914. Britain was still arming, and many Britons were tired of war.
+Why did those involved act in this way? The following paragraphs show their situation and their aims.
 
-**Czechoslovakia's view:** It had a large army, strong border fortifications and an alliance with France. It felt betrayed and had to give up its border area with the fortifications.
+**Chamberlain's view:** He very much wanted to prevent a new war like that of 1914, because millions of people had died then. For this reason many Britons were against a war. In addition, Britain was still arming. Chamberlain hoped that Hitler would be satisfied after this concession.
+
+**France's view:** France was allied with Czechoslovakia. Nevertheless Daladier gave in, because in France too many feared a new war, and without Britain the government did not want to fight.
+
+**Czechoslovakia's view:** It had a large army, strong border fortifications and the alliance with France. Because no one now wanted to help it, its government gave in. It felt betrayed and had to give up the border area with the fortifications.
 
 **View of critics in Britain:** They thought the agreement was a defeat because it only made Hitler stronger.
 
@@ -84,22 +98,22 @@ Source card for Chamberlain's sentence:
 
 ### Exercise chamberlain-einordnen
 
-- Task: How should Chamberlain's sentence be classified as a source?
+- Task: Why did Chamberlain say "peace for our time"?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The sentence proves that peace really was secured in 1938. – Eleven months later the war began.
-  - ✓ The sentence shows what Chamberlain hoped in 1938 and wanted to tell the public. – A source shows its author's view and aim.
-  - ✗ The sentence is a historian's summary of the events of 1938. – It is a speech of 1938, so it is a source.
-- Solution: The sentence shows what Chamberlain hoped in 1938 and wanted to tell the public.
-- Explanation: The question "For whom?" on the card shows: he spoke to the public and wanted to reassure it.
+  - ✓ He wanted to calm the British and justify the agreement. – He spoke to the public, and many feared a war.
+  - ✗ He wanted to warn Hitler that Britain would fight next time. – The sentences contain no warning.
+  - ✗ He wanted to prepare the British for a war that would come soon. – He said the opposite: that he believed in peace.
+- Solution: He wanted to calm the British and justify the agreement.
+- Explanation: A source shows what its author wanted to say. It does not show whether peace really was secure.
 - Link: [../?via=tutor#chamberlain-einordnen](../?via=tutor#chamberlain-einordnen)
 
 ### Exercise sichten-zuordnen
 
-- Task: The statements sum up the views, they are not quotations. Which view goes with which argument?
+- Task: Which view goes with which statement? The statements are not quotations, they sum up the views.
 - Answer format: match each item on the left with one on the right
-- Solution: Chamberlain's view – A war must be avoided while Britain is not ready.; Czechoslovakia's view – We would have defended ourselves with army and fortifications but were not asked.; View of critics in Britain – Giving in only makes the aggressor stronger.
-- Explanation: Each view has its reason. That Hitler only needed the promise but wanted war is clear only in hindsight.
+- Solution: Chamberlain's view – We need time, and perhaps he will be satisfied afterwards.; France's view – We will not go into battle without our partner.; Czechoslovakia's view – We were robbed of what we could have protected ourselves with.; View of critics in Britain – Whoever gives in today will face a stronger man tomorrow.
+- Explanation: Each view has its reason. Only in hindsight is it clear that Hitler wanted more despite his assurance.
 - Link: [../?via=tutor#sichten-zuordnen](../?via=tutor#sichten-zuordnen)
 
 ### Exercise belege
@@ -112,25 +126,25 @@ Source card for Chamberlain's sentence:
   - ✗ Britain was already fully armed in 1938. – It was still arming. That rather supports Chamberlain's view.
   - ✗ Czechoslovakia took part at the table in Munich. – It was not invited.
 - Solution: Czechoslovakia had fortifications and an alliance with France.; In March 1939 Hitler occupied Bohemia and Moravia despite the agreement.
-- Explanation: Evidence names facts, not opinions.
+- Explanation: Evidence is a fact that supports a judgement. An opinion is not evidence.
 - Link: [../?via=tutor#belege](../?via=tutor#belege)
 
 ### Exercise urteil
 
-- Task: Which sentence is a judgement with evidence and not just a claim?
+- Task: Which evidence fits the judgement "Hitler could perhaps have been stopped in 1938"?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Hitler could have been stopped, because he did not keep the agreement as early as March 1939. – A judgement names a fact that can be proved.
-  - ✗ Hitler could have been stopped, because Chamberlain was a weak politician. – That is an opinion about a person, not evidence.
-  - ✗ Hitler could not have been stopped, because such things never work. – That is a claim without evidence.
-- Solution: Hitler could have been stopped, because he did not keep the agreement as early as March 1939.
-- Explanation: Historians disagree. A good judgement says what speaks for and what against.
+  - ✓ Czechoslovakia had a large army and strong fortifications. – This fact makes resistance conceivable.
+  - ✗ Four heads of government met for a conference in Munich. – That is true but says nothing about whether resistance was possible.
+  - ✗ Hitler often said in public that he wanted peace. – His words do not show whether he could have been stopped.
+- Solution: Czechoslovakia had a large army and strong fortifications.
+- Explanation: Evidence is a fact that fits the judgement. Historians disagree whether Hitler could have been stopped in 1938.
 - Link: [../?via=tutor#urteil](../?via=tutor#urteil)
 
 ### Exercise muenchen-ordnen
 
 - Task: Put these events around the Munich Agreement in order, earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Hitler plans the attack on Czechoslovakia, 2. The Munich conference decides on the cession, 3. The army occupies the Sudetenland, 4. The army occupies Prague
-- Explanation: Attack plan for 1 October 1938, conference 29 and 30 September, occupation in October, Prague in March 1939.
+- Solution: 1. "Anschluss" of Austria, 2. The Munich conference decides on the cession, 3. The Wehrmacht occupies the Sudetenland, 4. The Wehrmacht occupies Prague, 5. Hitler-Stalin Pact
+- Explanation: Austria came first in March 1938. The conference met in September, the occupation followed in October, Prague in March 1939 and the pact in August 1939.
 - Link: [../?via=tutor#muenchen-ordnen](../?via=tutor#muenchen-ordnen)

@@ -45,27 +45,33 @@ Ein Datum aus drei Sichten lesen und ein begründetes Urteil fällen.
 
 **Leitfrage dieses Kapitels: War der 8. Mai 1945 eine Niederlage oder eine Befreiung?**
 
-Nach dieser Seite kannst du sagen, wie Menschen in Deutschland, in der Sowjetunion und in Polen den Tag sehen, und dein Urteil begründen. Du baust auf der Kapitulation von der Seite davor auf.
+Die Antwort hängt davon ab, wen du fragst, denn die Menschen hatten im Krieg Verschiedenes erlebt. Auf dieser Seite lernst du ihre Sichten kennen. Danach kannst du sagen, wie Menschen in Deutschland, in der Sowjetunion und in Polen den Tag sehen, und dein Urteil begründen. Du baust auf der Kapitulation auf, die du schon kennst.
 
-### Drei Sichten
+### Verschiedene Sichten
 
-**Sicht der Verfolgten und Besetzten:** Für Menschen, die das NS-Regime verfolgt hatte, und für Menschen im Widerstand war der Tag die Befreiung. Für Polen endete die deutsche Besatzung, unter der Millionen Menschen ermordet worden waren. Doch Polen verlor seine Gebiete im Osten an die Sowjetunion und geriet unter sowjetischen Einfluss. Befreiung und neue Abhängigkeit lagen eng beieinander.
+**Sicht der Verfolgten.** Die Nationalsozialisten hatten Jüdinnen und Juden, Sinti und Roma, politische Gegner und viele andere verfolgt und ermordet. Für die Überlebenden war der Tag die Befreiung, weil die Verfolgung endete.
 
-**Sowjetische Sicht:** In der Sowjetunion feierte man den Sieg über das Deutsche Reich am 9. Mai. Wegen der Zeitverschiebung war die Kapitulation dort schon nach Mitternacht. Der Sieg stand für die Opfer von Millionen Menschen.
+**Polnische Sicht.** In Polen endete die deutsche Besatzung, unter der Millionen Menschen ermordet worden waren. Trotzdem wurde das Land nicht wirklich frei. Die Sowjetunion behielt Polens Gebiete im Osten und sorgte dafür, dass in Polen Kommunisten regierten, die von ihr abhängig waren. Befreiung und neue Abhängigkeit lagen eng beieinander.
 
-**Deutsche Sicht:** Für viele Deutsche bedeutete der Tag 1945 Niederlage, Hunger, Angst und Verlust. Andere waren erleichtert, dass die Kämpfe endeten.
+**Sowjetische Sicht.** In der Sowjetunion feierte man den Sieg über Deutschland am 9. Mai, weil es dort bei der Kapitulation wegen der Zeitverschiebung schon nach Mitternacht war. Der Sieg bedeutete den Menschen viel, denn Millionen hatten dafür ihr Leben verloren.
+
+**Deutsche Sicht.** Viele Deutsche erlebten den Tag 1945 als Niederlage. Sie hatten Hunger und Angst und hatten viel verloren. Manche hatten auch an Hitler geglaubt. Andere waren erleichtert, weil die Kämpfe endeten.
+
+**Ein Blick zurück.** Vierzig Jahre später sprach Bundespräsident Richard von Weizsäcker im Bundestag über diesen Tag:
 
 > Der 8. Mai war ein Tag der Befreiung. Er hat uns alle befreit von dem menschenverachtenden System der nationalsozialistischen Gewaltherrschaft. […] Wir dürfen den 8. Mai 1945 nicht vom 30. Januar 1933 trennen.
 >
 > – Richard von Weizsäcker, Rede im Bundestag zum 40. Jahrestag der Beendigung des Zweiten Weltkrieges, 1985
 
-Quellenkärtchen zur Rede von 1985:
+Am 30. Januar 1933 wurde Hitler Reichskanzler, also Chef der Regierung. Weizsäcker meint: Die Not von 1945 begann mit dieser Diktatur, nicht erst mit dem Kriegsende.
+
+Wer sagte das, wann, für wen und wozu? Quellenkärtchen zur Rede von 1985:
 - Frage | Antwort
 - Was? | Drei Sätze aus einer Rede
 - Wer? | Richard von Weizsäcker, damals Bundespräsident
 - Wann? | 8. Mai 1985, vierzig Jahre nach dem Kriegsende
 - Für wen? | Für den Bundestag und die Öffentlichkeit der Bundesrepublik
-- Warum? | Er wollte eine gemeinsame Sicht auf den 8. Mai anbieten: erst Befreiung, und zugleich ein Anlass zu fragen, wie es zur Diktatur kam.
+- Warum? | Er wollte eine gemeinsame Sicht auf den 8. Mai anbieten: Der Tag war zuerst eine Befreiung. Zugleich ist er ein Anlass zu fragen, wie es zur Diktatur kam.
 - Überrest oder Tradition? | Tradition: eine spätere Deutung, keine Quelle für das, was Menschen 1945 empfanden
 
 ### Übung
@@ -82,32 +88,32 @@ Quellenkärtchen zur Rede von 1985:
 
 ### Aufgabe sicht-und-aussage
 
-- Aufgabe: Welche Aussage passt zu welcher Sicht auf den 8. Mai?
+- Aufgabe: Welcher Satz gehört zu welcher Sicht auf den 8. Mai?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Sowjetische Sicht – Der Sieg wird am 9. Mai gefeiert und erinnert an die Opfer.; Polnische Sicht – Die Besatzung endet, aber das Land verliert den Osten und gerät unter sowjetischen Einfluss.; Sicht der Verfolgten – Der Tag beendet die Herrschaft, die sie verfolgt hat.; Sicht vieler Deutscher 1945 – Die Niederlage bringt Hunger, Angst und Verlust, aber auch das Ende der Kämpfe.
+- Lösung: Sowjetische Sicht – Gefeiert wird einen Tag später als in vielen anderen Ländern.; Polnische Sicht – Ganz frei war man auch danach nicht.; Sicht der Verfolgten – Für die, die noch lebten, hörte die Lebensgefahr auf.; Sicht vieler Deutscher 1945 – Zur Not kam bei manchen auch ein Aufatmen.
 - Erklärung: Dasselbe Datum, verschiedene Erfahrungen. Keine Sicht macht die anderen ungültig.
 - Link: [../?via=tutor#sicht-und-aussage](../?via=tutor#sicht-und-aussage)
 
 ### Aufgabe jahre-diktatur
 
-- Aufgabe: Weizsäcker sagt, man dürfe den 8. Mai 1945 nicht vom 30. Januar 1933 trennen, dem Tag, an dem Hitler Reichskanzler wurde. Wie viele volle Jahre lagen dazwischen?
+- Aufgabe: Weizsäcker will, dass man den 8. Mai 1945 zusammen mit dem Beginn von Hitlers Diktatur betrachtet. Wie viele volle Jahre lagen zwischen diesem Beginn und der Kapitulation?
 - Antwortformat: eine Zahl eintippen (Jahre)
 - Lösung: 12 Jahre
-- Erklärung: Zwölf volle Jahre: Die Diktatur war die Vorgeschichte der Kapitulation.
+- Erklärung: Zwölf volle Jahre dauerte die Diktatur. Sie ist die Vorgeschichte der Kapitulation.
 - Typische Fehler und was die App sagt:
   - 13: Von Januar 1933 bis Mai 1945 sind es zwölf Jahre und gut drei Monate, also zwölf volle Jahre.
 - Link: [../?via=tutor#jahre-diktatur](../?via=tutor#jahre-diktatur)
 
 ### Aufgabe rede-einordnen
 
-- Aufgabe: Was zeigt Weizsäckers Rede von 1985 als Quelle?
+- Aufgabe: Wozu hielt Weizsäcker 1985 diese Rede?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie zeigt, wie der Bundespräsident 1985 den 8. Mai deuten wollte, nicht, was Menschen 1945 empfanden. – Die Rede ist vierzig Jahre später gehalten, ein Urteil im Rückblick.
-  - ✗ Sie zeigt, wie die Menschen in Deutschland den 8. Mai 1945 selbst erlebt haben. – Die Rede deutet den Tag. Sie behauptet nicht, jeder habe ihn so empfunden.
-  - ✗ Sie zeigt, wie die Alliierten 1945 in ihren Berichten über die Kapitulation urteilten. – Die Rede stammt von 1985 aus der Bundesrepublik.
-- Lösung: Sie zeigt, wie der Bundespräsident 1985 den 8. Mai deuten wollte, nicht, was Menschen 1945 empfanden.
-- Erklärung: Das Kärtchen fragt „Wann?“ und „Für wen?“: Das ist 1985 und die Bundesrepublik.
+  - ✓ Er wollte zeigen, dass der Tag befreite und dass man nach den Wegen in die Diktatur fragen muss. – So steht es auf dem Kärtchen.
+  - ✗ Er wollte zeigen, dass die Deutschen den Tag schon 1945 als Befreiung gefeiert hatten. – Viele Deutsche erlebten den Tag 1945 als Niederlage.
+  - ✗ Er wollte daran erinnern, dass die Not der Deutschen erst mit der Kapitulation begann. – Er sagt das Gegenteil: Man darf 1945 nicht von 1933 trennen.
+- Lösung: Er wollte zeigen, dass der Tag befreite und dass man nach den Wegen in die Diktatur fragen muss.
+- Erklärung: Die Rede ist eine Deutung im Rückblick. Sie zeigt nicht, was die Menschen 1945 empfanden.
 - Link: [../?via=tutor#rede-einordnen](../?via=tutor#rede-einordnen)
 
 ### Aufgabe urteilsbelege
@@ -115,10 +121,11 @@ Quellenkärtchen zur Rede von 1985:
 - Aufgabe: Welche Belege stützen das Urteil „Der 8. Mai war auch eine Befreiung“?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das nationalsozialistische Regime verlor seine Macht und verfolgte niemanden mehr. – Das war für die Verfolgten das Ende der Verfolgung.
-  - ✓ In Polen endete die deutsche Besatzung. – Das Morden und der Terror der Besatzung endeten.
-  - ✗ Viele Deutsche verloren 1945 ihre Heimat im Osten. – Das ist ein Beleg für Leid, spricht aber für das Urteil Niederlage, nicht für Befreiung.
-- Lösung: Das nationalsozialistische Regime verlor seine Macht und verfolgte niemanden mehr.; In Polen endete die deutsche Besatzung.
+  - ✓ Die Verfolgten mussten die Nationalsozialisten nicht mehr fürchten. – Ihre Verfolgung endete.
+  - ✓ In Polen endete die deutsche Besatzung. – Das Morden und der Terror der Besatzer endeten.
+  - ✗ Die Sowjetunion behielt die Gebiete im Osten Polens. – Das spricht gerade dagegen, dass Polen ganz frei wurde.
+  - ✗ Die Kapitulation wurde in Berlin-Karlshorst unterschrieben. – Das ist eine Tatsache, sagt aber nichts über eine Befreiung.
+- Lösung: Die Verfolgten mussten die Nationalsozialisten nicht mehr fürchten.; In Polen endete die deutsche Besatzung.
 - Erklärung: Ein Beleg muss zu dem Urteil passen, das er stützen soll.
 - Link: [../?via=tutor#urteilsbelege](../?via=tutor#urteilsbelege)
 
@@ -127,9 +134,9 @@ Quellenkärtchen zur Rede von 1985:
 - Aufgabe: Welche Antwort auf die Leitfrage ist am besten begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Für viele Deutsche eine Niederlage, die zugleich von der Diktatur befreite; für Verfolgte und besetzte Länder vor allem Befreiung. – Das Urteil unterscheidet, für wen und in welcher Hinsicht.
-  - ✗ Eine Niederlage für alle Deutschen, weil Deutschland den Krieg verlor und besetzt wurde. – Das übersieht die Verfolgten und die Menschen, die unter der Besatzung litten.
-  - ✗ Für alle Menschen in Europa dasselbe, nämlich der Tag, an dem die Waffen schwiegen. – Die drei Sichten zeigen Unterschiede.
-- Lösung: Für viele Deutsche eine Niederlage, die zugleich von der Diktatur befreite; für Verfolgte und besetzte Länder vor allem Befreiung.
+  - ✓ Für viele Deutsche eine Niederlage, die zugleich von der Diktatur befreite. Für Verfolgte vor allem eine Befreiung. – Das Urteil unterscheidet, für wen und in welcher Hinsicht.
+  - ✗ Für die meisten Deutschen schon 1945 eine Befreiung, denn das sagt Weizsäcker in seiner Rede. – Die Rede ist eine Deutung von 1985, kein Beleg für das Empfinden 1945.
+  - ✗ Für Polen eine vollständige Befreiung, für die Sowjetunion vor allem der Beginn neuer Unfreiheit. – Es war umgekehrt: Polen geriet in neue Abhängigkeit, die Sowjetunion feierte den Sieg.
+- Lösung: Für viele Deutsche eine Niederlage, die zugleich von der Diktatur befreite. Für Verfolgte vor allem eine Befreiung.
 - Erklärung: Ein gutes Urteil lässt Verschiedenes nebeneinander stehen und begründet seine Gewichtung.
 - Link: [../?via=tutor#urteil-kapitel](../?via=tutor#urteil-kapitel)

@@ -39,7 +39,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The turning point and the war at home”
 
-Why the war turned in 1942 and 1943 and what the bombing war meant for people.
+Why the war turned against Germany in 1942 and 1943 and what the bombing war meant for people.
 
 ### A question about the turning point
 
@@ -47,21 +47,29 @@ Why the war turned in 1942 and 1943 and what the bombing war meant for people.
 
 This page also speaks of bombs and their victims. We show no photos of dead people.
 
-After this page you can explain why the war turned against the Reich, and you know one consequence of the war for people in German cities. You build on the map of 1942.
+After this page you can explain why the war turned against Germany, and you know one consequence of the war for people in German cities. You build on the map of 1942.
 
-On the map the German sphere of power was largest in 1942. Two years later it had already shrunk. **Why?** That is what you ask now.
+In 1942 the area under German power was at its largest. Two years later it had already shrunk a great deal. **Why?** That is the first question.
 
 ### Several reasons
 
-In December 1941 Japan attacked the naval base of Pearl Harbor, and four days later the Reich declared war on the USA. This put an economy with a huge industry against the Reich. In the winter of 1942/43 the Red Army, the army of the Soviet Union, encircled the German army in **Stalingrad**; it surrendered at the beginning of February 1943. The Reich now fought on several fronts: in the Soviet Union, in North Africa and Italy and from June 1944 also in Normandy. The Allies, as the Reich's opponents were called, built more aircraft, tanks and ships than the Reich.
+**The USA.** In December 1941 Japan, an ally of Germany, attacked the US naval base of Pearl Harbor. Four days later Germany declared war on the USA. In this way Hitler took Japan's side, because he expected a war with the USA anyway. Now the huge industry of the USA also stood against Germany.
+
+**Stalingrad.** In the winter of 1942/43 the Red Army, the army of the Soviet Union, encircled a German army in the city of **Stalingrad**. The encircled area is called a **pocket**. The Soviet soldiers were defending their own country. The encircled army surrendered at the beginning of February 1943.
+
+**Several fronts.** Germany now had to fight on several fronts at once. A **front** is where the armies fight each other. There were fronts in the Soviet Union, in North Africa and Italy and from June 1944 also in Normandy in France.
+
+**More weapons.** The opponents of Germany, the **Allies**, wanted to end Hitler's rule. Together they built more aircraft, tanks and ships than Germany.
 
 - Exercise `wendegruende` (below)
 
-How did a soldier experience the winter on the Volga? A letter after Christmas 1942:
+How did a German soldier experience the winter in Stalingrad on the Volga, a large river? He belonged to the army that had invaded the Soviet Union. After Christmas 1942 he wrote in a letter:
 
 > Unfortunately it was not a lovely Christmas that I have to tell you about, but we were quite cosily warm. Our position lies right on the Volga. We got hold of rum, it was a bit thin but tasted excellent. […] Four times now I have celebrated Christmas in the war, but this time it was the saddest festival. It all has to be made up when the war is over, and hopefully we can celebrate next Christmas at home.
 >
 > – A German soldier in the Stalingrad pocket (name unknown), Letter after Christmas 1942, in: Letzte Briefe aus Stalingrad, 1942
+
+How far can one trust this letter? The source card gives clues.
 
 Source card for the Stalingrad letter:
 - Question | Answer
@@ -72,15 +80,21 @@ Source card for the Stalingrad letter:
 - Why? | He wanted to report and to calm his family.
 - Remains or tradition? | Remains, but with reservations: the letters were confiscated, address and sender removed. The collection "Last letters from Stalingrad" was selected and edited by editors, and its authenticity is disputed.
 
-- **Allies**: The opponents of the German Reich in the Second World War, above all Britain, the Soviet Union and the USA.
+- **Allies**: The opponents of Germany in the Second World War, above all Britain, the Soviet Union and the USA.
 
-**The war came home.** British aircraft had bombed German cities since 1940, from 1942 massively and with American help, to hit industry and wear people down. In July 1943 a firestorm destroyed large parts of Hamburg. Dresden was attacked in February 1945; the city's commission of historians estimated in 2010 that about 18,000 to 25,000 people died there. In all, an estimated 350,000 to 600,000 people died in the bombing war in Germany. Before that the German air force had itself bombed cities, among them Warsaw, Rotterdam, Coventry and London.
+**The war came home.** First the German air force had bombed cities in other countries, among them Warsaw, Rotterdam, Coventry and London.
+
+British aircraft bombed German cities too from 1940. From 1942 they attacked much more heavily, later together with the Americans. In this way the Allies wanted to hit the arms industry and take away people's will to go on fighting.
+
+In July 1943 a firestorm destroyed large parts of Hamburg. Dresden was attacked in February 1945. The city's commission of historians estimated in 2010 that about 18,000 to 25,000 people died there. In all, an estimated 350,000 to 600,000 people died in the bombing war in Germany.
 
 A woman from Hamburg wrote to her children about a raid in the summer of 1943:
 
-> In the night from Tuesday to Wednesday there was another very heavy "terror raid", it seemed to me even much more terrible than the one on Saturday. […] The light went out at once, and we sat first in the dark, then by a flickering little light, all with wet cloths around nose and mouth, and the din was such, the impacts so incessant, that the whole house shook and mortar trickled down and windowpanes rattled. […] I have never felt such real fear of death, such nearness of death.
+> In the night from Tuesday to Wednesday there was another very heavy terror raid, it seemed to me even much more terrible than the one on Saturday. […] The light went out at once, and we sat first in the dark, then by a flickering little light, all with wet cloths around nose and mouth, and the din was such, the impacts so incessant, that the whole house shook and mortar trickled down and windowpanes rattled. […] I have never felt such real fear of death, such nearness of death.
 >
 > – Mathilde Wolff-Mönckeberg, Letter to her children, in: Briefe, die sie nicht erreichten, 1943
+
+Who wrote this, for whom and why? The source card answers this.
 
 Source card for the letter from Hamburg:
 - Question | Answer
@@ -89,7 +103,7 @@ Source card for the letter from Hamburg:
 - When? | Summer 1943, probably after the firestorm of July
 - For whom? | For her grown-up children; the letter was never sent
 - Why? | She recorded what she had experienced. "Terror raid" is her word, not ours.
-- Remains or tradition? | Remains: a personal witness from the time
+- Remains or tradition? | Remains: a personal testimony from the time
 
 **Remember: Numbers**
 
@@ -109,39 +123,39 @@ All numbers are estimates by researchers and depend on whom one counts; overview
 
 ### Exercise wendegruende
 
-- Task: Which developments helped the war turn against the Reich?
+- Task: Which developments helped the war turn against Germany?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The entry of the USA after Pearl Harbor – The Allies now had much more industry.
-  - ✓ The war on several fronts at once – The Reich had to spread its troops and material.
-  - ✗ A US decision in 1942 to stop supplying weapons to the Allies – On the contrary: the USA supplied a great deal of material.
-  - ✓ The defeat of the army at Stalingrad – It was a turning point in the east, but not the only one.
-- Solution: The entry of the USA after Pearl Harbor; The war on several fronts at once; The defeat of the army at Stalingrad
-- Explanation: Stalingrad alone did not decide the war. Several reasons worked together.
+  - ✓ The USA entered the war after Pearl Harbor. – Now their huge industry also stood against Germany.
+  - ✓ Germany had to fight on several fronts at once. – Germany had to spread its troops and material.
+  - ✗ Japan attacked the Soviet Union and so tied up the Red Army. – Japan attacked the USA, not the Soviet Union.
+  - ✓ A German army surrendered at Stalingrad. – That was one reason, but not the only one.
+- Solution: The USA entered the war after Pearl Harbor.; Germany had to fight on several fronts at once.; A German army surrendered at Stalingrad.
+- Explanation: Stalingrad alone did not decide the war, because several reasons worked together.
 - Link: [../?via=tutor#wendegruende](../?via=tutor#wendegruende)
 
 ### Exercise stalingrad-brief-einordnen
 
-- Task: What can you safely conclude from the Stalingrad letter and what not?
+- Task: Why must one be especially careful with the letter from Stalingrad?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ How a soldier in the pocket wrote when he wanted to calm his family. Whether the collection is unchanged remains open because of the editing. – Source criticism asks about author, the path of transmission and purpose.
-  - ✗ What the situation in Stalingrad was really like, because a letter from the pocket cannot be wrong. – A letter shows only the view and purpose of the writer, and he wanted to calm.
-  - ✗ That all soldiers in Stalingrad were warm and well supplied at Christmas. – A single letter says nothing about all.
-- Solution: How a soldier in the pocket wrote when he wanted to calm his family. Whether the collection is unchanged remains open because of the editing.
-- Explanation: The card line "Remains or tradition?" notes the reservation: the letters were selected by editors, and the authenticity of the collection is disputed.
+  - ✓ Editors selected and edited the letters, and their authenticity is disputed. – This is in the last line of the card.
+  - ✗ The soldier wrote the letter from memory many years after the war. – He wrote it after Christmas 1942.
+  - ✗ The soldier addressed the letter to his superiors so that they would praise him. – He wrote to his family.
+- Solution: Editors selected and edited the letters, and their authenticity is disputed.
+- Explanation: Source criticism asks who wrote, for whom, and how the text reached us.
 - Link: [../?via=tutor#stalingrad-brief-einordnen](../?via=tutor#stalingrad-brief-einordnen)
 
 ### Exercise hamburg-brief
 
-- Task: What does the letter from Hamburg show about the bombing war?
+- Task: What do we know about the letter from Hamburg?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ How one person experienced a raid: fear, darkness and a house that shook. – It is a personal witness.
-  - ✗ How many people Hamburg lost in all in 1943. – The letter names no numbers.
-  - ✗ Which districts the aircraft hit and why. – The letter says nothing about that.
-- Solution: How one person experienced a raid: fear, darkness and a house that shook.
-- Explanation: A witness shows experience, not statistics. Both together give a more exact picture.
+  - ✓ The writer addressed it to her children, but it was never sent. – This is what the card says.
+  - ✗ The writer composed it years after the war for a history book. – She wrote in the summer of 1943.
+  - ✗ The writer had it printed in the newspaper to encourage others. – It was meant for her children.
+- Solution: The writer addressed it to her children, but it was never sent.
+- Explanation: A personal testimony shows what one person experienced. It does not show how many were affected.
 - Link: [../?via=tutor#hamburg-brief](../?via=tutor#hamburg-brief)
 
 ### Exercise wendepunkte
@@ -159,15 +173,15 @@ All numbers are estimates by researchers and depend on whom one counts; overview
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The raids also hit residential areas, and before that the air force had itself bombed cities. – Both belong together: the suffering in German cities and what came before.
   - ✗ The raids hit mainly factories, and the air force had not bombed cities before. – Warsaw, Rotterdam and Coventry had been bombed before.
-  - ✗ The raids began only in 1945 and hit mainly soldiers in the cities. – They began earlier and hit many civilians.
+  - ✗ The raids began only in 1945 and hit mainly soldiers in the cities. – They began earlier and hit many people who were not fighting.
 - Solution: The raids also hit residential areas, and before that the air force had itself bombed cities.
-- Explanation: The suffering of the civilian population is real and is not set against the suffering of others.
+- Explanation: The suffering of the people in the bombed cities really happened. It is not set against the suffering of others.
 - Link: [../?via=tutor#bombenkrieg-sicht](../?via=tutor#bombenkrieg-sicht)
 
 ### Exercise ereignis-und-bedeutung
 
-- Task: What did the event mean for the course of the war?
+- Task: What happened at which place?
 - Answer format: match each item on the left with one on the right
-- Solution: Entry of the USA – The Allies gained the industry of a great power.; Stalingrad – A German army surrendered, the advance in the east was broken.; Landing in Normandy – A second front against the Reich arose in the west.; Firestorm in Hamburg – The war reached the civilian population in the German cities.
-- Explanation: Together the events show how the balance of forces shifted.
+- Solution: Pearl Harbor – An attack after which Germany declared war on one more state.; Stalingrad – An encircled army gave up.; Hamburg – In the summer of 1943 a firestorm destroyed large parts of the city.; Dresden – In February 1945 about 18,000 to 25,000 people died in air raids.
+- Explanation: The places show how the war turned and how it came to Germany.
 - Link: [../?via=tutor#ereignis-und-bedeutung](../?via=tutor#ereignis-und-bedeutung)

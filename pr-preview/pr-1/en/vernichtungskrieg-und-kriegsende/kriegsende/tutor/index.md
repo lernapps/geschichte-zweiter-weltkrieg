@@ -47,19 +47,31 @@ How the war in Europe ended with unconditional surrender and what was left of Eu
 
 This page speaks of death and destruction in the war. We show no photos of dead people.
 
-After this page you can describe how the war in Europe ended and take stock. You build on the map of 1942 and the chapter on the war of annihilation.
+After this page you can describe how the war in Europe ended and take stock. You build on the map of 1942 and the war of annihilation.
 
-From 1943 the German sphere of power became smaller. The Red Army pushed forward from the east, and the Western Allies landed in France in 1944. As early as autumn 1944 the Red Army, the army of the Soviet Union, reached East Prussia. The map shows the sphere of power in 1942 and the country in May 1945.
+**The enemies advance.** From 1943 the German sphere of power became smaller because the Allies advanced, that is, the states that fought together against Germany. From the east came the Red Army, the army of the Soviet Union. It wanted to free its country and defeat Germany. In the west the Allies, above all Americans and British, landed in France in 1944 to free the occupied countries and to defeat Germany. As early as autumn 1944 the Red Army reached East Prussia.
+
+**Germany fights on.** The war was lost, but the Nazi leadership did not give up. German courts could sentence to death anyone who refused to go on fighting. Many soldiers fought on. Some still supported Hitler, others obeyed out of fear. Some feared revenge for German crimes.
+
+How far did German rule reach in 1942, and what was left of it in May 1945? The map shows it.
 
 Interactive: Map of Europe in two stages. 1942: the German sphere of power at its greatest extent. May 1945: only Germany, occupied by the Allies; the areas east of the Oder and Neisse are under Polish and Soviet administration.
 
 ### Surrender and balance
 
-On 30 April 1945 Hitler took his own life in Berlin. The Wehrmacht signed the **unconditional surrender** on 7 May in Reims and on 8 May in Berlin-Karlshorst. That means it surrendered without being able to set conditions. On 5 June 1945 the Allies formally took over the government and divided Germany into occupation zones. In Asia the war went on until September.
+**Hitler's death.** On 30 April 1945 Hitler took his own life in Berlin. He did not want to fall into the hands of the victors.
 
-**Toll:** estimates of research range from about 60 to over 80 million dead, most of them civilians. The Soviet Union and Poland had especially many victims. The estimates come from overviews by the German Historical Museum and the Federal Agency for Civic Education. Many cities lay in ruins, millions of people had lost their homes. The crimes, above all the murder of the Jews of Europe, were beyond comprehension.
+**Surrender.** The Wehrmacht signed the **unconditional surrender** on 7 May in Reims and on 8 May in Berlin-Karlshorst: it surrendered without being able to set conditions. For the Allies did not want to negotiate with the Nazi state but to end its rule completely.
 
-- **Unconditional surrender**: A surrender without conditions: the defeated side can negotiate nothing, the victor decides what happens.
+**Occupation.** Therefore they formally took over the government on 5 June 1945. They divided Germany into occupation zones, that is, areas each administered by one of their countries.
+
+**Asia.** There Japan went on fighting until September.
+
+**The dead.** Estimates of research range from about 60 to over 80 million dead, most of them civilians. The Soviet Union and Poland had especially many victims. Sources are overviews by the German Historical Museum and the Federal Agency for Civic Education.
+
+**What remained.** Many cities lay in ruins, and millions of people had lost their homes. Now the scale of the German crimes became visible, above all the murder of the Jews of Europe.
+
+- **Unconditional surrender**: The defeated side surrenders without conditions. It can negotiate nothing, the victor decides what happens.
 
 ### Practice
 
@@ -84,23 +96,23 @@ On 30 April 1945 Hitler took his own life in Berlin. The Wehrmacht signed the **
 - Task: Which statements about the German sphere of power in 1942 and the country in May 1945 are correct?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ In May 1945 none of the conquered countries was under German rule any more, and Germany was occupied. – All conquered areas and allies are missing.
+  - ✓ In May 1945 none of the conquered countries was under German rule any more, and Germany was occupied. – On the map of May 1945 all conquered countries and all allies are missing.
   - ✗ The area east of the Oder and Neisse was still under German administration in May 1945. – The Red Army had occupied it, and it came under Polish and Soviet administration.
-  - ✓ Romania and Bulgaria no longer fought on the side of the Reich in 1945. – Both changed sides in 1944.
-- Solution: In May 1945 none of the conquered countries was under German rule any more, and Germany was occupied.; Romania and Bulgaria no longer fought on the side of the Reich in 1945.
-- Explanation: The map shows the collapse: first the sphere of power fell back, then Germany itself.
+  - ✓ Romania and Bulgaria no longer fought on the side of Germany in 1945. – Both changed sides in 1944.
+- Solution: In May 1945 none of the conquered countries was under German rule any more, and Germany was occupied.; Romania and Bulgaria no longer fought on the side of Germany in 1945.
+- Explanation: The map shows the collapse: first Germany lost the conquered countries, then Germany itself was occupied.
 - Link: [../?via=tutor#karte-vergleich](../?via=tutor#karte-vergleich)
 
 ### Exercise bedingungslos
 
-- Task: What does "unconditional surrender" mean on 8 May 1945?
+- Task: What did the "unconditional surrender" of the Wehrmacht mean?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Wehrmacht surrendered without conditions, and the Allies decided what happened. – There was no negotiated peace.
-  - ✗ The Wehrmacht surrendered after both sides had negotiated an armistice. – Nothing was negotiated.
-  - ✗ Germany and the Allies made a peace treaty together in May 1945. – The consequences of the war were settled only in 1990 by the Two-plus-Four Treaty, the Treaty on the Final Settlement with Respect to Germany.
-- Solution: The Wehrmacht surrendered without conditions, and the Allies decided what happened.
-- Explanation: The word says the defeated side can negotiate nothing.
+  - ✓ It surrendered without being able to demand anything, and the Allies decided everything else. – Soon afterwards the Allies took over the government.
+  - ✗ It surrendered, but the German government was allowed to go on running the country. – The Allies took over the government on 5 June 1945.
+  - ✗ It surrendered only in the west and was allowed to go on fighting the Red Army in the east. – It also signed in Berlin-Karlshorst and so surrendered on all sides.
+- Solution: It surrendered without being able to demand anything, and the Allies decided everything else.
+- Explanation: The defeated side can negotiate nothing. The Allies wanted to end the rule of the Nazi state completely.
 - Link: [../?via=tutor#bedingungslos](../?via=tutor#bedingungslos)
 
 ### Exercise krieg-ueberall-aus

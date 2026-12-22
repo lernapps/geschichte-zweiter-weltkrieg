@@ -49,15 +49,29 @@ Diese Seite spricht von Krieg und Atombomben und ihren Opfern. Wir zeigen keine 
 
 Nach dieser Seite kannst du erklären, wie die USA in den Krieg eintraten und wie der Krieg in Asien endete. Du baust auf der Seite zur Wende auf.
 
-Japan führte schon seit 1937 Krieg gegen China und hatte weite Teile des Landes besetzt. Es verbündete sich mit dem Deutschen Reich und Italien (**Achsenmächte**). Am 7. Dezember 1941 griff Japan den Flottenstützpunkt Pearl Harbor auf Hawaii an.
+**Japan und China.** Japan wollte über Ostasien herrschen und brauchte dafür Rohstoffe. Deshalb führte es seit 1937 Krieg gegen China und hatte weite Teile des Landes besetzt. Die Menschen in China wehrten sich.
+
+**Die Verbündeten.** Japan verbündete sich mit Deutschland und Italien. Die drei nannte man **Achsenmächte**.
+
+**Der Angriff.** Die USA waren gegen Japans Eroberungen und lieferten Japan 1941 kein Öl mehr. Die japanische Führung wollte trotzdem weiter erobern. Sie wollte die Flotte der USA ausschalten, ehe diese eingreifen konnte. Deshalb griff Japan am 7. Dezember 1941 den Flottenstützpunkt Pearl Harbor auf Hawaii an.
 
 Bild: Schwarzweißfoto: verbogene Stahlaufbauten und ein Ladekran des versenkten Schlachtschiffs USS Arizona ragen aus dem Hafenwasser von Pearl Harbor. Bildunterschrift: Das Wrack des Schlachtschiffs USS Arizona nach dem Angriff, 1941. Das Bild zeigt den Ort, nicht die Menschen. Mit dem Schiff starben mehr als tausend Seeleute.
 
-- **Achsenmächte**: Das Bündnis des Deutschen Reichs, Italiens und Japans im Zweiten Weltkrieg.
+- **Achsenmächte**: Das Bündnis Deutschlands, Italiens und Japans im Zweiten Weltkrieg.
 
 ### Vom Angriff bis zum Atombombenabwurf
 
-Nach Pearl Harbor traten die USA in den Krieg ein. Hitler erklärte ihnen vier Tage später den Krieg, so wurde aus zwei Kriegen ein **Weltkrieg**. Im Juni 1942 gewannen die USA die Seeschlacht bei Midway und brachen Japans Vormarsch. Sie eroberten Insel für Insel zurück. Japan kämpfte weiter. Am 6. August 1945 warfen die USA eine Atombombe auf Hiroshima, am 8. August erklärte die Sowjetunion Japan den Krieg, und am 9. August fiel eine zweite Bombe auf Nagasaki. Die meisten Opfer waren Zivilisten. Die Schätzungen der Forschung liegen für Hiroshima bei etwa 70 000 bis 140 000 Toten und für Nagasaki bei etwa 40 000 bis 70 000, je nachdem, bis wann und wen man zählt. Am 15. August erklärte Japan die Kapitulation, am 2. September 1945 wurde sie unterzeichnet.
+**Weltkrieg.** Nach Pearl Harbor traten die USA in den Krieg ein, weil sie angegriffen worden waren. Vier Tage später erklärte Hitler ihnen den Krieg. So wurde aus zwei Kriegen ein **Weltkrieg**.
+
+**Die Wende in Asien.** Im Juni 1942 gewannen die USA die Seeschlacht bei Midway und stoppten Japans Vormarsch. Dann eroberten sie Insel für Insel zurück. Japans Führung kämpfte trotzdem weiter. Sie hoffte, noch Bedingungen für das Kriegsende aushandeln zu können.
+
+**Die Atombomben.** Am 6. August 1945 warfen die USA eine Atombombe auf die Stadt Hiroshima. Am 8. August erklärte auch die Sowjetunion Japan den Krieg. Das hatte sie ihren Verbündeten zugesagt, und sie wollte Gebiete in Asien gewinnen. Am 9. August warfen die USA eine zweite Bombe auf Nagasaki.
+
+**Die Gründe der USA.** Die Regierung der USA wollte den Krieg schnell beenden, ohne bei einer Landung in Japan viele eigene Soldaten zu verlieren. Historiker streiten, ob sie auch der Sowjetunion ihre Stärke zeigen wollte.
+
+**Die Opfer.** Die meisten Opfer waren Zivilisten, also Menschen, die nicht kämpfen. Die Schätzungen der Forschung liegen für Hiroshima bei etwa 70 000 bis 140 000 Toten und für Nagasaki bei etwa 40 000 bis 70 000, je nachdem, bis wann und wen man zählt.
+
+**Das Ende.** Am 15. August gab Japan bekannt, dass es sich ergibt (Kapitulation). Am 2. September 1945 wurde die Kapitulation unterzeichnet.
 
 Bild: Die Ruine der Atombombenkuppel von Hiroshima mit freiliegendem Kuppelgerüst, gerahmt vom Bogen des Friedensdenkmals, davor Blumen. Bildunterschrift: Die Atombombenkuppel in Hiroshima heute, ein Gedenkort. Das Bild zeigt den Ort, an den die Stadt erinnert, nicht die Opfer.
 
@@ -73,16 +87,18 @@ Bild: Die Ruine der Atombombenkuppel von Hiroshima mit freiliegendem Kuppelgerü
 
 ### Rückblick auf das Kapitel
 
-**Leitfrage: Hätte man Hitler aufhalten können?** Du hast gesehen: Hitler brach Schritt für Schritt Verträge, und andere Staaten ließen es zu. Das nächste Kapitel zeigt, was der Krieg im Osten war und wie er endete.
+**Leitfrage: Hätte man Hitler aufhalten können?** Du hast gesehen: Hitler brach Schritt für Schritt Verträge. Andere Staaten ließen es lange zu, weil viele Menschen dort einen neuen Krieg fürchteten. Das nächste Kapitel zeigt, was der Krieg im Osten war und wie er endete.
 
 - Aufgabe `kapitel-urteil` (unten)
+
+- Aufgabe `muenchen-erklaeren` (unten)
 
 ### Aufgabe weg-zum-weltkrieg
 
 - Aufgabe: Ordne diese Schritte des Krieges in Asien von früh nach spät.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Japan führt Krieg gegen China, 2. Japan greift Pearl Harbor an, 3. Das Reich erklärt den USA den Krieg, 4. Die USA gewinnen die Seeschlacht bei Midway, 5. Japan erklärt die Kapitulation
-- Erklärung: China 1937, Pearl Harbor 7. Dezember 1941, Kriegserklärung des Reichs vier Tage später, Midway Juni 1942, Kapitulation August 1945.
+- Lösung: 1. Japan führt Krieg gegen China, 2. Japan greift Pearl Harbor an, 3. Deutschland erklärt den USA den Krieg, 4. Die USA gewinnen die Seeschlacht bei Midway, 5. Japan erklärt die Kapitulation
+- Erklärung: Krieg gegen China seit 1937, Pearl Harbor am 7. Dezember 1941, Kriegserklärung Deutschlands vier Tage später, Midway im Juni 1942, Kapitulation im August 1945.
 - Link: [../?via=tutor#weg-zum-weltkrieg](../?via=tutor#weg-zum-weltkrieg)
 
 ### Aufgabe jahre-china
@@ -90,7 +106,7 @@ Bild: Die Ruine der Atombombenkuppel von Hiroshima mit freiliegendem Kuppelgerü
 - Aufgabe: Seit wie vielen Jahren führte Japan schon Krieg gegen China, als es Pearl Harbor angriff?
 - Antwortformat: eine Zahl eintippen (Jahre)
 - Lösung: 4 Jahre
-- Erklärung: Vier Jahre: Der Krieg in Asien begann also lange vor dem in Europa und vor dem Kriegseintritt der USA.
+- Erklärung: Vier Jahre: Der Krieg in Asien begann also lange vor dem Krieg in Europa und lange bevor die USA eintraten.
 - Typische Fehler und was die App sagt:
   - 5: Von 1937 bis 1941 sind es vier Jahre, nicht fünf.
 - Link: [../?via=tutor#jahre-china](../?via=tutor#jahre-china)
@@ -100,24 +116,24 @@ Bild: Die Ruine der Atombombenkuppel von Hiroshima mit freiliegendem Kuppelgerü
 - Aufgabe: Warum wurde der Krieg nach Pearl Harbor erst richtig zu einem Weltkrieg?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Kriege in Asien und Europa verbanden sich, weil Japan und das Reich nun gemeinsam gegen die USA standen. – Aus zwei getrennten Kriegen wurde ein gemeinsamer.
+  - ✓ Die Kriege in Asien und Europa verbanden sich, weil Japan und Deutschland nun gemeinsam gegen die USA standen. – Aus zwei getrennten Kriegen wurde ein gemeinsamer.
   - ✗ Mit Pearl Harbor griffen erstmals auch Staaten Europas in einen Krieg in Asien ein. – Europäische Kolonialmächte waren in Asien schon vorher beteiligt, und Pearl Harbor lag im Pazifik.
-  - ✗ Nach Pearl Harbor schlossen Japan und die Sowjetunion ein Bündnis gegen das Reich. – Japan und das Reich waren Verbündete.
-- Lösung: Die Kriege in Asien und Europa verbanden sich, weil Japan und das Reich nun gemeinsam gegen die USA standen.
-- Erklärung: Der Angriff auf Pearl Harbor brachte die USA in den Krieg, und die Kriegserklärung des Reichs verband die Kriege.
+  - ✗ Nach Pearl Harbor schlossen Japan und die Sowjetunion ein Bündnis gegen Deutschland. – Japan und Deutschland waren Verbündete.
+- Lösung: Die Kriege in Asien und Europa verbanden sich, weil Japan und Deutschland nun gemeinsam gegen die USA standen.
+- Erklärung: Der Angriff auf Pearl Harbor brachte die USA in den Krieg, und die Kriegserklärung Deutschlands verband die Kriege.
 - Link: [../?via=tutor#warum-weltkrieg](../?via=tutor#warum-weltkrieg)
 
 ### Aufgabe atombombe-urteil
 
-- Aufgabe: Über die Atombomben wird bis heute gestritten. Eine Tatsache lässt sich belegen, eine Wertung nicht. Welche Aussagen sind Tatsachen?
+- Aufgabe: Welche Gründe hatte die Regierung der USA für die Atombomben?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die USA warfen Anfang August 1945 zwei Atombomben auf japanische Städte. – Das lässt sich belegen.
-  - ✗ Der Abwurf war notwendig, um den Krieg zu beenden. – Das ist eine Wertung, über die Historiker streiten.
-  - ✓ Japan erklärte nach den Abwürfen die Kapitulation. – Ob die Bomben der einzige Grund waren, ist umstritten. Dass es danach geschah, ist belegt.
-  - ✗ Die Bomben waren ein Verbrechen. – Auch das ist eine Wertung.
-- Lösung: Die USA warfen Anfang August 1945 zwei Atombomben auf japanische Städte.; Japan erklärte nach den Abwürfen die Kapitulation.
-- Erklärung: Tatsachen kann man belegen. Wertungen brauchen Begründungen, und Historiker gewichten sie verschieden.
+  - ✓ Sie wollte den Krieg schnell beenden. – Japan kämpfte noch immer weiter.
+  - ✓ Sie wollte bei einer Landung in Japan nicht viele Soldaten verlieren. – Eine Landung hätte viele eigene Soldaten das Leben gekostet.
+  - ✗ Sie wollte der Sowjetunion helfen, Gebiete in Asien zu gewinnen. – Gebiete gewinnen wollte die Sowjetunion selbst. Das war kein Grund der USA.
+  - ✗ Sie wollte Japan zwingen, den USA wieder Öl zu liefern. – Es war umgekehrt: Die USA hatten Japan kein Öl mehr geliefert.
+- Lösung: Sie wollte den Krieg schnell beenden.; Sie wollte bei einer Landung in Japan nicht viele Soldaten verlieren.
+- Erklärung: Ob die Bomben notwendig waren, ist bis heute umstritten. Historiker streiten auch, ob die USA der Sowjetunion ihre Stärke zeigen wollten.
 - Link: [../?via=tutor#atombombe-urteil](../?via=tutor#atombombe-urteil)
 
 ### Aufgabe kapitel-urteil
@@ -125,9 +141,22 @@ Bild: Die Ruine der Atombombenkuppel von Hiroshima mit freiliegendem Kuppelgerü
 - Aufgabe: Welche Antwort auf die Leitfrage passt zu dem, was du in diesem Kapitel erfahren hast?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Teilweise ja: Frühe Schritte blieben ohne Widerstand, doch wie viel er geholfen hätte, ist umstritten. – Das Urteil nennt Belege und seine Grenzen.
-  - ✗ Ja: Ein einziger Protest 1933 hätte den Krieg sicher verhindert. – Das ist eine Behauptung ohne Beleg.
-  - ✗ Nein: Der Krieg war unvermeidlich, weil Hitler Verträge brach. – Dass er Verträge brach, zeigt Absicht, nicht Unvermeidlichkeit: Bei jedem Schritt testete er, ob andere ihn hinnahmen.
-- Lösung: Teilweise ja: Frühe Schritte blieben ohne Widerstand, doch wie viel er geholfen hätte, ist umstritten.
-- Erklärung: Gute Antworten auf eine Leitfrage nennen Belege und Grenzen.
+  - ✓ Vielleicht: Gegen frühe Schritte wehrte sich niemand. Ob Widerstand Hitler aufgehalten hätte, ist aber umstritten. – Das Urteil nennt einen Beleg und seine Grenze.
+  - ✗ Ja: Großbritannien und Frankreich waren 1938 voll gerüstet und hätten Hitler nur drohen müssen. – Großbritannien rüstete 1938 noch auf.
+  - ✗ Nein: Die anderen Staaten erfuhren von Hitlers Schritten erst, als der Krieg schon begonnen hatte. – Sie kannten die Schritte und stimmten in München sogar einem zu.
+- Lösung: Vielleicht: Gegen frühe Schritte wehrte sich niemand. Ob Widerstand Hitler aufgehalten hätte, ist aber umstritten.
+- Erklärung: Eine gute Antwort auf eine Leitfrage nennt Belege und sagt, wo ihre Grenzen sind.
 - Link: [../?via=tutor#kapitel-urteil](../?via=tutor#kapitel-urteil)
+
+### Aufgabe muenchen-erklaeren
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage im September 1938 vor dem Münchner Abkommen war und was die Menschen, die darüber entschieden, dazu brachte, Hitler nachzugeben. Was hätte sich von außen ändern müssen, damit die Menschen anders gehandelt hätten? Denke dabei an Staaten, Bündnisse und Entscheidungen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Hitler verlangte das Sudetengebiet und hatte einen Angriff geplant. Quelle: [/weg-in-den-krieg/muenchen/#einstieg](../../../weg-in-den-krieg/muenchen/#einstieg)
+  - P2 (Inhalt) Großbritannien und Frankreich fürchteten einen neuen Krieg und gaben deshalb nach. Quelle: [/weg-in-den-krieg/muenchen/#quelle](../../../weg-in-den-krieg/muenchen/#quelle)
+  - P3 (Inhalt) Die Tschechoslowakei war nicht eingeladen und blieb ohne Hilfe. Quelle: [/weg-in-den-krieg/muenchen/#quelle](../../../weg-in-den-krieg/muenchen/#quelle)
+  - P4 (Form) Du nennst eine Änderung bei Staaten, Bündnissen oder Entscheidungen und begründest sie.
+- Musterantwort: Hitler verlangte 1938 das Sudetengebiet und plante einen Angriff auf die Tschechoslowakei. Chamberlain wollte einen Krieg wie 1914 verhindern. Viele Briten waren gegen einen Krieg, und Großbritannien rüstete noch auf. Chamberlain hoffte, Hitler werde danach zufrieden sein. Daladier wollte ohne Großbritannien nicht kämpfen. Die Tschechoslowakei war nicht eingeladen und gab nach, weil ihr niemand half. Anders hätte es kommen können, wenn Frankreich sein Bündnis mit der Tschechoslowakei eingehalten und Großbritannien Frankreich unterstützt hätte. Auch eine Konferenz mit der Tschechoslowakei am Tisch wäre eine andere Entscheidung gewesen. Ob Hitler dann nachgegeben hätte, weiß niemand sicher.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#muenchen-erklaeren](../?via=tutor#muenchen-erklaeren)

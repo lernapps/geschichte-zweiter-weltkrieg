@@ -45,15 +45,25 @@ Eine Entscheidung beurteilen: Hätte man Hitler 1938 aufhalten können?
 
 Nach dieser Seite kannst du das Münchner Abkommen beurteilen und dein Urteil mit Belegen begründen. Du baust auf der Karte der letzten Seite auf.
 
-Am 29. und 30. September 1938 trafen sich in München Hitler, Mussolini, der britische Premier Chamberlain und der französische Premier Daladier. Sie beschlossen: Die Tschechoslowakei muss das **Sudetengebiet** an das Deutsche Reich abtreten. Die Tschechoslowakei war nicht eingeladen. Hitler hatte für den 1. Oktober einen Angriff geplant. Die Politik, einem Aggressor nachzugeben, um den Frieden zu retten, heißt **Appeasement** („Beschwichtigung“). Ein Foto der Teilnehmer (Bundesarchiv, Bild 183-R69173) kannst du im Bildportal des Bundesarchivs ansehen; wir zeigen es nicht, weil die Nutzungsrechte nicht geklärt sind.
+**Hitlers Forderung.** 1938 verlangte Hitler das **Sudetengebiet** von der Tschechoslowakei. Er begründete das damit, dass dort viele deutschsprachige Menschen lebten. In Wahrheit wollte er die ganze Tschechoslowakei zerschlagen. Für den 1. Oktober hatte er einen Angriff geplant.
 
-- **Appeasement**: Eine Politik, die einem Aggressor entgegenkommt, um einen Krieg zu vermeiden. Das englische Wort meint „beschwichtigen“.
+**Die Konferenz.** Am 29. und 30. September 1938 trafen sich in München vier Regierungschefs: Hitler, der italienische Diktator Mussolini, der britische Premierminister Chamberlain und der französische Premierminister Daladier. Hitler hatte vorher versichert, das Sudetengebiet sei seine letzte Gebietsforderung in Europa. Die vier beschlossen: Die Tschechoslowakei muss das Sudetengebiet an Deutschland abgeben. Die Tschechoslowakei selbst war nicht eingeladen.
+
+**Das Nachgeben.** Großbritannien und Frankreich kamen Hitler entgegen, um den Frieden zu retten. Diese Politik heißt **Appeasement** („Beschwichtigung“).
+
+Ein Foto der Teilnehmer (Bundesarchiv, Bild 183-R69173) kannst du im Bildportal des Bundesarchivs ansehen; wir zeigen es nicht, weil die Nutzungsrechte nicht geklärt sind.
+
+- **Appeasement**: Eine Politik, die einem Aggressor, also einem Angreifer, entgegenkommt, um einen Krieg zu vermeiden. Das englische Wort meint „beschwichtigen“.
 
 ### Eine Quelle und drei Sichten
+
+Als Chamberlain aus München zurückkam, sagte er vor seinem Amtssitz in London:
 
 > Meine guten Freunde, zum zweiten Mal in unserer Geschichte ist aus Deutschland Friede in Ehren nach Downing Street zurückgekehrt. Ich glaube, es ist Friede für unsere Zeit.
 >
 > – Neville Chamberlain, Rede vor Downing Street 10 in London, Abend des 30. September, 1938
+
+Wer sagte das, zu wem und warum? Das Quellenkärtchen antwortet darauf.
 
 Quellenkärtchen zu Chamberlains Satz:
 - Frage | Antwort
@@ -62,11 +72,15 @@ Quellenkärtchen zu Chamberlains Satz:
 - Wann? | 30. September 1938
 - Für wen? | Für die britische Öffentlichkeit
 - Warum? | Er wollte die Menschen beruhigen und das Abkommen rechtfertigen.
-- Überrest oder Tradition? | Überrest: ein Zeugnis aus der Zeit selbst
+- Überrest oder Tradition? | Überrest: eine Quelle aus der Zeit selbst
 
-**Sicht Chamberlains:** Er wollte einen neuen Krieg wie 1914 verhindern. Großbritannien rüstete noch auf, und viele Briten waren kriegsmüde.
+Warum handelten die Beteiligten so? Die folgenden Absätze zeigen ihre Lage und ihre Ziele.
 
-**Sicht der Tschechoslowakei:** Sie hatte eine große Armee, starke Grenzbefestigungen und ein Bündnis mit Frankreich. Sie fühlte sich verraten und musste ihr Grenzgebiet mit den Befestigungen räumen.
+**Sicht Chamberlains:** Er wollte unbedingt einen neuen Krieg wie den von 1914 verhindern, weil damals Millionen Menschen gestorben waren. Viele Briten waren deshalb gegen einen Krieg. Außerdem rüstete Großbritannien noch auf. Chamberlain hoffte, dass Hitler nach diesem Zugeständnis zufrieden sein würde.
+
+**Sicht Frankreichs:** Frankreich war mit der Tschechoslowakei verbündet. Trotzdem gab Daladier nach, denn auch in Frankreich fürchteten viele einen neuen Krieg, und ohne Großbritannien wollte die Regierung nicht kämpfen.
+
+**Sicht der Tschechoslowakei:** Sie hatte eine große Armee, starke Grenzbefestigungen und das Bündnis mit Frankreich. Weil ihr nun niemand helfen wollte, gab ihre Regierung nach. Sie fühlte sich verraten und musste das Grenzgebiet mit den Befestigungen räumen.
 
 **Sicht der Kritiker in Großbritannien:** Sie hielten das Abkommen für eine Niederlage, weil es Hitler nur stärker machte.
 
@@ -84,22 +98,22 @@ Quellenkärtchen zu Chamberlains Satz:
 
 ### Aufgabe chamberlain-einordnen
 
-- Aufgabe: Wie ist Chamberlains Satz als Quelle richtig einzuordnen?
+- Aufgabe: Wozu sagte Chamberlain „Friede für unsere Zeit“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Satz beweist, dass der Friede 1938 tatsächlich gesichert war. – Elf Monate später begann der Krieg.
-  - ✓ Der Satz zeigt, was Chamberlain 1938 hoffte und der Öffentlichkeit sagen wollte. – Eine Quelle zeigt die Sicht und Absicht ihres Verfassers.
-  - ✗ Der Satz ist die Zusammenfassung eines Historikers über die Ereignisse von 1938. – Es ist eine Rede von 1938, also eine Quelle.
-- Lösung: Der Satz zeigt, was Chamberlain 1938 hoffte und der Öffentlichkeit sagen wollte.
-- Erklärung: Die Frage „Für wen?“ auf dem Kärtchen zeigt: Er sprach zur Öffentlichkeit und wollte beruhigen.
+  - ✓ Er wollte die Briten beruhigen und das Abkommen rechtfertigen. – Er sprach zur Öffentlichkeit, und viele fürchteten einen Krieg.
+  - ✗ Er wollte Hitler warnen, dass Großbritannien beim nächsten Mal kämpft. – Die Sätze enthalten keine Warnung.
+  - ✗ Er wollte die Briten darauf vorbereiten, dass bald ein Krieg kommt. – Er sagte das Gegenteil: Er glaube an Frieden.
+- Lösung: Er wollte die Briten beruhigen und das Abkommen rechtfertigen.
+- Erklärung: Eine Quelle zeigt, was ihr Verfasser sagen wollte. Ob der Friede wirklich sicher war, zeigt sie nicht.
 - Link: [../?via=tutor#chamberlain-einordnen](../?via=tutor#chamberlain-einordnen)
 
 ### Aufgabe sichten-zuordnen
 
-- Aufgabe: Die Aussagen fassen die Sichten zusammen, es sind keine Zitate. Welche Sicht gehört zu welchem Argument?
+- Aufgabe: Welche Sicht gehört zu welchem Satz? Die Sätze sind keine Zitate, sie fassen die Sichten zusammen.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Sicht Chamberlains – Ein Krieg muss vermieden werden, solange Großbritannien nicht bereit ist.; Sicht der Tschechoslowakei – Wir hätten uns mit Armee und Befestigungen gewehrt, wurden aber nicht gefragt.; Sicht der Kritiker in Großbritannien – Nachgeben macht den Angreifer nur stärker.
-- Erklärung: Jede Sicht hat ihren Grund. Dass Hitler in München nur die Zusage brauchte, aber den Krieg wollte, sieht man erst im Rückblick.
+- Lösung: Sicht Chamberlains – Wir brauchen Zeit, und vielleicht ist er danach zufrieden.; Sicht Frankreichs – Ohne unseren Partner ziehen wir nicht in den Kampf.; Sicht der Tschechoslowakei – Uns wurde genommen, womit wir uns hätten schützen können.; Sicht der Kritiker in Großbritannien – Wer heute nachgibt, hat es morgen mit einem Stärkeren zu tun.
+- Erklärung: Jede Sicht hat ihren Grund. Erst im Rückblick sieht man deutlich, dass Hitler trotz seiner Versicherung mehr wollte.
 - Link: [../?via=tutor#sichten-zuordnen](../?via=tutor#sichten-zuordnen)
 
 ### Aufgabe belege
@@ -112,25 +126,25 @@ Quellenkärtchen zu Chamberlains Satz:
   - ✗ Großbritannien war 1938 schon voll aufgerüstet. – Es rüstete noch auf. Das spricht eher für die Sicht Chamberlains.
   - ✗ Die Tschechoslowakei war in München am Tisch beteiligt. – Sie war nicht eingeladen.
 - Lösung: Die Tschechoslowakei hatte Befestigungen und ein Bündnis mit Frankreich.; Hitler besetzte im März 1939 trotz des Abkommens Böhmen und Mähren.
-- Erklärung: Belege nennen Tatsachen, keine Meinungen.
+- Erklärung: Ein Beleg ist eine Tatsache, die ein Urteil stützt. Eine Meinung ist kein Beleg.
 - Link: [../?via=tutor#belege](../?via=tutor#belege)
 
 ### Aufgabe urteil
 
-- Aufgabe: Welcher Satz ist ein Urteil mit Beleg und nicht nur eine Behauptung?
+- Aufgabe: Welcher Beleg passt zu dem Urteil „Man hätte Hitler 1938 vielleicht stoppen können“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Man hätte Hitler stoppen können, denn er hielt das Abkommen schon im März 1939 nicht ein. – Ein Urteil nennt eine belegbare Tatsache.
-  - ✗ Man hätte Hitler stoppen können, denn Chamberlain war ein schwacher Politiker. – Das ist eine Meinung über eine Person, kein Beleg.
-  - ✗ Man hätte Hitler nicht stoppen können, denn so etwas gelingt nie. – Das ist eine Behauptung ohne Beleg.
-- Lösung: Man hätte Hitler stoppen können, denn er hielt das Abkommen schon im März 1939 nicht ein.
-- Erklärung: Ob man Hitler hätte stoppen können, ist unter Historikern umstritten. Ein gutes Urteil nennt Belege und ihre Grenzen.
+  - ✓ Die Tschechoslowakei hatte eine große Armee und starke Befestigungen. – Diese Tatsache macht Widerstand denkbar.
+  - ✗ In München trafen sich vier Regierungschefs zu einer Konferenz. – Das stimmt, sagt aber nichts darüber, ob Widerstand möglich war.
+  - ✗ Hitler sprach in der Öffentlichkeit oft davon, dass er Frieden wolle. – Seine Worte zeigen nicht, ob man ihn hätte aufhalten können.
+- Lösung: Die Tschechoslowakei hatte eine große Armee und starke Befestigungen.
+- Erklärung: Ein Beleg ist eine Tatsache, die zum Urteil passt. Historiker streiten, ob man Hitler 1938 hätte stoppen können.
 - Link: [../?via=tutor#urteil](../?via=tutor#urteil)
 
 ### Aufgabe muenchen-ordnen
 
 - Aufgabe: Ordne diese Ereignisse um das Münchner Abkommen von früh nach spät.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Hitler plant den Angriff auf die Tschechoslowakei, 2. Die Konferenz von München beschließt die Abtretung, 3. Die Wehrmacht besetzt das Sudetengebiet, 4. Die Wehrmacht besetzt Prag
-- Erklärung: Angriffsplan für den 1. Oktober 1938, Konferenz 29. und 30. September, Besetzung im Oktober, Prag im März 1939.
+- Lösung: 1. „Anschluss“ Österreichs, 2. Die Konferenz von München beschließt die Abtretung, 3. Die Wehrmacht besetzt das Sudetengebiet, 4. Die Wehrmacht besetzt Prag, 5. Hitler-Stalin-Pakt
+- Erklärung: Österreich kam im März 1938 an die Reihe. Die Konferenz tagte im September, die Besetzung folgte im Oktober, Prag im März 1939 und der Pakt im August 1939.
 - Link: [../?via=tutor#muenchen-ordnen](../?via=tutor#muenchen-ordnen)

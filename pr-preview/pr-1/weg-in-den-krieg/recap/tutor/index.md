@@ -41,10 +41,11 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Was du über die NS-Ideologie und die Pariser Friedensverträge schon wissen solltest.
 
-Kannst du das schon? **Ich kann die Grundgedanken der NS-Ideologie erklären, zum Beispiel „Rassenlehre“, „Führerprinzip“ und „Volksgemeinschaft“.** Diese Wörter der Nationalsozialisten stehen hier in Anführungszeichen: Sie sind keine Tatsachen, sondern eine Ideologie, die Menschen in „Wertvolle“ und „Minderwertige“ einteilte. Zu ihr gehörte auch der Wunsch nach „Lebensraum im Osten“.
+Kannst du das schon? **Ich kann die Grundgedanken der NS-Ideologie erklären, zum Beispiel „Rassenlehre“, „Führerprinzip“ und „Volksgemeinschaft“.** Diese Wörter der Nationalsozialisten stehen hier in Anführungszeichen, weil sie keine Tatsachen beschreiben. Sie gehören zu einer Ideologie, die Menschen in „Wertvolle“ und „Minderwertige“ einteilte. Zu ihr gehörte auch der Wunsch nach „Lebensraum im Osten“: Deutsche sollten dort Land erobern und besiedeln, auf Kosten der Menschen, die dort lebten.
 
-**Ich kann erklären, wie die Pariser Friedensverträge Europa neu ordneten und wozu der Völkerbund gegründet wurde.** Der Versailler Vertrag von 1919 begrenzte das deutsche Heer, entmilitarisierte das Rheinland und verbot den Zusammenschluss von Deutschland und Österreich. Der Völkerbund sollte den Frieden sichern.
+**Ich kann erklären, wie die Pariser Friedensverträge Europa neu ordneten und wozu der Völkerbund gegründet wurde.** Zu diesen Verträgen gehört der Versailler Vertrag von 1919. Er begrenzte das deutsche Heer und verbot Soldaten im Rheinland. Er verbot auch, dass sich Deutschland und Österreich zusammenschlossen. Viele Deutsche hielten den Vertrag für ungerecht. Der Völkerbund, ein Zusammenschluss vieler Staaten, sollte den Frieden sichern.
 
 Kurztest: Was verbot der Versailler Vertrag Deutschland?
-- Ein großes Heer und den Zusammenschluss mit Österreich ✓: Ja: Das Heer wurde klein gehalten, und Deutschland durfte sich nicht mit Österreich vereinen.
-- Handel mit anderen Staaten: Der Handel war nicht verboten.
+- Ein großes Heer und den Zusammenschluss mit Österreich ✓: Ja: Das Heer wurde begrenzt, und Deutschland durfte sich nicht mit Österreich zusammenschließen.
+- Jedes eigene Heer und den Zusammenschluss mit Österreich: Ein Heer durfte es geben, aber nur ein begrenztes.
+- Ein großes Heer und Soldaten an der Grenze zu Polen: Das Verbot für Soldaten galt für das Rheinland.

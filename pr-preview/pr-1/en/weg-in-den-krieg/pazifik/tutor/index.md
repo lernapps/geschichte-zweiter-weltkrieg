@@ -49,15 +49,29 @@ This page speaks of war, atomic bombs and their victims. We show no photos of de
 
 After this page you can explain how the USA entered the war and how the war in Asia ended. You build on the page on the turning point.
 
-Japan had been at war with China since 1937 and had occupied large parts of the country. It allied itself with the German Reich and Italy (the **Axis powers**). On 7 December 1941 Japan attacked the naval base of Pearl Harbor in Hawaii.
+**Japan and China.** Japan wanted to rule East Asia and needed raw materials for this. So it had been at war with China since 1937 and had occupied large parts of the country. The people in China fought back.
+
+**The allies.** Japan allied itself with Germany and Italy. The three were called the **Axis powers**.
+
+**The attack.** The USA opposed Japan's conquests and in 1941 stopped delivering oil to Japan. The Japanese leaders nevertheless wanted to go on conquering. They wanted to knock out the US fleet before it could step in. For this reason Japan attacked the naval base of Pearl Harbor in Hawaii on 7 December 1941.
 
 Picture: Black-and-white photo: bent steel structures and a loading crane of the sunken battleship USS Arizona stick out of the water of Pearl Harbor. Caption: The wreck of the battleship USS Arizona after the attack, 1941. The image shows the place, not the people. More than a thousand sailors died with the ship.
 
-- **Axis powers**: The alliance of the German Reich, Italy and Japan in the Second World War.
+- **Axis powers**: The alliance of Germany, Italy and Japan in the Second World War.
 
 ### From the attack to the atomic bomb
 
-After Pearl Harbor the USA entered the war. Hitler declared war on them four days later, so two wars became a **world war**. In June 1942 the USA won the naval battle of Midway and stopped Japan's advance. They won back island after island. Japan fought on. On 6 August 1945 the USA dropped an atomic bomb on Hiroshima, on 8 August the Soviet Union declared war on Japan, and on 9 August a second bomb fell on Nagasaki. Most of the victims were civilians. Research estimates range from about 70,000 to 140,000 dead in Hiroshima and about 40,000 to 70,000 in Nagasaki, depending on until when and whom one counts. On 15 August Japan announced its surrender, and it was signed on 2 September 1945.
+**World war.** After Pearl Harbor the USA entered the war because it had been attacked. Four days later Hitler declared war on it. So two wars became a **world war**.
+
+**The turn in Asia.** In June 1942 the USA won the naval battle of Midway and stopped Japan's advance. Then it won back island after island. Japan's leaders nevertheless fought on. They hoped they could still negotiate terms for ending the war.
+
+**The atomic bombs.** On 6 August 1945 the USA dropped an atomic bomb on the city of Hiroshima. On 8 August the Soviet Union too declared war on Japan. It had promised its allies to do this, and it wanted to gain territory in Asia. On 9 August the USA dropped a second bomb on Nagasaki.
+
+**The reasons of the USA.** The US government wanted to end the war quickly, without losing many of its own soldiers in a landing in Japan. Historians argue whether it also wanted to show the Soviet Union its strength.
+
+**The victims.** Most of the victims were civilians, that is, people who do not fight. Research estimates range from about 70,000 to 140,000 dead in Hiroshima and about 40,000 to 70,000 in Nagasaki, depending on until when and whom one counts.
+
+**The end.** On 15 August Japan announced that it would surrender. The surrender was signed on 2 September 1945.
 
 Picture: The ruin of the Atomic Bomb Dome in Hiroshima with its bare dome frame, framed by the arch of the peace memorial, flowers in front. Caption: The Atomic Bomb Dome in Hiroshima today, a memorial. The image shows the place the city remembers, not the victims.
 
@@ -73,16 +87,18 @@ Picture: The ruin of the Atomic Bomb Dome in Hiroshima with its bare dome frame,
 
 ### Looking back at the chapter
 
-**Key question: Could Hitler have been stopped?** You have seen that Hitler broke treaties step by step and other states let it happen. The next chapter shows what the war in the east was and how it ended.
+**Key question: Could Hitler have been stopped?** You have seen that Hitler broke treaties step by step. Other states let it happen for a long time because many people there feared a new war. The next chapter shows what the war in the east was and how it ended.
 
 - Exercise `kapitel-urteil` (below)
+
+- Exercise `muenchen-erklaeren` (below)
 
 ### Exercise weg-zum-weltkrieg
 
 - Task: Put these steps of the war in Asia in order, earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Japan wages war against China, 2. Japan attacks Pearl Harbor, 3. The Reich declares war on the USA, 4. The USA win the naval battle of Midway, 5. Japan announces its surrender
-- Explanation: China 1937, Pearl Harbor 7 December 1941, the Reich's declaration of war four days later, Midway June 1942, surrender August 1945.
+- Solution: 1. Japan wages war against China, 2. Japan attacks Pearl Harbor, 3. Germany declares war on the USA, 4. The USA win the naval battle of Midway, 5. Japan announces its surrender
+- Explanation: War against China from 1937, Pearl Harbor on 7 December 1941, Germany's declaration of war four days later, Midway in June 1942, surrender in August 1945.
 - Link: [../?via=tutor#weg-zum-weltkrieg](../?via=tutor#weg-zum-weltkrieg)
 
 ### Exercise jahre-china
@@ -90,7 +106,7 @@ Picture: The ruin of the Atomic Bomb Dome in Hiroshima with its bare dome frame,
 - Task: For how many years had Japan already been at war with China when it attacked Pearl Harbor?
 - Answer format: type a number (years)
 - Solution: 4 years
-- Explanation: Four years: the war in Asia began long before the one in Europe and before the entry of the USA.
+- Explanation: Four years: so the war in Asia began long before the war in Europe and long before the USA entered.
 - Typical mistakes and what the app says:
   - 5: From 1937 to 1941 is four years, not five.
 - Link: [../?via=tutor#jahre-china](../?via=tutor#jahre-china)
@@ -100,24 +116,24 @@ Picture: The ruin of the Atomic Bomb Dome in Hiroshima with its bare dome frame,
 - Task: Why did the war only truly become a world war after Pearl Harbor?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The wars in Asia and Europe joined because Japan and the Reich now stood together against the USA. – Two separate wars became one.
+  - ✓ The wars in Asia and Europe joined because Japan and Germany now stood together against the USA. – Two separate wars became one.
   - ✗ With Pearl Harbor European states for the first time joined a war in Asia. – European colonial powers were involved in Asia earlier, and Pearl Harbor lay in the Pacific.
-  - ✗ After Pearl Harbor Japan and the Soviet Union made an alliance against the Reich. – Japan and the Reich were allies.
-- Solution: The wars in Asia and Europe joined because Japan and the Reich now stood together against the USA.
-- Explanation: The attack on Pearl Harbor brought the USA into the war, and the Reich's declaration of war joined the wars.
+  - ✗ After Pearl Harbor Japan and the Soviet Union made an alliance against Germany. – Japan and Germany were allies.
+- Solution: The wars in Asia and Europe joined because Japan and Germany now stood together against the USA.
+- Explanation: The attack on Pearl Harbor brought the USA into the war, and Germany's declaration of war joined the wars.
 - Link: [../?via=tutor#warum-weltkrieg](../?via=tutor#warum-weltkrieg)
 
 ### Exercise atombombe-urteil
 
-- Task: The atomic bombs are still disputed. A fact can be proved, a judgement cannot. Which statements are facts?
+- Task: What reasons did the US government have for the atomic bombs?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ At the beginning of August 1945 the USA dropped two atomic bombs on Japanese cities. – This can be proved.
-  - ✗ The dropping was necessary to end the war. – That is a judgement over which historians argue.
-  - ✓ Japan announced its surrender after the bombs. – Whether the bombs were the only reason is disputed. That it happened afterwards is proved.
-  - ✗ The bombs were a crime. – That is also a judgement.
-- Solution: At the beginning of August 1945 the USA dropped two atomic bombs on Japanese cities.; Japan announced its surrender after the bombs.
-- Explanation: Facts can be proved. Judgements need reasons, and historians weigh them differently.
+  - ✓ It wanted to end the war quickly. – Japan was still fighting on.
+  - ✓ It did not want to lose many soldiers in a landing in Japan. – A landing would have cost many of its own soldiers their lives.
+  - ✗ It wanted to help the Soviet Union gain territory in Asia. – It was the Soviet Union that wanted to gain territory. That was not a reason of the USA.
+  - ✗ It wanted to force Japan to deliver oil to the USA again. – It was the other way round: the USA had stopped delivering oil to Japan.
+- Solution: It wanted to end the war quickly.; It did not want to lose many soldiers in a landing in Japan.
+- Explanation: Whether the bombs were necessary is still disputed. Historians also argue whether the USA wanted to show the Soviet Union its strength.
 - Link: [../?via=tutor#atombombe-urteil](../?via=tutor#atombombe-urteil)
 
 ### Exercise kapitel-urteil
@@ -125,9 +141,22 @@ Picture: The ruin of the Atomic Bomb Dome in Hiroshima with its bare dome frame,
 - Task: Which answer to the key question fits what you learned in this chapter?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ In part yes: early steps met no resistance, but how much it would have helped is disputed. – The judgement names evidence and its limits.
-  - ✗ Yes: a single protest in 1933 would surely have prevented the war. – That is a claim without evidence.
-  - ✗ No: the war was unavoidable because Hitler broke treaties. – That he broke treaties shows intent, not inevitability: at every step he tested whether others accepted it.
-- Solution: In part yes: early steps met no resistance, but how much it would have helped is disputed.
-- Explanation: Good answers to a key question name evidence and limits.
+  - ✓ Perhaps: no one resisted the early steps. But it is disputed whether resistance would have stopped Hitler. – The judgement names evidence and its limit.
+  - ✗ Yes: Britain and France were fully armed in 1938 and only had to threaten Hitler. – Britain was still arming in 1938.
+  - ✗ No: the other states learned of Hitler's steps only when the war had already begun. – They knew of the steps and in Munich even agreed to one.
+- Solution: Perhaps: no one resisted the early steps. But it is disputed whether resistance would have stopped Hitler.
+- Explanation: A good answer to a key question names evidence and says where its limits are.
 - Link: [../?via=tutor#kapitel-urteil](../?via=tutor#kapitel-urteil)
+
+### Exercise muenchen-erklaeren
+
+- Task: Describe in your own words what the situation was in September 1938 before the Munich Agreement and what made the people who decided about it give in to Hitler. What would have had to change from outside for these people to act differently? Think of states, alliances and decisions.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) Hitler demanded the Sudetenland and had planned an attack. Source: [/weg-in-den-krieg/muenchen/#einstieg](../../../weg-in-den-krieg/muenchen/#einstieg)
+  - P2 (content) Britain and France feared a new war and therefore gave in. Source: [/weg-in-den-krieg/muenchen/#quelle](../../../weg-in-den-krieg/muenchen/#quelle)
+  - P3 (content) Czechoslovakia was not invited and was left without help. Source: [/weg-in-den-krieg/muenchen/#quelle](../../../weg-in-den-krieg/muenchen/#quelle)
+  - P4 (form) You name a change in states, alliances or decisions and give a reason for it.
+- Model answer: In 1938 Hitler demanded the Sudetenland and planned an attack on Czechoslovakia. Chamberlain wanted to prevent a war like that of 1914. Many Britons were against a war, and Britain was still arming. Chamberlain hoped that Hitler would then be satisfied. Daladier did not want to fight without Britain. Czechoslovakia was not invited and gave in because no one helped it. Things could have gone differently if France had kept its alliance with Czechoslovakia and Britain had supported France. A conference with Czechoslovakia at the table would also have been a different decision. No one knows for certain whether Hitler would then have backed down.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#muenchen-erklaeren](../?via=tutor#muenchen-erklaeren)

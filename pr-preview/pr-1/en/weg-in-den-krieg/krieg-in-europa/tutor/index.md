@@ -39,32 +39,48 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The war in Europe until 1942”
 
-From Poland to the greatest extent of German power, read on the map.
+From the invasion of Poland to the greatest extent of the area under German power, read on the map.
 
 ### A sentence and its truth
 
-After this page you can describe the course of the war until 1942 in broad outline and show it on the map. You build on the road to war from the page before.
+After this page you can describe the course of the war until 1942 in broad outline and show it on the map. You build on the road to war from the pages before.
 
-On 1 September 1939 the German Reich invaded Poland. Hitler explained the attack to the Reichstag, the parliament of the Reich, like this:
+**Propaganda** means messages spread by a state to steer people, often with lies.
+
+On 1 September 1939 Germany invaded Poland. Hitler wanted to conquer Poland because he wanted to create "living space" in the East. But before the Reichstag, the parliament of Germany, he gave quite a different reason for the attack:
 
 > Poland has now fired for the first time tonight on our own territory, also with regular soldiers. Since 5.45 a.m. we have been firing back!
 >
 > – Adolf Hitler, Speech to the Reichstag on 1 September, 1939
 
+Is that true, and why did Hitler say it? The source card answers this.
+
 Source card for Hitler's sentence (propaganda):
 - Question | Answer
 - What? | A sentence from a Reichstag speech
-- Who? | Adolf Hitler, dictator of the German Reich
+- Who? | Adolf Hitler, dictator of Germany
 - When? | 1 September 1939
 - For whom? | For the members of the Reichstag and the German public on the radio
-- Why? | The attack was meant to look like defence. The claim is false: the supposed Polish attack, for example on the Gleiwitz radio station, was staged by the SS. The SS (Schutzstaffel) was the terror organisation of the Nazi state.
-- Remains or tradition? | Remains: a witness to propaganda, not an account of facts
+- Why? | The attack was meant to look like defence. The claim is false: the supposed Polish attacks, for example on the Gleiwitz radio station, had been staged by the SS itself. The SS (Schutzstaffel) was a terror organisation of the Nazi state.
+- Remains or tradition? | Remains: a source that shows propaganda but does not report facts
 
 ### The map in three stages
 
-The war began with **"Blitzkrieg"**, the Nazis' name for fast advances with tanks and aircraft. Poland was defeated in autumn 1939 and divided between the Reich and the Soviet Union. The occupied centre was called the "General Government", the occupiers' name for it. Britain and France declared war on the Reich two days after the invasion. In 1940 the Wehrmacht (the German army) occupied Denmark, Norway, the Netherlands, Belgium and France. Britain held out. In June 1941 the Reich invaded the Soviet Union; in 1941 and 1942 Yugoslavia, Greece and large parts of the Soviet Union were added. There were also allies such as Italy, Hungary, Romania and Bulgaria. The map shows the east only up to the edge of the map.
+**Poland.** After the occupation of Prague, Britain and France no longer believed Hitler. So they promised Poland help. They kept this promise and declared war on Germany two days after the invasion. Poland defended itself but was defeated in autumn 1939. The Soviet Union occupied the east of the country, as agreed in the additional protocol. The centre of Poland was now under German occupation. The occupiers called it the "General Government".
 
-- **"Blitzkrieg"**: The Nazis' word for their fast attack tactic: the army was to overrun the enemy with tanks and aircraft before he could organise himself.
+**Fast attacks.** The Nazis called their tactic **"Blitzkrieg"**: fast advances with tanks and aircraft.
+
+**The west.** In 1940 the Wehrmacht occupied Denmark, Norway, the Netherlands, Belgium and France. Denmark, Norway, the Netherlands and Belgium were neutral, that is, they did not want to fight in any war. Germany attacked them anyway in order to fight France and Britain more easily. Britain nevertheless held out.
+
+**The Soviet Union.** In June 1941 Hitler broke the pact and invaded the Soviet Union. There he wanted to conquer "living space" and raw materials and to destroy communism, the political system of the Soviet Union. The people there fought for their country and their lives.
+
+**Further conquests.** In 1941 and 1942 Yugoslavia, Greece and large parts of the Soviet Union came under the rule of Germany and its allies.
+
+**Allies.** The allies included Italy, Hungary, Romania and Bulgaria. Their governments also hoped to gain new territory from the alliance.
+
+Which countries were occupied or allied, and when? The map answers this in three stages. It shows the east only up to the edge of the map.
+
+- **"Blitzkrieg"**: The Nazis' word for their fast attack tactic: the Wehrmacht was to overrun the enemy with tanks and aircraft before he could organise himself.
 
 Interactive: Map of Europe in three stages. Autumn 1939: Poland is divided. 1940: Denmark, Norway, the Netherlands, Belgium, northern France and Vichy France as a dependent area are added. 1942: Yugoslavia, Greece, a large part of the Soviet Union and the allies Italy, Hungary, Romania, Bulgaria are added.
 
@@ -80,14 +96,14 @@ Interactive: Map of Europe in three stages. Autumn 1939: Poland is divided. 1940
 
 ### Exercise zurueckgeschossen
 
-- Task: Why did Hitler claim on 1 September 1939 that "we were firing back"?
+- Task: What was false about Hitler's sentence about "firing back"?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The attack was meant to look like a defence against a Polish attack. – That fits the card: the supposed attack was staged by the SS. The SS (Schutzstaffel) was the terror organisation of the Nazi state.
-  - ✗ Hitler wanted to warn France and Britain against a war. – The speech justified the attack, it warned no one.
-  - ✗ Hitler wanted the speech to move Poland to negotiate on the border. – The attack had long begun.
-- Solution: The attack was meant to look like a defence against a Polish attack.
-- Explanation: Propaganda is useful as a source, but not to learn facts. It shows what the rulers wanted people to believe.
+  - ✓ The SS itself had staged the supposed Polish attacks. – In this way the attack was meant to look like defence.
+  - ✗ In truth it was the Soviet Union that had fired, not Poland. – The Soviet Union later occupied the east of Poland. The supposed attacks came from the SS.
+  - ✗ Poland had only fired warning shots into the air at the border. – The supposed Polish attacks were made up.
+- Solution: The SS itself had staged the supposed Polish attacks.
+- Explanation: Propaganda shows what the rulers wanted people to believe. It is no good for the facts.
 - Link: [../?via=tutor#zurueckgeschossen](../?via=tutor#zurueckgeschossen)
 
 ### Exercise karte-1940
@@ -101,15 +117,15 @@ Interactive: Map of Europe in three stages. Autumn 1939: Poland is divided. 1940
   - ✓ Belgium – Attacked and occupied in May 1940.
   - ✗ Sweden – Sweden stayed neutral.
 - Solution: Denmark; Norway; Belgium
-- Explanation: In the areas that were added, a German occupation or a government dependent on the Reich ruled.
+- Explanation: In these countries the German occupiers or a government dependent on Germany were now in charge.
 - Link: [../?via=tutor#karte-1940](../?via=tutor#karte-1940)
 
 ### Exercise stellung-1942
 
-- Task: What was the country's position towards the German Reich in 1942?
+- Task: What was the country's position towards Germany in 1942?
 - Answer format: match each item on the left with one on the right
-- Solution: Romania – Allied: fought on the side of the Reich; Greece – Occupied: ruled by a German administration; Vichy France – Independent in name, but dependent on the Reich; Sweden – Neutral: neither occupied nor allied
-- Explanation: The legend of the map distinguishes this. The position decided how much the country could still decide for itself.
+- Solution: Romania – Allied: fought on the side of Germany; Greece – Occupied: ruled by a German administration; Vichy France – Independent in name, but dependent on Germany; Sweden – Neutral: neither occupied nor allied
+- Explanation: The map distinguishes occupied, allied and dependent countries. On this depended how much a country could still decide for itself.
 - Link: [../?via=tutor#stellung-1942](../?via=tutor#stellung-1942)
 
 ### Exercise kriegsverlauf-ordnen
@@ -117,5 +133,5 @@ Interactive: Map of Europe in three stages. Autumn 1939: Poland is divided. 1940
 - Task: Put these steps of the war in order, earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Invasion of Poland, 2. Occupation of Denmark and Norway, 3. Armistice with France, 4. Invasion of the Soviet Union
-- Explanation: Poland 1939, Denmark and Norway April 1940, armistice with France June 1940, Soviet Union June 1941.
+- Explanation: Poland in September 1939, Denmark and Norway in April 1940, armistice with France in June 1940, Soviet Union in June 1941.
 - Link: [../?via=tutor#kriegsverlauf-ordnen](../?via=tutor#kriegsverlauf-ordnen)

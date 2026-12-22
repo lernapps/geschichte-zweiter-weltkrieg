@@ -39,7 +39,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Vernichtungskrieg im Osten“
 
-Warum der Krieg gegen die Sowjetunion kein Krieg wie jeder andere war und was er für die Zivilbevölkerung bedeutete.
+Warum der Krieg gegen die Sowjetunion kein Krieg wie jeder andere war und was er für die Menschen bedeutete, die nicht kämpften.
 
 ### Worum es geht
 
@@ -47,51 +47,67 @@ Warum der Krieg gegen die Sowjetunion kein Krieg wie jeder andere war und was er
 
 Dieses Kapitel handelt von Gewalt und Mord im Krieg. Wir zeigen keine Fotos von Toten. Der Mord an den Jüdinnen und Juden Europas steht in der eigenen App [„Ausgrenzung, Verfolgung und Holocaust“](https://lernapps.net/geschichte-holocaust/).
 
+**Leitfrage dieses Kapitels: War der 8. Mai 1945 eine Niederlage oder eine Befreiung?** Um sie zu beantworten, musst du wissen, was der Krieg im Osten für die Menschen dort bedeutete. Danach kannst du erklären, warum der Krieg gegen die Sowjetunion ein **Vernichtungskrieg** war. Du baust auf der Karte von 1942 und dem ersten Kapitel auf.
+
+Wann geschah das? Das zeigt der Zeitstrahl.
+
 Interaktiv: Zeitstrahl von der Urgeschichte bis heute. Am rechten Ende der Neuzeit ist der Zweite Weltkrieg von 1939 bis 1945 markiert. Davor stehen der Erste Weltkrieg (1914) und die Weimarer Republik (1919). Eingetragen sind: 1939 Überfall auf Polen, 1941 Überfall auf die Sowjetunion, 1945 Kriegsende in Europa.
 
-**Leitfrage dieses Kapitels: War der 8. Mai 1945 eine Niederlage oder eine Befreiung?** Auf dieser Seite siehst du zuerst, was der Krieg im Osten für die Menschen dort bedeutete.
+**Der Überfall.** Deutschland hieß damals „Deutsches Reich“. Am 22. Juni 1941 griff Deutschland die Sowjetunion an, ohne Kriegserklärung und obwohl es 1939 einen Pakt mit ihr geschlossen hatte. Die Wehrmacht, die deutsche Armee, kämpfte nun gegen die Rote Armee, die Armee der Sowjetunion. Für die Menschen dort ging es darum, ihr Land und ihr Leben zu verteidigen.
 
-Millionen Zivilistinnen, Zivilisten und Kriegsgefangene starben in der Sowjetunion und in Polen, durch Hunger, Erschießungen und Zwangsarbeit. Nach dieser Seite kannst du erklären, warum der Krieg gegen die Sowjetunion ein **Vernichtungskrieg** war und was er für die Zivilbevölkerung bedeutete. Du baust auf der Karte von 1942 und dem ersten Kapitel auf. Die Wehrmacht war das deutsche Heer, die Rote Armee das Heer der Sowjetunion.
+**Die Ziele.** Die Nationalsozialisten wollten im Osten „Lebensraum“ erobern, also Land für deutsche Siedler. Die Menschen dort hielten sie für „minderwertig“. Deshalb wollten sie auf deren Leben keine Rücksicht nehmen. Außerdem wollten sie den Kommunismus vernichten, der die Sowjetunion regierte.
 
-Am 22. Juni 1941 überfiel das Deutsche Reich die Sowjetunion, ohne Kriegserklärung und entgegen dem Pakt von 1939. Die Nationalsozialisten wollten im Osten „Lebensraum“ erobern: Sie wollten Land für deutsche Siedler gewinnen und die dort lebenden Menschen als „minderwertig“ behandeln.
+**Die Folgen.** Die Deutschen töteten in der Sowjetunion und in Polen Millionen Zivilisten, also Menschen, die nicht kämpfen, und Kriegsgefangene: Sie ließen sie verhungern, erschossen sie oder zwangen sie zu schwerer Arbeit, an der viele starben.
 
-- **Vernichtungskrieg**: Ein Krieg, der nicht nur das Heer des Gegners besiegen will, sondern große Teile der Bevölkerung töten, vertreiben oder verhungern lassen will. Er verletzte das Kriegsrecht, das Zivilisten und Gefangene schützt.
+- **Vernichtungskrieg**: Ein Krieg, der nicht nur die Armee des Gegners besiegen soll. Er soll auch große Teile der Bevölkerung töten, vertreiben oder verhungern lassen. Damit bricht er das Kriegsrecht, das Zivilisten und Gefangene schützt.
 
 ### Eine Frau berichtet
 
-Die deutsche Besatzung in Polen begann schon im Herbst 1939. Die Stadt Gdynia gehörte danach zu dem Teil Polens, der dem Reich eingegliedert wurde. Menschen mussten ihre Wohnungen verlassen, damit Deutsche dort wohnen konnten. Eine Betroffene berichtet:
+Die Gewalt gegen Zivilisten begann nicht erst 1941. Schon im Herbst 1939 besetzte Deutschland Polen. Einen Teil davon machte es zu einem Teil Deutschlands, auch die Stadt Gdynia. Die Nationalsozialisten wollten dieses Gebiet „deutsch“ machen. Deshalb mussten polnische Familien ihre Wohnungen für Deutsche räumen. Eine Betroffene berichtet:
 
 > Am 17. Oktober 1939 hörte ich um 8 Uhr morgens jemanden an die Tür meiner Wohnung klopfen. […] Ich fand dort zwei deutsche Gendarmen, die mir barsch sagten, ich müsse in wenigen Stunden mit meinen Kindern und allen im Haus reisefertig sein. Als ich sagte, dass ich kleine Kinder habe, dass mein Mann Kriegsgefangener sei und dass ich in so kurzer Zeit nicht reisefertig sein könne, antworteten die Gendarmen, ich müsse nicht nur bereit sein, sondern die Wohnung müsse gefegt, das Geschirr gespült und die Schlüssel in den Schränken gelassen werden, damit die Deutschen, die in meinem Haus wohnen sollten, keine Mühe hätten. […] Dann brachten sie uns zum Bahnhof, aber erst am Abend pferchten sie uns in schmutzige Güterwagen, deren Türen dann verriegelt und versiegelt wurden. In diesen Wagen, von denen die meisten mit vierzig Menschen gefüllt waren, verbrachten wir drei Tage, ohne jede Möglichkeit hinauszukommen.
 >
 > – Frau J. K. aus Gdynia (Name abgekürzt), Aussage in: The Black Book of Poland, 1939
 
-Quellenkärtchen zur Aussage aus Gdynia:
+Wer berichtet hier, wann, für wen und warum? Quellenkärtchen zur Aussage aus Gdynia:
 - Frage | Antwort
 - Was? | Die Aussage einer Frau über ihre Vertreibung
 - Wer? | Frau J. K. aus Gdynia, eine Polin; der Name ist abgekürzt
 - Wann? | Aufgeschrieben nach dem 17. Oktober 1939, gedruckt 1942
 - Für wen? | Für Leserinnen und Leser im Ausland
-- Warum? | Die polnische Exilregierung sammelte Aussagen, um die Welt über die deutsche Besatzung zu informieren. Das ist auch Werbung für ihre Sache.
+- Warum? | Die polnische Regierung arbeitete nach der Besetzung im Ausland (Exilregierung). Sie sammelte Aussagen, damit die Welt von der deutschen Besatzung erfuhr und Polen half. Die Sammlung warb also auch für ihre Sache.
 - Überrest oder Tradition? | Tradition: eine Aussage, die für andere festgehalten wurde; unabhängig geprüft ist sie nicht
 
 - Aufgabe `polen-aussage` (unten)
 
 ### Ein Erlass als Quelle
 
+Die Führung der Wehrmacht plante Gewalt gegen Zivilisten schon vor dem Überfall. Das zeigt ein Erlass, also eine Anordnung von oben. Darin steht:
+
 > Auch alle anderen Angriffe feindlicher Zivilpersonen gegen die Wehrmacht, ihre Angehörigen und das Gefolge sind von der Truppe auf der Stelle mit den äußersten Mitteln bis zur Vernichtung des Angreifers niederzukämpfen.
 >
 > – Oberkommando der Wehrmacht (Wilhelm Keitel) im Auftrag Hitlers, Erlass über die Ausübung der Kriegsgerichtsbarkeit im Gebiet „Barbarossa“ (Deckname des Überfalls), Abschnitt I, Ziffer 3, 1941
 
-Quellenkärtchen zum Erlass:
+Wer befahl was, wann, für wen und wozu? Quellenkärtchen zum Erlass:
 - Frage | Antwort
 - Was? | Ein Befehl der Wehrmachtführung für den Krieg im Osten
 - Wer? | Das Oberkommando der Wehrmacht, im Auftrag Hitlers
 - Wann? | 13. Mai 1941, vor dem Überfall
-- Für wen? | Für die Soldaten und Offiziere des Heeres (die Empfänger des Befehls)
+- Für wen? | Für die Soldaten und Offiziere des Heeres
 - Warum? | Die Truppe sollte hart gegen Zivilisten vorgehen dürfen, ohne bestraft zu werden. Soldaten, die Zivilisten Gewalt antaten, mussten kaum Strafe fürchten.
 - Überrest oder Tradition? | Überrest: ein amtlicher Befehl aus der Zeit selbst
 
-Weitere Befehle folgten, etwa der Befehl, gefangene politische Aufseher (Kommissare) der Roten Armee zu erschießen. Die Verpflegung der Truppe sollte aus dem besetzten Land kommen, die Planer nahmen den Hunger vieler Zivilisten in Kauf. Von etwa 5,7 Millionen sowjetischen Kriegsgefangenen starben etwa 3,3 Millionen, die meisten durch Hunger, Kälte und Krankheit in den Lagern (Schätzung der Forschung nach Christian Streit). Die Sowjetunion verlor insgesamt nach Schätzungen der Forschung 24 bis 27 Millionen Menschen, mehr als die Hälfte Zivilisten. Die Zahlen stammen aus Überblicken des Deutschen Historischen Museums und der Bundeszentrale für politische Bildung und schwanken je nach Zählung. Auch die Wehrmacht, nicht nur die SS, war an diesen Verbrechen beteiligt.
+**Was der Erlass regelte.** Kriegsgerichtsbarkeit heißt: das Recht von Militärgerichten, über Straftaten zu urteilen. Feindliche Zivilisten kamen nun nicht mehr vor ein solches Gericht. Über Verdächtige entschied ein Offizier, ob sie erschossen wurden. Und deutsche Soldaten, die Zivilisten Gewalt antaten, mussten nicht vor Gericht gestellt werden.
+
+**Weitere Befehle.** Gefangene Kommissare, die politischen Aufseher der Roten Armee, sollten erschossen werden. Die NS-Führung sah in ihnen die Träger des Kommunismus. Viele Offiziere teilten diese Feindschaft und gaben die Befehle weiter.
+
+**Hunger.** Die deutschen Truppen sollten sich aus dem besetzten Land ernähren, damit weniger Essen aus Deutschland kommen musste. Die Planer wussten, dass dadurch Millionen Menschen verhungern würden, und planten das ein.
+
+**Kriegsgefangene.** Von etwa 5,7 Millionen sowjetischen Kriegsgefangenen starben etwa 3,3 Millionen, die meisten in den Lagern durch Hunger, Kälte und Krankheit (Schätzung der Forschung nach Christian Streit).
+
+**Die Toten.** Nach Schätzungen der Forschung verlor die Sowjetunion insgesamt 24 bis 27 Millionen Menschen, mehr als die Hälfte davon Zivilisten. Die Zahlen schwanken je nach Zählung. Sie stammen aus Überblicken des Deutschen Historischen Museums und der Bundeszentrale für politische Bildung.
+
+**Die Täter.** An diesen Verbrechen war nicht nur die SS beteiligt, sondern auch die Wehrmacht.
 
 ### Übung
 
@@ -105,48 +121,53 @@ Weitere Befehle folgten, etwa der Befehl, gefangene politische Aufseher (Kommiss
 
 ### Aufgabe polen-aussage
 
-- Aufgabe: Wie ist die Aussage aus Gdynia als Quelle einzuordnen?
+- Aufgabe: Was weiß man über die Aussage aus Gdynia?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie zeigt, wie eine Betroffene die Vertreibung erlebte. Weil sie für ein Buch der Exilregierung gesammelt wurde, sollte man sie mit anderen Quellen vergleichen. – Gute Quellenkritik nimmt die Aussage ernst und fragt zugleich nach Zweck und Überlieferung.
-  - ✗ Sie ist wertlos, weil sie von einer Seite der Kriegsgegner stammt. – Auch Aussagen einer Seite sind Quellen. Sie zeigen ihre Sicht.
-  - ✗ Sie beweist, dass alle Menschen im Osten genau so behandelt wurden. – Ein einzelner Bericht sagt nichts über alle.
-- Lösung: Sie zeigt, wie eine Betroffene die Vertreibung erlebte. Weil sie für ein Buch der Exilregierung gesammelt wurde, sollte man sie mit anderen Quellen vergleichen.
-- Erklärung: Eine Aussage zeigt ein Erleben. Dass viele Polen so vertrieben wurden, belegen andere Quellen.
+  - ✓ Die polnische Regierung sammelte sie im Ausland, um Hilfe für Polen zu gewinnen. – Darum sollte man sie ernst nehmen und mit anderen Quellen vergleichen.
+  - ✗ Ein deutsches Gericht nahm sie auf, um die beiden Gendarmen zu bestrafen. – Sie erschien in einem Buch für Leser im Ausland.
+  - ✗ Die Frau schrieb sie nach dem Krieg als Erinnerung für ihre Kinder auf. – Sie wurde schon 1942 gedruckt, mitten im Krieg.
+- Lösung: Die polnische Regierung sammelte sie im Ausland, um Hilfe für Polen zu gewinnen.
+- Erklärung: Die Aussage zeigt, was eine Frau erlebte. Dass viele Polen so vertrieben wurden, belegen andere Quellen.
 - Link: [../?via=tutor#polen-aussage](../?via=tutor#polen-aussage)
 
 ### Aufgabe erlass-einordnen
 
-- Aufgabe: Was zeigt der Erlass vom 13. Mai 1941 über die Kriegsführung im Osten?
+- Aufgabe: Woran erkennt man, dass die Gewalt gegen Zivilisten geplant war?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Erlass sollte Zivilisten im besetzten Gebiet vor Übergriffen der Truppe schützen. – Er nahm Zivilisten im Gegenteil das Recht auf ein Gerichtsverfahren.
-  - ✓ Schon vor dem Überfall wurde geplant, Zivilisten ohne Rücksicht auf das Kriegsrecht zu bekämpfen. – Datum und Adressat auf dem Kärtchen zeigen: Es war ein geplanter Befehl.
-  - ✗ Der Erlass war eine Antwort auf Angriffe sowjetischer Zivilisten im Sommer 1941. – Der Erlass ist vom Mai, der Überfall begann erst im Juni.
-- Lösung: Schon vor dem Überfall wurde geplant, Zivilisten ohne Rücksicht auf das Kriegsrecht zu bekämpfen.
+  - ✓ Der Erlass stammt vom Mai 1941, also aus der Zeit vor dem Überfall. – Der Überfall begann erst im Juni.
+  - ✗ Der Erlass berichtet, was Soldaten in den ersten Kriegswochen getan hatten. – Als er geschrieben wurde, hatte der Überfall noch nicht begonnen.
+  - ✗ Der Erlass wurde nach dem Krieg von einem Gericht über die Täter verfasst. – Er ist ein Befehl der Wehrmachtführung von 1941.
+- Lösung: Der Erlass stammt vom Mai 1941, also aus der Zeit vor dem Überfall.
 - Erklärung: Ein Befehl vor dem Überfall zeigt Absicht und Planung.
 - Link: [../?via=tutor#erlass-einordnen](../?via=tutor#erlass-einordnen)
 
 ### Aufgabe massnahme-und-wirkung
 
-- Aufgabe: Welche Maßnahme hatte welche Wirkung?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Erlass zur Kriegsgerichtsbarkeit – Gewalt von Soldaten gegen Zivilisten blieb meist ungestraft.; Befehl zu den politischen Kommissaren – Gefangene Funktionäre der Roten Armee wurden erschossen.; Versorgung der Truppe aus dem Land – Der Hunger vieler Zivilisten wurde in Kauf genommen.; Lager für sowjetische Kriegsgefangene – Mehrere Millionen Gefangene starben an Hunger, Kälte und Krankheit.
-- Erklärung: Zusammen zeigen die Maßnahmen, dass Zivilisten und Gefangene nicht geschont werden sollten.
+- Aufgabe: Welche Aussagen über die Befehle und Pläne für den Krieg im Osten stimmen?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Soldaten mussten nach Gewalt gegen Zivilisten nicht vor Gericht. – Das regelte der Erlass vom 13. Mai 1941.
+  - ✗ Gefangene Kommissare sollten vor ein Militärgericht kommen. – Sie sollten erschossen werden.
+  - ✓ Die Planer wussten, dass ihre Pläne für das Essen der Truppe Millionen das Leben kosten würden. – Die Truppe sollte sich aus dem besetzten Land ernähren.
+  - ✗ Die meisten gestorbenen sowjetischen Kriegsgefangenen fielen im Kampf. – Die meisten starben in den Lagern durch Hunger, Kälte und Krankheit.
+- Lösung: Soldaten mussten nach Gewalt gegen Zivilisten nicht vor Gericht.; Die Planer wussten, dass ihre Pläne für das Essen der Truppe Millionen das Leben kosten würden.
+- Erklärung: Zusammen zeigen die Befehle und Pläne, dass Zivilisten und Gefangene nicht geschont werden sollten.
 - Link: [../?via=tutor#massnahme-und-wirkung](../?via=tutor#massnahme-und-wirkung)
 
 ### Aufgabe krieg-wie-jeder
 
-- Aufgabe: Im Krieg gegen die Sowjetunion galt das Kriegsrecht für Zivilisten und Gefangene in der Praxis kaum noch.
+- Aufgabe: An den Verbrechen im Osten war nur die SS beteiligt, die Wehrmacht hielt sich an das Kriegsrecht.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Im Westen galt das Kriegsrecht meist weiter. Im Osten wurde es bewusst gebrochen, deshalb heißt er Vernichtungskrieg.
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Auch die Wehrmacht war beteiligt. Ihre Führung gab Befehle, die das Kriegsrecht brachen.
 - Link: [../?via=tutor#krieg-wie-jeder](../?via=tutor#krieg-wie-jeder)
 
 ### Aufgabe vom-plan-zur-folge
 
 - Aufgabe: Ordne vom Plan bis zur Folge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Erlass zur Kriegsgerichtsbarkeit, 2. Überfall auf die Sowjetunion, 3. Massensterben der Kriegsgefangenen in den Lagern
-- Erklärung: Der Erlass kam im Mai 1941, der Überfall im Juni 1941, das Massensterben folgte vor allem im Winter 1941/42. Von etwa 5,7 Millionen sowjetischen Kriegsgefangenen starben etwa 3,3 Millionen.
+- Lösung: 1. Pakt mit der Sowjetunion, 2. Polnische Familien in Gdynia müssen ihre Wohnungen räumen, 3. Erlass zur Kriegsgerichtsbarkeit, 4. Überfall auf die Sowjetunion, 5. Massensterben der Kriegsgefangenen in den Lagern
+- Erklärung: Der Pakt kam im August 1939, die Vertreibung in Gdynia im Oktober 1939. Der Erlass folgte im Mai 1941, der Überfall im Juni 1941 und das Massensterben vor allem im Winter 1941/42.
 - Link: [../?via=tutor#vom-plan-zur-folge](../?via=tutor#vom-plan-zur-folge)

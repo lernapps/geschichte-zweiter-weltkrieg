@@ -39,32 +39,48 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Der Krieg in Europa bis 1942“
 
-Von Polen bis zur größten Ausdehnung des deutschen Machtbereichs, gelesen auf der Karte.
+Vom Überfall auf Polen bis zur größten Ausdehnung des deutschen Machtbereichs, gelesen auf der Karte.
 
 ### Ein Satz und seine Wahrheit
 
-Nach dieser Seite kannst du den Verlauf des Krieges bis 1942 in groben Zügen beschreiben und auf der Karte zeigen. Du baust auf dem Weg in den Krieg von der Seite davor auf.
+Nach dieser Seite kannst du den Verlauf des Krieges bis 1942 in groben Zügen beschreiben und auf der Karte zeigen. Du baust auf dem Weg in den Krieg von den Seiten davor auf.
 
-Am 1. September 1939 überfiel das Deutsche Reich Polen. Hitler erklärte dem Reichstag, dem Parlament des Reichs, den Angriff so:
+**Propaganda** nennt man Werbung eines Staates, die Menschen lenken soll und dabei oft lügt.
+
+Am 1. September 1939 überfiel Deutschland Polen. Hitler wollte Polen erobern, weil er im Osten „Lebensraum“ schaffen wollte. Vor dem Reichstag, dem Parlament Deutschlands, begründete er den Angriff aber ganz anders:
 
 > Polen hat nun heute nacht zum erstenmal auf unserem eigenen Territorium auch durch reguläre Soldaten geschossen. Seit 5 Uhr 45 wird jetzt zurückgeschossen!
 >
 > – Adolf Hitler, Rede vor dem Reichstag am 1. September, 1939
 
+Stimmt das, und warum sagte Hitler es? Das Quellenkärtchen antwortet darauf.
+
 Quellenkärtchen zu Hitlers Satz (Propaganda):
 - Frage | Antwort
 - Was? | Ein Satz aus einer Reichstagsrede
-- Wer? | Adolf Hitler, Diktator des Deutschen Reichs
+- Wer? | Adolf Hitler, Diktator Deutschlands
 - Wann? | 1. September 1939
 - Für wen? | Für die Reichstagsabgeordneten und die deutsche Bevölkerung am Radio
-- Warum? | Der Angriff sollte wie Verteidigung aussehen. Die Behauptung ist falsch: Der angebliche polnische Angriff, zum Beispiel auf den Sender Gleiwitz, war von der SS inszeniert. Die SS (Schutzstaffel) war die Terrororganisation des NS-Staates.
-- Überrest oder Tradition? | Überrest: ein Zeugnis der Propaganda, keine Tatsachenschilderung
+- Warum? | Der Angriff sollte wie Verteidigung aussehen. Die Behauptung ist falsch: Die angeblichen polnischen Angriffe, zum Beispiel auf den Sender Gleiwitz, hatte die SS selbst gespielt. Die SS (Schutzstaffel) war eine Terrororganisation des NS-Staates.
+- Überrest oder Tradition? | Überrest: eine Quelle, die Propaganda zeigt, aber keine Tatsachen schildert
 
 ### Die Karte in drei Etappen
 
-Der Krieg begann mit **„Blitzkrieg“**, so nannten die Nationalsozialisten ihre Taktik schneller Vorstöße mit Panzern und Flugzeugen. Polen wurde im Herbst 1939 besiegt und zwischen dem Reich und der Sowjetunion geteilt. Das besetzte Zentrum hieß „Generalgouvernement“, so nannten es die Besatzer. Großbritannien und Frankreich erklärten dem Reich zwei Tage nach dem Überfall den Krieg. 1940 besetzte die Wehrmacht (das deutsche Heer) Dänemark, Norwegen, die Niederlande, Belgien und Frankreich. Großbritannien hielt stand. Im Juni 1941 überfiel das Reich die Sowjetunion; 1941 und 1942 kamen Jugoslawien, Griechenland und große Teile der Sowjetunion dazu. Dazu kamen Verbündete wie Italien, Ungarn, Rumänien und Bulgarien. Die Karte zeigt den Osten nur bis zum Kartenrand.
+**Polen.** Nach der Besetzung Prags glaubten Großbritannien und Frankreich Hitler nicht mehr. Deshalb versprachen sie Polen Hilfe. Dieses Versprechen hielten sie und erklärten Deutschland zwei Tage nach dem Überfall den Krieg. Polen wehrte sich, wurde aber im Herbst 1939 besiegt. Die Sowjetunion besetzte den Osten des Landes, wie es im Zusatzprotokoll vereinbart war. Das Zentrum Polens stand nun unter deutscher Besatzung. Die Besatzer nannten es „Generalgouvernement“.
 
-- **„Blitzkrieg“**: Das Wort der Nationalsozialisten für ihre schnelle Angriffstaktik: Das Heer sollte den Gegner mit Panzern und Flugzeugen überrennen, ehe er sich ordnen konnte.
+**Schnelle Angriffe.** Die Nationalsozialisten nannten ihre Taktik **„Blitzkrieg“**: schnelle Vorstöße mit Panzern und Flugzeugen.
+
+**Der Westen.** 1940 besetzte die Wehrmacht Dänemark, Norwegen, die Niederlande, Belgien und Frankreich. Dänemark, Norwegen, die Niederlande und Belgien waren neutral, wollten also in keinem Krieg mitkämpfen. Deutschland griff sie trotzdem an, um besser gegen Frankreich und Großbritannien kämpfen zu können. Großbritannien hielt trotzdem stand.
+
+**Die Sowjetunion.** Im Juni 1941 brach Hitler den Pakt und überfiel die Sowjetunion. Er wollte dort „Lebensraum“ und Rohstoffe erobern und den Kommunismus, die Staatsordnung der Sowjetunion, vernichten. Die Menschen dort kämpften um ihr Land und ihr Leben.
+
+**Weitere Eroberungen.** 1941 und 1942 kamen Jugoslawien, Griechenland und große Teile der Sowjetunion unter die Herrschaft Deutschlands und seiner Verbündeten.
+
+**Verbündete.** Zu den Verbündeten gehörten Italien, Ungarn, Rumänien und Bulgarien. Ihre Regierungen erhofften sich vom Bündnis auch neue Gebiete.
+
+Welche Länder waren wann besetzt oder verbündet? Darauf antwortet die Karte in drei Ständen. Den Osten zeigt sie nur bis zum Kartenrand.
+
+- **„Blitzkrieg“**: Das Wort der Nationalsozialisten für ihre schnelle Angriffstaktik: Die Wehrmacht sollte den Gegner mit Panzern und Flugzeugen überrennen, ehe er sich ordnen konnte.
 
 Interaktiv: Karte von Europa in drei Ständen. Herbst 1939: Polen ist geteilt. 1940: dazu Dänemark, Norwegen, die Niederlande, Belgien, Nordfrankreich, Vichy-Frankreich als abhängiges Gebiet. 1942: dazu Jugoslawien, Griechenland, ein großer Teil der Sowjetunion und die Verbündeten Italien, Ungarn, Rumänien, Bulgarien.
 
@@ -80,14 +96,14 @@ Interaktiv: Karte von Europa in drei Ständen. Herbst 1939: Polen ist geteilt. 1
 
 ### Aufgabe zurueckgeschossen
 
-- Aufgabe: Warum behauptete Hitler am 1. September 1939, es werde „zurückgeschossen“?
+- Aufgabe: Was war an Hitlers Satz vom „Zurückschießen“ falsch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Angriff sollte wie eine Verteidigung gegen einen polnischen Angriff aussehen. – Das passt zum Kärtchen: Der angebliche Angriff war von der SS inszeniert. Die SS (Schutzstaffel) war die Terrororganisation des NS-Staates.
-  - ✗ Hitler wollte damit Frankreich und Großbritannien vor einem Krieg warnen. – Die Rede rechtfertigte den Angriff, sie warnte niemanden.
-  - ✗ Hitler wollte Polen mit der Rede zu Verhandlungen über die Grenze bewegen. – Der Angriff hatte längst begonnen.
-- Lösung: Der Angriff sollte wie eine Verteidigung gegen einen polnischen Angriff aussehen.
-- Erklärung: Propaganda ist als Quelle nützlich, aber nicht, um Tatsachen zu erfahren. Sie zeigt, was die Machthaber glauben machen wollten.
+  - ✓ Die angeblichen Angriffe Polens hatte die SS selbst gespielt. – So sollte der Angriff wie Verteidigung aussehen.
+  - ✗ Geschossen hatte in Wahrheit die Sowjetunion und nicht Polen. – Die Sowjetunion besetzte später den Osten Polens. Die angeblichen Angriffe kamen von der SS.
+  - ✗ Polen hatte an der Grenze nur Warnschüsse in die Luft abgegeben. – Die angeblichen polnischen Angriffe waren erfunden.
+- Lösung: Die angeblichen Angriffe Polens hatte die SS selbst gespielt.
+- Erklärung: Propaganda zeigt, was die Machthaber die Menschen glauben machen wollten. Für die Tatsachen taugt sie nicht.
 - Link: [../?via=tutor#zurueckgeschossen](../?via=tutor#zurueckgeschossen)
 
 ### Aufgabe karte-1940
@@ -101,15 +117,15 @@ Interaktiv: Karte von Europa in drei Ständen. Herbst 1939: Polen ist geteilt. 1
   - ✓ Belgien – Im Mai 1940 angegriffen und besetzt.
   - ✗ Schweden – Schweden blieb neutral.
 - Lösung: Dänemark; Norwegen; Belgien
-- Erklärung: In den Gebieten, die dazukommen, regierte die deutsche Besatzung oder eine vom Reich abhängige Regierung.
+- Erklärung: In diesen Ländern bestimmten nun die deutschen Besatzer oder eine Regierung, die von Deutschland abhängig war.
 - Link: [../?via=tutor#karte-1940](../?via=tutor#karte-1940)
 
 ### Aufgabe stellung-1942
 
-- Aufgabe: Welche Stellung hatte das Land 1942 gegenüber dem Deutschen Reich?
+- Aufgabe: Welche Stellung hatte das Land 1942 gegenüber Deutschland?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Rumänien – Verbündet: kämpfte an der Seite des Reichs; Griechenland – Besetzt: von einer deutschen Verwaltung beherrscht; Vichy-Frankreich – Dem Namen nach selbstständig, aber vom Reich abhängig; Schweden – Neutral: weder besetzt noch verbündet
-- Erklärung: Die Legende der Karte unterscheidet das. Die Stellung entschied, wie viel das Land noch selbst bestimmen konnte.
+- Lösung: Rumänien – Verbündet: kämpfte an der Seite Deutschlands; Griechenland – Besetzt: von einer deutschen Verwaltung beherrscht; Vichy-Frankreich – Dem Namen nach selbstständig, aber von Deutschland abhängig; Schweden – Neutral: weder besetzt noch verbündet
+- Erklärung: Die Karte unterscheidet besetzte, verbündete und abhängige Länder. Davon hing ab, wie viel ein Land noch selbst bestimmen konnte.
 - Link: [../?via=tutor#stellung-1942](../?via=tutor#stellung-1942)
 
 ### Aufgabe kriegsverlauf-ordnen
@@ -117,5 +133,5 @@ Interaktiv: Karte von Europa in drei Ständen. Herbst 1939: Polen ist geteilt. 1
 - Aufgabe: Ordne diese Schritte des Krieges von früh nach spät.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Überfall auf Polen, 2. Besetzung von Dänemark und Norwegen, 3. Waffenstillstand mit Frankreich, 4. Überfall auf die Sowjetunion
-- Erklärung: Polen 1939, Dänemark und Norwegen April 1940, Waffenstillstand mit Frankreich Juni 1940, Sowjetunion Juni 1941.
+- Erklärung: Polen im September 1939, Dänemark und Norwegen im April 1940, Waffenstillstand mit Frankreich im Juni 1940, Sowjetunion im Juni 1941.
 - Link: [../?via=tutor#kriegsverlauf-ordnen](../?via=tutor#kriegsverlauf-ordnen)

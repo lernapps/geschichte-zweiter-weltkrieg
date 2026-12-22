@@ -47,23 +47,25 @@ Why millions of people had to leave their homes at the end of the war and afterw
 
 This page speaks of violence, death and loss in flight and expulsion. We show no photos of dead people.
 
-After this page you can explain why millions of Germans had to flee or were expelled and what that meant for them. You build on the end of the war from the page before.
+This page is about why millions of Germans lost their homes at the end of the war and afterwards. After it you can explain what the reasons were and what this meant for the people. You build on the end of the war.
 
-**Flight** means: people leave their homes out of fear, usually before they are forced to. **Expulsion** means: they are forced to go. Both happened, often one after the other. The map shows routes of flight and expulsion. The arrows are rough; real routes were many.
+They lost their homes in two ways, often one after the other. **Flight** means: people leave out of fear, usually before anyone forces them. **Expulsion** means: a state or a group forces people to leave their homes.
+
+Where did people go, and from where were they expelled? The map shows it. The arrows are rough; in reality there were many routes.
+
+Interactive: Map of central Europe with routes of flight. Winter 1944/45: flight from East Prussia across the Baltic and overland to the west, and from Silesia towards Saxony and Lower Saxony. After 1945: expulsion from Czechoslovakia to Bavaria and the expulsion of Poles from eastern Poland to Silesia.
 
 - **Expulsion**: The forced leaving of one's home. People are made to go by states or groups.
 
-Interactive: Map of central Europe with routes of flight. Winter 1944/45: flight from East Prussia across the Baltic and overland to the west, and from Silesia towards Saxony and Lower Saxony. After 1945: expulsion from Czechoslovakia to Bavaria and the resettlement of Poles from eastern Poland to Silesia.
-
 ### A report of the flight
 
-The Volkssturm was the last call-up of the Nazi state: men and boys without training had to fight. In January 1945 the town of Lyck in East Prussia was evacuated. A young person reports on the flight across the Frisches Haff, a lagoon that was frozen in winter:
+In January 1945 the Red Army advanced into East Prussia. Therefore the town of Lyck was evacuated. A young person reports how the family fled. The father had to stay, with the "Volkssturm": that was the name of the last call-up, in which the Nazi state made men and boys fight with hardly any training. The flight led across the Frisches Haff, a frozen lagoon, to the Nehrung, a narrow strip of land:
 
 > On the 21. January 1945 Lyck had to be evacuated. My mother, my sister and I took a sad farewell from my father, who had been called up to the Volkssturm, and also from my grandparents. […] We reached the shore of the Frisches Haff, took a breathing space of a few minutes and then proceeded on our march to the Nehrung on the other side. The ice was breaking and at some places we had to drag ourselves with pains through water 25 centimetres deep. We continually tried the surface with sticks.
 >
 > – M. M. from Lyck, East Prussia (anonymous report), Report no. 20, in: The Expulsion of the German Population from the Territories East of the Oder-Neisse-Line, 1945
 
-Source card for the report from Lyck:
+Who is reporting here, when, for whom and to what end? Source card for the report from Lyck:
 - Question | Answer
 - What? | A report on the flight across the ice
 - Who? | A person from Lyck, probably a school-leaver; the name is abbreviated
@@ -76,13 +78,23 @@ Source card for the report from Lyck:
 
 ### Reasons and numbers
 
-**The flight in winter 1944/45** had reasons: the Red Army, the army of the Soviet Union, was advancing, and people knew the violence of the German occupation in the east. They feared revenge, and many Soviet soldiers did commit violence, also against civilians. The Nazi leadership had many places evacuated only late. Treks, long columns of people with horse carts, moved in severe cold, thousands died.
+**Why people fled.** In winter 1944/45 the Red Army was advancing. People feared revenge, because many knew of the violence of the German occupation in the east. Many Soviet soldiers did commit violence, also against civilians. Some wanted to take revenge for the German crimes in their homeland. That explains the violence but does not excuse it.
 
-**The expulsion** began partly before the fighting ended and partly "wildly", without any decision. Later it also followed decisions of the victorious powers, the states that had won the war. In Potsdam in July 1945 they agreed that Poland and Czechoslovakia might expel the German population. There was violence. At the same time Poles from the east, which the Soviet Union kept, were resettled to the west, that is, they had to leave their homes and were settled elsewhere.
+**Late evacuation.** The Nazi leadership had many places evacuated only late, because it did not want to admit defeat. So people set off in severe cold. If Germany had given up earlier, probably fewer people would have had to flee in the middle of winter. They travelled often in treks, long columns with horse carts. Thousands died.
 
-**Numbers:** altogether about 12 to 14 million Germans lost their homes. Estimates of the dead in flight and expulsion range from about 0.5 to 2 million. Both are research estimates (overviews: DHM, bpb). The cause was the war that the Reich had begun. The suffering of the expelled was injustice. It does not cancel what Germans did to others.
+**Expulsion.** It began partly before the fighting ended and partly "wildly", that is, without any decision. Poles and Czechs had suffered under the German occupation. Many therefore no longer wanted to live together with Germans. This too explains the violence that occurred, but does not excuse it.
 
-Picture: Black-and-white photo: politicians and military men sit at a large round table in a wood-panelled hall, high windows in the background. Caption: The delegations of the victorious powers at the conference table in Cecilienhof Palace in Potsdam, July 1945. Among other things, the future of Germany was discussed here.
+**New borders.** The areas east of the rivers Oder and Neisse had belonged to Germany until then. After the war Poland and the Soviet Union administered them. Those who had fled were not allowed to return.
+
+**Decisions of the Allies.** Later the expulsion also followed decisions of the Allies, who had now won. In Potsdam in July 1945 they agreed that the Germans had to leave Poland and Czechoslovakia. The decisions called this "transfer". With this they wanted to prevent new conflict between the peoples.
+
+**Poles from the east.** Because the Soviet Union kept the east of Poland, many Poles had to leave their homes too. They were forced to move west, also into areas that had been German until then. So not only Germans lost their homes.
+
+**Numbers.** Altogether about 12 to 14 million Germans lost their homes. Estimates of the dead in flight and expulsion range from about 0.5 to 2 million. Both are research estimates (overviews: DHM, bpb).
+
+**Cause and injustice.** The cause was the war that Germany had begun. Nevertheless the suffering of the expelled was injustice. It does not cancel what Germans did to others.
+
+Picture: Black-and-white photo: politicians and military men sit at a large round table in a wood-panelled hall, high windows in the background. Caption: The delegations of the Allies at the conference table in Cecilienhof Palace in Potsdam, July 1945. Among other things, the future of Germany was discussed here.
 
 ### Practice
 
@@ -96,20 +108,24 @@ Picture: Black-and-white photo: politicians and military men sit at a large roun
 
 ### What this means today
 
-The Basic Law of 1949 came out of the experience of war, persecution and flight. Article 1 begins: "Human dignity shall be inviolable." Article 3 forbids disadvantaging people because of their origin, their faith or their views. Places such as the Museum Berlin-Karlshorst, where the surrender was signed in 1945, recall the end of the war.
+**The Basic Law.** After the Nazi dictatorship the Basic Law was written in 1949. It is meant to stop a state ever treating people like that again. Article 1 begins: "Human dignity shall be inviolable." Article 3 forbids disadvantaging people because of their origin, their faith or their views.
+
+**Remembering.** Places recall the end of the war too, for example the Museum Berlin-Karlshorst. The surrender was signed there in 1945.
 
 - Exercise `gegenwart` (below)
 
+- Exercise `flucht-erklaeren` (below)
+
 ### Exercise lyck-bericht
 
-- Task: What does the report from Lyck show, and what does it not show?
+- Task: Why is the report from Lyck tradition and not remains?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It shows how one family experienced the flight. It was written down six years later and collected for a documentation. – The card names the time and purpose.
-  - ✗ It shows that the flight led across the ice for all refugees. – There were many routes, the map shows several.
-  - ✗ It proves that the refugees themselves were to blame for the war. – The report says nothing about that.
-- Solution: It shows how one family experienced the flight. It was written down six years later and collected for a documentation.
-- Explanation: A report shows an experience. The reasons on this page explain the causes of the flight.
+  - ✓ It was written down six years later for a documentation. – It was deliberately recorded for posterity.
+  - ✗ It was written during the flight itself as a diary entry. – It was written down only in 1951.
+  - ✗ It comes from someone who knew of the flight only from stories. – The person experienced the flight themselves.
+- Solution: It was written down six years later for a documentation.
+- Explanation: A report shows an experience. Years can lie between the experience and the writing down.
 - Link: [../?via=tutor#lyck-bericht](../?via=tutor#lyck-bericht)
 
 ### Exercise fluchtgruende
@@ -117,19 +133,25 @@ The Basic Law of 1949 came out of the experience of war, persecution and flight.
 - Task: Which reasons led to flight from the eastern areas in winter 1944/45?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Red Army was advancing and people feared revenge. – They knew the violence of the war in the east and now experienced it themselves.
-  - ✗ The Allies had decided in summer 1944 to remove all Germans from the east. – The Potsdam conference was only in summer 1945, after the flight.
-  - ✓ Many people experienced violence by Soviet soldiers and fled because of it. – Violence against civilians was a reason and an experience.
-- Solution: The Red Army was advancing and people feared revenge.; Many people experienced violence by Soviet soldiers and fled because of it.
-- Explanation: Flight came before expulsion, and the two had different reasons.
+  - ✓ The Red Army was advancing and people feared revenge. – Many knew of the violence of the German occupation in the east.
+  - ✗ The Allies had already decided at Potsdam that everyone had to go. – The Potsdam conference was only in summer 1945.
+  - ✓ Many Soviet soldiers committed violence against civilians. – People also fled from this violence.
+  - ✗ The Nazi leadership had all places evacuated early and in good order. – It had many places evacuated only late.
+- Solution: The Red Army was advancing and people feared revenge.; Many Soviet soldiers committed violence against civilians.
+- Explanation: Flight came before the decisions of the Allies. Flight and expulsion did not have the same reasons.
 - Link: [../?via=tutor#fluchtgruende](../?via=tutor#fluchtgruende)
 
 ### Exercise weg-und-ort
 
-- Task: Which description belongs to which route of flight or expulsion?
-- Answer format: match each item on the left with one on the right
-- Solution: Flight across the Baltic Sea – People from East Prussia went west by ship, for example to Schleswig-Holstein and Denmark.; Flight from Silesia – People moved west from Breslau and the area, for example to Saxony.; Resettlement of Poles – People from Lviv and the area were resettled to the west, also to Silesia.; Expulsion from Czechoslovakia – Germans from Bohemia had to go to Bavaria and Saxony.
-- Explanation: The resettlement of the Poles shows: on the other side too, people lost their homes.
+- Task: Which statements about the routes of flight and expulsion are correct?
+- Answer format: choose all right answers
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ From East Prussia people fled west across the Baltic and overland. – The map shows both routes.
+  - ✗ From Czechoslovakia Germans were sent east into the Soviet Union. – They had to go west, for example to Bavaria.
+  - ✓ Poles from the east also came to areas that had been German before. – For example to Silesia.
+  - ✗ From Silesia people mainly moved east, to eastern Poland. – They moved west.
+- Solution: From East Prussia people fled west across the Baltic and overland.; Poles from the east also came to areas that had been German before.
+- Explanation: Most routes led west. Many Poles lost their homes too.
 - Link: [../?via=tutor#weg-und-ort](../?via=tutor#weg-und-ort)
 
 ### Exercise ursache
@@ -137,29 +159,42 @@ The Basic Law of 1949 came out of the experience of war, persecution and flight.
 - Task: Which statement about the cause and assessment of flight and expulsion is correct?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ They were a just punishment for all Germans who had lived in the east. – Many of those affected were children or had done nothing. Collective punishment is an injustice.
-  - ✓ They were a result of the war the Reich had begun, and nevertheless injustice for those affected. – Both hold at the same time.
-  - ✗ They had nothing to do with the war but arose only through the reconstruction. – Without the war and the German occupation they would not have happened.
-- Solution: They were a result of the war the Reich had begun, and nevertheless injustice for those affected.
+  - ✓ Their cause was the war that Germany had begun. The suffering was nevertheless injustice. – Both hold at the same time.
+  - ✗ Their cause was the war that Germany had begun. So no injustice was done to these people. – Knowing the cause does not stop the suffering from being injustice: many of those affected had done nothing.
+  - ✗ Their only cause was the Potsdam decisions, with which the flight began. – The flight began before Potsdam.
+- Solution: Their cause was the war that Germany had begun. The suffering was nevertheless injustice.
 - Explanation: Explaining does not mean excusing, and the suffering of one side does not cancel that of the other.
 - Link: [../?via=tutor#ursache](../?via=tutor#ursache)
 
 ### Exercise eine-gruppe
 
-- Task: After the war Poles too were resettled from their homes in the east.
+- Task: After the war Poles too were expelled from their homes in the east.
 - Answer format: choose “true” or “false”
 - Solution: The statement is true.
-- Explanation: Many Poles too were resettled from the east, which the Soviet Union kept.
+- Explanation: Many Poles had to leave the east, which the Soviet Union kept.
 - Link: [../?via=tutor#eine-gruppe](../?via=tutor#eine-gruppe)
 
 ### Exercise gegenwart
 
-- Task: Which sentence links the history in this app with the Basic Law?
+- Task: Which statement about the Basic Law is correct?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Article 1 regulates how the chancellor is elected and is therefore at the front. – It contains human dignity, not an electoral rule.
-  - ✓ Article 1 puts the dignity of every person at the start, as an answer to the Nazi era. – It is deliberately at the start.
-  - ✗ Article 1 allows the state to take away people's rights for reasons of security. – Dignity is inviolable, also for the state.
-- Solution: Article 1 puts the dignity of every person at the start, as an answer to the Nazi era.
-- Explanation: The Basic Law was written in 1949 as an answer to the Nazi era.
+  - ✓ Article 1 protects the dignity of every person, also against the state. – Dignity is inviolable.
+  - ✗ Article 1 protects the dignity of all who hold a German passport. – It says "human dignity", so that of all people.
+  - ✗ Article 3 allows disadvantages because of origin if the majority wants it. – Article 3 forbids this.
+- Solution: Article 1 protects the dignity of every person, also against the state.
+- Explanation: The Basic Law was written in 1949, after the Nazi dictatorship.
 - Link: [../?via=tutor#gegenwart](../?via=tutor#gegenwart)
+
+### Exercise flucht-erklaeren
+
+- Task: Describe in your own words what the situation of the people was at the end of the war and what made them flee from their homes or expel others from theirs. What would have had to change from outside for people to act differently? Think of states and their decisions.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) Flight: the Red Army was advancing, and people feared revenge and violence. Source: [/vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/#gruende](../../../vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/#gruende)
+  - P2 (content) Expulsion: many had suffered under the German occupation, and the Allies agreed to it. Source: [/vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/#gruende](../../../vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/#gruende)
+  - P3 (content) From outside: you name decisions by states, above all the war that Germany began. Source: [/vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/#gruende](../../../vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/#gruende)
+  - P4 (form) You give reasons (because …, therefore …) and explain without excusing violence.
+- Model answer: At the end of the war the Red Army was advancing westwards. Many Germans fled because they feared revenge and violence. They often had to leave in the middle of winter because the Nazi leadership had the places evacuated only late. Others were expelled. Many Poles and Czechs had suffered under the German occupation and no longer wanted to live together with Germans. The Allies agreed to the expulsion because they wanted to prevent new conflict. Poles had to leave their homes too, because the Soviet Union kept the east of Poland. Things would have turned out differently above all if Germany had not begun the war and had not waged a war of annihilation in the east. If Germany had given up earlier and had the places evacuated in time, probably fewer people would have died. The Allies too could have decided differently and not agreed to the expulsion. This explains what people did but excuses no violence.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#flucht-erklaeren](../?via=tutor#flucht-erklaeren)

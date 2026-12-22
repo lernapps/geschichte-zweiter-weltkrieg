@@ -39,7 +39,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “War of annihilation in the East”
 
-Why the war against the Soviet Union was not a war like any other and what it meant for civilians.
+Why the war against the Soviet Union was not a war like any other and what it meant for people who did not fight.
 
 ### What this is about
 
@@ -47,42 +47,48 @@ Why the war against the Soviet Union was not a war like any other and what it me
 
 This chapter is about violence and killing in the war. We show no photos of dead people. The murder of the Jews of Europe is in the separate app ["Ausgrenzung, Verfolgung und Holocaust"](https://lernapps.net/geschichte-holocaust/).
 
+**Key question of this chapter: Was 8 May 1945 a defeat or a liberation?** To answer it, you need to know what the war in the east meant for the people there. After this page you can explain why the war against the Soviet Union was a **war of annihilation**. You build on the map of 1942 and the first chapter.
+
+When did this happen? The timeline shows it.
+
 Interactive: Timeline from prehistory to today. At the right end of modern times the Second World War from 1939 to 1945 is marked. Before it come the First World War (1914) and the Weimar Republic (1919). Marked: 1939 invasion of Poland, 1941 invasion of the Soviet Union, 1945 end of the war in Europe.
 
-**Key question of this chapter: Was 8 May 1945 a defeat or a liberation?** On this page you first see what the war in the east meant for the people there.
+**The invasion.** Germany was then called the "German Reich". On 22 June 1941 Germany attacked the Soviet Union, without a declaration of war and although it had made a pact with it in 1939. The Wehrmacht, the German army, now fought against the Red Army, the army of the Soviet Union. For the people there it was a matter of defending their country and their lives.
 
-Millions of civilians and prisoners of war died in the Soviet Union and in Poland, from hunger, shootings and forced labour. After this page you can explain why the war against the Soviet Union was a **war of annihilation** and what it meant for the civilian population. You build on the map of 1942 and the first chapter. The Wehrmacht was the German army, the Red Army the army of the Soviet Union.
+**The aims.** The Nazis wanted to conquer "living space" in the east, that is, land for German settlers. They regarded the people there as "inferior". Therefore they did not intend to show any consideration for their lives. They also wanted to destroy communism, which ruled the Soviet Union.
 
-On 22 June 1941 the German Reich invaded the Soviet Union, without a declaration of war and against the pact of 1939. The Nazis wanted to conquer "living space" in the east: they wanted land for German settlers and treated the people living there as "inferior".
+**The consequences.** In the Soviet Union and in Poland the Germans killed millions of civilians, that is, people who do not fight, and prisoners of war: they let them starve, shot them or forced them to do hard labour from which many died.
 
-- **War of annihilation**: A war that aims not only to defeat the enemy army but to kill, expel or starve large parts of the population. It broke the laws of war that protect civilians and prisoners.
+- **War of annihilation**: A war that is meant not only to defeat the enemy army. It is also meant to kill, expel or starve large parts of the population. In doing so it breaks the laws of war that protect civilians and prisoners.
 
 ### A woman reports
 
-The German occupation of Poland began as early as autumn 1939. The city of Gdynia then belonged to the part of Poland that was annexed to the Reich. People had to leave their homes so that Germans could live there. One of those affected reports:
+Violence against civilians did not begin only in 1941. As early as autumn 1939 Germany occupied Poland. It made one part of it a part of Germany, including the city of Gdynia. The Nazis wanted to make this area "German". Therefore Polish families had to leave their homes to Germans. One of those affected reports:
 
 > On October 17, 1939, at 8 a.m. I heard someone knocking at the door of my flat. […] I found there two German gendarmes, who roughly told me that in a few hours I had to be ready to travel with my children and everybody in the house. When I said that I had small children, that my husband was a prisoner of war, and that I could not get ready to travel in so short a time, the gendarmes answered that not only must I be ready, but that the flat must be swept, the plates and dishes washed and the keys left in the cupboards, so that the Germans who were to live in my house should have no trouble. […] Then they took us to the railway station, but only in the evening did they pack us into filthy goods trucks, the doors of which were then bolted and sealed. In these trucks, most of which were packed with forty people, we spent three days, without any possibility of getting out.
 >
 > – Mrs. J. K. of Gdynia (name abbreviated), Deposition in: The Black Book of Poland, 1939
 
-Source card for the deposition from Gdynia:
+Who is reporting here, when, for whom and why? Source card for the deposition from Gdynia:
 - Question | Answer
 - What? | A woman's deposition about her expulsion
 - Who? | Mrs. J. K. of Gdynia, a Polish woman; the name is abbreviated
 - When? | Written down after 17 October 1939, printed 1942
 - For whom? | For readers abroad
-- Why? | The Polish government in exile collected depositions to inform the world about the German occupation. This is also advocacy for its cause.
+- Why? | After the occupation the Polish government worked from abroad (government in exile). It collected depositions so that the world would learn about the German occupation and help Poland. So the collection was also advocacy for its cause.
 - Remains or tradition? | Tradition: a deposition recorded for others; it has not been independently checked
 
 - Exercise `polen-aussage` (below)
 
 ### A decree as a source
 
+The leadership of the Wehrmacht planned violence against civilians even before the invasion. A decree, that is, an order from above, shows this. It says:
+
 > Also all other attacks by enemy civilians against the Wehrmacht, its members and its followers are to be fought down by the troops on the spot with the most extreme means, up to the destruction of the attacker.
 >
 > – High Command of the Wehrmacht (Wilhelm Keitel) on Hitler's behalf, Decree on the exercise of military jurisdiction in the "Barbarossa" area (code name of the invasion), section I, point 3, 1941
 
-Source card for the decree:
+Who ordered what, when, for whom and to what end? Source card for the decree:
 - Question | Answer
 - What? | An order of the Wehrmacht leadership for the war in the east
 - Who? | The High Command of the Wehrmacht, on Hitler's behalf
@@ -91,7 +97,17 @@ Source card for the decree:
 - Why? | The troops were to be allowed to act harshly against civilians without being punished. Soldiers who did violence to civilians had little to fear.
 - Remains or tradition? | Remains: an official order from the time itself
 
-Further orders followed, for example the order to shoot captured political overseers (commissars) of the Red Army. The troops were to be supplied from the occupied land, and the planners accepted that many civilians would starve. Of about 5.7 million Soviet prisoners of war about 3.3 million died, most of them from hunger, cold and disease in the camps (estimate of research following Christian Streit). The Soviet Union lost in all, by research estimates, 24 to 27 million people, more than half of them civilians. The numbers come from overviews by the German Historical Museum and the Federal Agency for Civic Education and vary with the way of counting. The Wehrmacht, not only the SS, took part in these crimes.
+**What the decree laid down.** Military jurisdiction means the right of military courts to judge crimes. Enemy civilians now no longer came before such a court. An officer decided whether suspects were shot. And German soldiers who did violence to civilians did not have to be put on trial.
+
+**Further orders.** Captured commissars, the political overseers of the Red Army, were to be shot. The Nazi leadership saw them as the bearers of communism. Many officers shared this hostility and passed the orders on.
+
+**Hunger.** The German troops were to feed themselves from the occupied land, so that less food had to come from Germany. The planners knew that millions of people would starve as a result, and built this into their plans.
+
+**Prisoners of war.** Of about 5.7 million Soviet prisoners of war about 3.3 million died, most of them in the camps from hunger, cold and disease (estimate of research following Christian Streit).
+
+**The dead.** By research estimates the Soviet Union lost 24 to 27 million people in all, more than half of them civilians. The numbers vary with the way of counting. They come from overviews by the German Historical Museum and the Federal Agency for Civic Education.
+
+**The perpetrators.** Not only the SS took part in these crimes, but also the Wehrmacht.
 
 ### Practice
 
@@ -105,48 +121,53 @@ Further orders followed, for example the order to shoot captured political overs
 
 ### Exercise polen-aussage
 
-- Task: How should the deposition from Gdynia be classified as a source?
+- Task: What do we know about the deposition from Gdynia?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It shows how one affected person experienced the expulsion. Because it was collected for a book of the government in exile, one should compare it with other sources. – Good source criticism takes the deposition seriously and at the same time asks about purpose and transmission.
-  - ✗ It is worthless because it comes from one side of the war's opponents. – Statements by one side are also sources. They show its view.
-  - ✗ It proves that all people in the east were treated in exactly this way. – A single report says nothing about all.
-- Solution: It shows how one affected person experienced the expulsion. Because it was collected for a book of the government in exile, one should compare it with other sources.
-- Explanation: A deposition shows an experience. That many Poles were expelled in this way is shown by other sources.
+  - ✓ The Polish government collected it abroad to win help for Poland. – So one should take it seriously and compare it with other sources.
+  - ✗ A German court recorded it in order to punish the two gendarmes. – It appeared in a book for readers abroad.
+  - ✗ The woman wrote it down after the war as a memory for her children. – It was printed as early as 1942, in the middle of the war.
+- Solution: The Polish government collected it abroad to win help for Poland.
+- Explanation: The deposition shows what one woman experienced. That many Poles were expelled in this way is shown by other sources.
 - Link: [../?via=tutor#polen-aussage](../?via=tutor#polen-aussage)
 
 ### Exercise erlass-einordnen
 
-- Task: What does the decree of 13 May 1941 show about the conduct of the war in the east?
+- Task: How can one tell that the violence against civilians was planned?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The decree was meant to protect civilians in the occupied area from attacks by the troops. – On the contrary, it took away civilians' right to a trial.
-  - ✓ Even before the invasion it was planned to fight civilians without regard for the laws of war. – The date and addressee on the card show: it was a planned order.
-  - ✗ The decree was a response to attacks by Soviet civilians in summer 1941. – The decree dates from May, the invasion began only in June.
-- Solution: Even before the invasion it was planned to fight civilians without regard for the laws of war.
+  - ✓ The decree dates from May 1941, that is, from before the invasion. – The invasion began only in June.
+  - ✗ The decree reports what soldiers had done in the first weeks of the war. – When it was written, the invasion had not yet begun.
+  - ✗ The decree was written after the war by a court judging the perpetrators. – It is an order of the Wehrmacht leadership from 1941.
+- Solution: The decree dates from May 1941, that is, from before the invasion.
 - Explanation: An order before the invasion shows intent and planning.
 - Link: [../?via=tutor#erlass-einordnen](../?via=tutor#erlass-einordnen)
 
 ### Exercise massnahme-und-wirkung
 
-- Task: Which measure had which effect?
-- Answer format: match each item on the left with one on the right
-- Solution: Decree on military jurisdiction – Violence by soldiers against civilians mostly went unpunished.; Order on political commissars – Captured officials of the Red Army were shot.; Supplying the troops from the land – The hunger of many civilians was accepted.; Camps for Soviet prisoners of war – Several million prisoners died of hunger, cold and disease.
-- Explanation: Together the measures show that civilians and prisoners were not to be spared.
+- Task: Which statements about the orders and plans for the war in the east are correct?
+- Answer format: choose all right answers
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Soldiers did not have to stand trial after violence against civilians. – The decree of 13 May 1941 laid this down.
+  - ✗ Captured commissars were to come before a military court. – They were to be shot.
+  - ✓ The planners knew that their plans for feeding the troops would cost millions their lives. – The troops were to feed themselves from the occupied land.
+  - ✗ Most of the Soviet prisoners of war who died were killed in battle. – Most died in the camps from hunger, cold and disease.
+- Solution: Soldiers did not have to stand trial after violence against civilians.; The planners knew that their plans for feeding the troops would cost millions their lives.
+- Explanation: Together the orders and plans show that civilians and prisoners were not to be spared.
 - Link: [../?via=tutor#massnahme-und-wirkung](../?via=tutor#massnahme-und-wirkung)
 
 ### Exercise krieg-wie-jeder
 
-- Task: In the war against the Soviet Union the laws of war hardly applied in practice to civilians and prisoners.
+- Task: Only the SS took part in the crimes in the east, while the Wehrmacht kept to the laws of war.
 - Answer format: choose “true” or “false”
-- Solution: The statement is true.
-- Explanation: In the west the laws of war mostly still applied. In the east they were deliberately broken, which is why it is called a war of annihilation.
+- Solution: The statement is false.
+- Explanation: The Wehrmacht took part too. Its leadership gave orders that broke the laws of war.
 - Link: [../?via=tutor#krieg-wie-jeder](../?via=tutor#krieg-wie-jeder)
 
 ### Exercise vom-plan-zur-folge
 
 - Task: Put these in order from plan to consequence.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Decree on military jurisdiction, 2. Invasion of the Soviet Union, 3. Mass death of prisoners of war in the camps
-- Explanation: The decree came in May 1941, the invasion in June 1941, the mass death followed above all in the winter of 1941/42. Of about 5.7 million Soviet prisoners of war about 3.3 million died.
+- Solution: 1. Pact with the Soviet Union, 2. Polish families in Gdynia have to leave their homes, 3. Decree on military jurisdiction, 4. Invasion of the Soviet Union, 5. Mass death of prisoners of war in the camps
+- Explanation: The pact came in August 1939, the expulsion in Gdynia in October 1939. The decree followed in May 1941, the invasion in June 1941 and the mass death above all in the winter of 1941/42.
 - Link: [../?via=tutor#vom-plan-zur-folge](../?via=tutor#vom-plan-zur-folge)

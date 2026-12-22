@@ -41,10 +41,11 @@ This page is a recap: it goes over something the child should already know, and 
 
 What you should already know about Nazi ideology and the Paris peace treaties.
 
-Can you do this already? **I can explain the main ideas of Nazi ideology, for example "racial theory", the "Führer principle" and the "people's community".** These words of the Nazis are in quotation marks here: they are not facts but an ideology that sorted people into "valuable" and "inferior". It also included the wish for "living space in the East".
+Can you do this already? **I can explain the main ideas of Nazi ideology, for example "racial theory", the "Führer principle" and the "people's community".** These words of the Nazis are in quotation marks here because they do not describe facts. They belong to an ideology that sorted people into "valuable" and "inferior". It also included the wish for "living space in the East": Germans were to conquer and settle land there, at the cost of the people who lived there.
 
-**I can explain how the Paris peace treaties reorganised Europe and why the League of Nations was founded.** The Treaty of Versailles of 1919 limited the German army, demilitarised the Rhineland and forbade Germany and Austria to unite. The League of Nations was meant to keep the peace.
+**I can explain how the Paris peace treaties reorganised Europe and why the League of Nations was founded.** One of these treaties is the Treaty of Versailles of 1919. It limited the German army and forbade soldiers in the Rhineland. It also forbade Germany and Austria to unite. Many Germans thought the treaty was unjust. The League of Nations, an association of many states, was meant to keep the peace.
 
 Short test: What did the Treaty of Versailles forbid Germany?
-- A large army and union with Austria ✓: Yes: the army was kept small, and Germany was not allowed to unite with Austria.
-- Trade with other states: Trade was not forbidden.
+- A large army and union with Austria ✓: Yes: the army was limited, and Germany was not allowed to unite with Austria.
+- Any army of its own and union with Austria: There could be an army, but only a limited one.
+- A large army and soldiers on the border with Poland: The ban on soldiers applied to the Rhineland.

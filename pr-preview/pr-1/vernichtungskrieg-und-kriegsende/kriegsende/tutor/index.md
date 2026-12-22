@@ -47,19 +47,31 @@ Wie der Krieg in Europa mit der bedingungslosen Kapitulation endete und was von 
 
 Diese Seite spricht von Tod und Zerstörung im Krieg. Wir zeigen keine Fotos von Toten.
 
-Nach dieser Seite kannst du beschreiben, wie der Krieg in Europa endete, und eine Bilanz ziehen. Du baust auf der Karte von 1942 und dem Kapitel zum Vernichtungskrieg auf.
+Nach dieser Seite kannst du beschreiben, wie der Krieg in Europa endete, und eine Bilanz ziehen. Du baust auf der Karte von 1942 und dem Vernichtungskrieg auf.
 
-Ab 1943 wurde der deutsche Machtbereich kleiner. Die Rote Armee drängte von Osten vor, die Westalliierten kamen 1944 in Frankreich an Land. Schon im Herbst 1944 erreichte die Rote Armee, das Heer der Sowjetunion, Ostpreußen. Die Karte zeigt den Machtbereich 1942 und das Land im Mai 1945.
+**Die Gegner rücken vor.** Ab 1943 wurde der deutsche Machtbereich kleiner, weil die Alliierten vorrückten, also die Staaten, die gemeinsam gegen Deutschland kämpften. Von Osten kam die Rote Armee, die Armee der Sowjetunion. Sie wollte ihr Land befreien und Deutschland besiegen. Im Westen landeten 1944 die Alliierten, vor allem Amerikaner und Briten, in Frankreich, um die besetzten Länder zu befreien und Deutschland zu besiegen. Schon im Herbst 1944 erreichte die Rote Armee Ostpreußen.
+
+**Deutschland kämpft weiter.** Der Krieg war verloren, trotzdem gab die NS-Führung nicht auf. Wer nicht mehr kämpfen wollte, den konnten deutsche Gerichte zum Tod verurteilen. Viele Soldaten kämpften weiter. Manche standen noch immer hinter Hitler, andere gehorchten aus Angst. Manche fürchteten die Rache für deutsche Verbrechen.
+
+Wie weit reichte die deutsche Herrschaft 1942, und was war im Mai 1945 davon übrig? Das zeigt die Karte.
 
 Interaktiv: Karte von Europa in zwei Ständen. 1942: der deutsche Machtbereich in größter Ausdehnung. Mai 1945: nur noch Deutschland, von den Alliierten besetzt; die Gebiete östlich von Oder und Neiße stehen unter polnischer und sowjetischer Verwaltung.
 
 ### Kapitulation und Bilanz
 
-Am 30. April 1945 nahm sich Hitler in Berlin das Leben. Die Wehrmacht unterschrieb am 7. Mai in Reims und am 8. Mai in Berlin-Karlshorst die **bedingungslose Kapitulation**. Das heißt: Sie ergab sich, ohne Bedingungen stellen zu können. Am 5. Juni 1945 übernahmen die Alliierten förmlich die Regierungsgewalt und teilten Deutschland in Besatzungszonen. In Asien ging der Krieg noch bis zum September weiter.
+**Hitlers Tod.** Am 30. April 1945 nahm sich Hitler in Berlin das Leben. Er wollte den Siegern nicht in die Hände fallen.
 
-**Bilanz:** Schätzungen der Forschung reichen von etwa 60 bis über 80 Millionen Toten, die meisten Zivilisten. Besonders viele Opfer hatten die Sowjetunion und Polen. Die Schätzungen stammen aus Überblicken des Deutschen Historischen Museums und der Bundeszentrale für politische Bildung. Viele Städte lagen in Trümmern, Millionen Menschen hatten ihre Heimat verloren. Die Verbrechen, vor allem der Mord an den Jüdinnen und Juden Europas, waren unfassbar.
+**Kapitulation.** Die Wehrmacht unterschrieb am 7. Mai in Reims und am 8. Mai in Berlin-Karlshorst die **bedingungslose Kapitulation**: Sie ergab sich, ohne Bedingungen stellen zu können. Denn die Alliierten wollten mit dem NS-Staat nicht verhandeln, sondern seine Herrschaft ganz beenden.
 
-- **Bedingungslose Kapitulation**: Eine Aufgabe ohne Bedingungen: Der Besiegte kann nichts aushandeln, der Sieger bestimmt, was geschieht.
+**Besatzung.** Deshalb übernahmen sie am 5. Juni 1945 förmlich die Regierung. Sie teilten Deutschland in Besatzungszonen, also in Gebiete, die je eines ihrer Länder verwaltete.
+
+**Asien.** Dort kämpfte Japan bis zum September weiter.
+
+**Die Toten.** Schätzungen der Forschung reichen von etwa 60 bis über 80 Millionen Toten, die meisten Zivilisten. Besonders viele Opfer hatten die Sowjetunion und Polen. Quellen sind Überblicke des Deutschen Historischen Museums und der Bundeszentrale für politische Bildung.
+
+**Was blieb.** Viele Städte lagen in Trümmern, und Millionen Menschen hatten ihre Heimat verloren. Nun wurde das Ausmaß der deutschen Verbrechen sichtbar, vor allem der Mord an den Jüdinnen und Juden Europas.
+
+- **Bedingungslose Kapitulation**: Der Besiegte ergibt sich ohne Bedingungen. Er kann nichts aushandeln, der Sieger bestimmt, was geschieht.
 
 ### Übung
 
@@ -84,23 +96,23 @@ Am 30. April 1945 nahm sich Hitler in Berlin das Leben. Die Wehrmacht unterschri
 - Aufgabe: Welche Aussagen über den deutschen Machtbereich 1942 und das Land im Mai 1945 stimmen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Im Mai 1945 stand von den eroberten Ländern keines mehr unter deutscher Herrschaft, und Deutschland war besetzt. – Alle eroberten Gebiete und Verbündeten fehlen.
+  - ✓ Im Mai 1945 stand von den eroberten Ländern keines mehr unter deutscher Herrschaft, und Deutschland war besetzt. – Auf der Karte vom Mai 1945 fehlen alle eroberten Länder und alle Verbündeten.
   - ✗ Das Gebiet östlich von Oder und Neiße stand im Mai 1945 noch unter deutscher Verwaltung. – Die Rote Armee hatte es besetzt, es kam unter polnische und sowjetische Verwaltung.
-  - ✓ Rumänien und Bulgarien kämpften 1945 nicht mehr an der Seite des Reichs. – Beide wechselten 1944 die Seite.
-- Lösung: Im Mai 1945 stand von den eroberten Ländern keines mehr unter deutscher Herrschaft, und Deutschland war besetzt.; Rumänien und Bulgarien kämpften 1945 nicht mehr an der Seite des Reichs.
-- Erklärung: Die Karte zeigt den Zusammenbruch: erst fiel der Machtbereich zurück, dann Deutschland selbst.
+  - ✓ Rumänien und Bulgarien kämpften 1945 nicht mehr an der Seite Deutschlands. – Beide wechselten 1944 die Seite.
+- Lösung: Im Mai 1945 stand von den eroberten Ländern keines mehr unter deutscher Herrschaft, und Deutschland war besetzt.; Rumänien und Bulgarien kämpften 1945 nicht mehr an der Seite Deutschlands.
+- Erklärung: Die Karte zeigt den Zusammenbruch: Erst verlor Deutschland die eroberten Länder, dann wurde Deutschland selbst besetzt.
 - Link: [../?via=tutor#karte-vergleich](../?via=tutor#karte-vergleich)
 
 ### Aufgabe bedingungslos
 
-- Aufgabe: Was bedeutet „bedingungslose Kapitulation“ am 8. Mai 1945?
+- Aufgabe: Was bedeutete die „bedingungslose Kapitulation“ der Wehrmacht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Wehrmacht ergab sich ohne Bedingungen, und die Alliierten bestimmten, was geschah. – Es gab keinen Verhandlungsfrieden.
-  - ✗ Die Wehrmacht ergab sich, nachdem beide Seiten einen Waffenstillstand ausgehandelt hatten. – Es wurde nichts ausgehandelt.
-  - ✗ Deutschland und die Alliierten schlossen im Mai 1945 gemeinsam einen Friedensvertrag. – Die Kriegsfolgen regelte erst 1990 der Zwei-plus-Vier-Vertrag, der „Vertrag über die abschließende Regelung in bezug auf Deutschland“.
-- Lösung: Die Wehrmacht ergab sich ohne Bedingungen, und die Alliierten bestimmten, was geschah.
-- Erklärung: Das Wort sagt, dass der Besiegte nichts aushandeln kann.
+  - ✓ Sie ergab sich, ohne etwas fordern zu können, und die Alliierten bestimmten alles Weitere. – Bald darauf übernahmen die Alliierten die Regierung.
+  - ✗ Sie ergab sich, aber die deutsche Regierung durfte das Land weiter selbst verwalten. – Die Alliierten übernahmen am 5. Juni 1945 die Regierung.
+  - ✗ Sie ergab sich nur im Westen und durfte im Osten gegen die Rote Armee weiterkämpfen. – Sie unterschrieb auch in Berlin-Karlshorst und ergab sich damit auf allen Seiten.
+- Lösung: Sie ergab sich, ohne etwas fordern zu können, und die Alliierten bestimmten alles Weitere.
+- Erklärung: Der Besiegte kann nichts aushandeln. Die Alliierten wollten die Herrschaft des NS-Staats ganz beenden.
 - Link: [../?via=tutor#bedingungslos](../?via=tutor#bedingungslos)
 
 ### Aufgabe krieg-ueberall-aus

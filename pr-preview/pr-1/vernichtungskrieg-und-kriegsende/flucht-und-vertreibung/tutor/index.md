@@ -47,23 +47,25 @@ Warum Millionen Menschen am Ende des Krieges und danach ihre Heimat verlassen mu
 
 Diese Seite spricht von Gewalt, Tod und Verlust bei Flucht und Vertreibung. Wir zeigen keine Fotos von Toten.
 
-Nach dieser Seite kannst du erklären, warum Millionen Deutsche fliehen mussten oder vertrieben wurden und was das für sie bedeutete. Du baust auf dem Kriegsende von der Seite davor auf.
+Auf dieser Seite geht es darum, warum Millionen Deutsche am Ende des Krieges und danach ihre Heimat verloren. Danach kannst du erklären, was die Gründe waren und was das für die Menschen bedeutete. Du baust auf dem Kriegsende auf.
 
-**Flucht** heißt: Menschen verlassen ihre Heimat aus Angst, in der Regel bevor sie dazu gezwungen werden. **Vertreibung** heißt: Sie werden gezwungen zu gehen. Beides geschah, oft nacheinander. Die Karte zeigt Wege der Flucht und Vertreibung. Die Pfeile sind grob, wirkliche Wege waren viele.
+Sie verloren ihre Heimat auf zwei Arten, oft nacheinander. **Flucht** heißt: Menschen gehen aus Angst, meist bevor jemand sie dazu zwingt. **Vertreibung** heißt: Ein Staat oder eine Gruppe zwingt Menschen, ihre Heimat zu verlassen.
+
+Wohin gingen die Menschen, und woher wurden sie vertrieben? Die Karte zeigt es. Die Pfeile sind grob, in Wirklichkeit gab es viele Wege.
+
+Interaktiv: Karte von Mitteleuropa mit Fluchtwegen. Winter 1944/45: Flucht aus Ostpreußen über die Ostsee und über Land nach Westen sowie aus Schlesien nach Sachsen und Niedersachsen. Nach 1945: dazu die Vertreibung aus der Tschechoslowakei nach Bayern und die Vertreibung von Polen aus Ostpolen nach Schlesien.
 
 - **Vertreibung**: Das erzwungene Verlassen der Heimat. Menschen werden von Staaten oder Gruppen zum Gehen gezwungen.
 
-Interaktiv: Karte von Mitteleuropa mit Fluchtwegen. Winter 1944/45: Flucht aus Ostpreußen über die Ostsee und über Land nach Westen sowie aus Schlesien nach Sachsen und Niedersachsen. Nach 1945: dazu die Vertreibung aus der Tschechoslowakei nach Bayern und die Umsiedlung von Polen aus Ostpolen nach Schlesien.
-
 ### Ein Bericht von der Flucht
 
-Der Volkssturm war das letzte Aufgebot des NS-Staates: Männer und Jungen ohne Ausbildung mussten kämpfen. Im Januar 1945 wurde die Stadt Lyck in Ostpreußen geräumt. Eine Jugendliche oder ein Jugendlicher berichtet von der Flucht über das Frische Haff, eine Meeresbucht, die im Winter zugefroren war:
+Im Januar 1945 rückte die Rote Armee in Ostpreußen vor. Deshalb wurde die Stadt Lyck geräumt. Ein junger Mensch berichtet, wie die Familie floh. Der Vater musste bleiben, beim „Volkssturm“: So hieß das letzte Aufgebot, mit dem der NS-Staat Männer und Jungen fast ohne Ausbildung kämpfen ließ. Die Flucht führte über das Frische Haff, eine zugefrorene Meeresbucht, zur Nehrung, einem schmalen Streifen Land:
 
 > Am 21. Januar 1945 musste Lyck geräumt werden. Meine Mutter, meine Schwester und ich nahmen traurig Abschied von meinem Vater, der zum Volkssturm einberufen worden war, und auch von meinen Großeltern. […] Wir erreichten das Ufer des Frischen Haffs, verschnauften einige Minuten und marschierten dann weiter zur Nehrung auf der anderen Seite. Das Eis brach, und an manchen Stellen mussten wir uns mühsam durch 25 Zentimeter tiefes Wasser schleppen. Wir prüften die Eisfläche ständig mit Stöcken.
 >
 > – M. M. aus Lyck, Ostpreußen (anonymer Bericht), Bericht Nr. 20, in: The Expulsion of the German Population from the Territories East of the Oder-Neisse-Line, 1945
 
-Quellenkärtchen zum Bericht aus Lyck:
+Wer berichtet hier, wann, für wen und wozu? Quellenkärtchen zum Bericht aus Lyck:
 - Frage | Antwort
 - Was? | Ein Bericht über die Flucht über das Eis
 - Wer? | Eine Person aus Lyck, wohl eine Abiturientin oder ein Abiturient; der Name ist abgekürzt
@@ -76,13 +78,23 @@ Quellenkärtchen zum Bericht aus Lyck:
 
 ### Gründe und Zahlen
 
-**Die Flucht im Winter 1944/45** hatte Gründe: Die Rote Armee, das Heer der Sowjetunion, rückte vor, und die Menschen kannten die Gewalt der deutschen Besatzung im Osten. Sie fürchteten Rache, und viele sowjetische Soldaten verübten tatsächlich Gewalt, auch an Zivilisten. Die NS-Führung ließ viele Orte erst spät räumen. Trecks, das sind lange Züge von Menschen mit Pferdewagen, zogen bei strenger Kälte, Tausende starben.
+**Warum Menschen flohen.** Im Winter 1944/45 rückte die Rote Armee vor. Die Menschen fürchteten Rache, denn viele wussten von der Gewalt der deutschen Besatzung im Osten. Tatsächlich übten viele sowjetische Soldaten Gewalt aus, auch an Zivilisten. Manche wollten sich für die deutschen Verbrechen in ihrer Heimat rächen. Das erklärt die Gewalt, entschuldigt sie aber nicht.
 
-**Die Vertreibung** begann teils schon vor dem Ende der Kämpfe und teils „wild“, also ohne Beschluss. Später folgte sie auch Beschlüssen der Siegermächte, der Staaten, die den Krieg gewonnen hatten. In Potsdam im Juli 1945 verständigten sie sich darauf, dass Polen und die Tschechoslowakei die deutsche Bevölkerung aussiedeln durften. Dabei gab es Gewalt. Zugleich wurden Polen aus dem Osten, den die Sowjetunion behielt, nach Westen umgesiedelt, das heißt, sie mussten ihre Heimat verlassen und wurden anderswo angesiedelt.
+**Späte Räumung.** Die NS-Führung ließ viele Orte erst spät räumen, weil sie die Niederlage nicht zugeben wollte. Deshalb zogen die Menschen bei strenger Kälte los. Hätte Deutschland früher aufgegeben, hätten wahrscheinlich weniger Menschen mitten im Winter fliehen müssen. Sie zogen oft in Trecks, langen Zügen mit Pferdewagen. Tausende starben.
 
-**Zahlen:** Insgesamt verloren etwa 12 bis 14 Millionen Deutsche ihre Heimat. Die Schätzungen der Toten bei Flucht und Vertreibung reichen von etwa 0,5 bis 2 Millionen. Beides sind Schätzungen der Forschung (Überblicke: DHM, bpb). Ursache war der Krieg, den das Reich begonnen hatte. Das Leid der Vertriebenen war Unrecht. Es hebt nicht auf, was Deutsche anderen angetan haben.
+**Vertreibung.** Sie begann teils schon vor dem Ende der Kämpfe und teils „wild“, also ohne Beschluss. Polen und Tschechen hatten unter der deutschen Besatzung gelitten. Viele wollten deshalb nicht mehr mit Deutschen zusammenleben. Auch das erklärt die Gewalt, die es dabei gab, entschuldigt sie aber nicht.
 
-Bild: Schwarzweißfoto: Politiker und Militärs sitzen an einem großen runden Tisch in einem holzgetäfelten Saal, im Hintergrund hohe Fenster. Bildunterschrift: Die Delegationen der Siegermächte am Konferenztisch im Schloss Cecilienhof in Potsdam, Juli 1945. Hier wurde unter anderem über die Zukunft Deutschlands beraten.
+**Neue Grenzen.** Die Gebiete östlich der Flüsse Oder und Neiße hatten bisher zu Deutschland gehört. Nach dem Krieg verwalteten Polen und die Sowjetunion sie. Die Geflohenen durften nicht zurückkehren.
+
+**Beschlüsse der Alliierten.** Später folgte die Vertreibung auch Beschlüssen der Alliierten, die nun gesiegt hatten. In Potsdam im Juli 1945 verständigten sie sich darauf, dass die Deutschen Polen und die Tschechoslowakei verlassen mussten. Die Beschlüsse nannten das „Überführung“. Sie wollten damit neuen Streit zwischen den Völkern verhindern.
+
+**Polen aus dem Osten.** Weil die Sowjetunion den Osten Polens behielt, mussten auch viele Polen ihre Heimat verlassen. Man zwang sie, nach Westen zu ziehen, auch in bisher deutsche Gebiete. Nicht nur Deutsche verloren also ihre Heimat.
+
+**Zahlen.** Insgesamt verloren etwa 12 bis 14 Millionen Deutsche ihre Heimat. Die Schätzungen der Toten bei Flucht und Vertreibung reichen von etwa 0,5 bis 2 Millionen. Beides sind Schätzungen der Forschung (Überblicke: DHM, bpb).
+
+**Ursache und Unrecht.** Die Ursache war der Krieg, den Deutschland begonnen hatte. Trotzdem war das Leid der Vertriebenen Unrecht. Es hebt nicht auf, was Deutsche anderen angetan haben.
+
+Bild: Schwarzweißfoto: Politiker und Militärs sitzen an einem großen runden Tisch in einem holzgetäfelten Saal, im Hintergrund hohe Fenster. Bildunterschrift: Die Delegationen der Alliierten am Konferenztisch im Schloss Cecilienhof in Potsdam, Juli 1945. Hier wurde unter anderem über die Zukunft Deutschlands beraten.
 
 ### Übung
 
@@ -96,40 +108,50 @@ Bild: Schwarzweißfoto: Politiker und Militärs sitzen an einem großen runden T
 
 ### Was das heute bedeutet
 
-Aus der Erfahrung von Krieg, Verfolgung und Flucht entstand das Grundgesetz von 1949. Artikel 1 beginnt: „Die Würde des Menschen ist unantastbar.“ Artikel 3 verbietet, Menschen wegen ihrer Herkunft, ihres Glaubens oder ihrer Anschauungen zu benachteiligen. Orte wie das Museum Berlin-Karlshorst, in dem 1945 die Kapitulation unterzeichnet wurde, erinnern an das Kriegsende.
+**Das Grundgesetz.** Nach der Diktatur der Nationalsozialisten entstand 1949 das Grundgesetz. Es soll verhindern, dass ein Staat noch einmal so mit Menschen umgeht. Artikel 1 beginnt: „Die Würde des Menschen ist unantastbar.“ Artikel 3 verbietet, Menschen wegen ihrer Herkunft, ihres Glaubens oder ihrer Anschauungen zu benachteiligen.
+
+**Erinnern.** Auch Orte erinnern an das Kriegsende, zum Beispiel das Museum Berlin-Karlshorst. Dort wurde 1945 die Kapitulation unterzeichnet.
 
 - Aufgabe `gegenwart` (unten)
 
+- Aufgabe `flucht-erklaeren` (unten)
+
 ### Aufgabe lyck-bericht
 
-- Aufgabe: Was zeigt der Bericht aus Lyck, und was zeigt er nicht?
+- Aufgabe: Warum ist der Bericht aus Lyck eine Tradition und kein Überrest?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er zeigt, wie eine Familie die Flucht erlebte. Er ist sechs Jahre später aufgeschrieben und für eine Dokumentation gesammelt worden. – Das Kärtchen nennt Zeitpunkt und Zweck.
-  - ✗ Er zeigt, dass die Flucht für alle Flüchtlinge über das Eis führte. – Es gab viele Wege, die Karte zeigt mehrere.
-  - ✗ Er beweist, dass die Flüchtlinge selbst die Schuld am Krieg trugen. – Der Bericht sagt darüber nichts.
-- Lösung: Er zeigt, wie eine Familie die Flucht erlebte. Er ist sechs Jahre später aufgeschrieben und für eine Dokumentation gesammelt worden.
-- Erklärung: Ein Bericht zeigt ein Erleben. Die Ursachen der Flucht erklären die Gründe auf dieser Seite.
+  - ✓ Er wurde sechs Jahre später für eine Dokumentation aufgeschrieben. – Er wurde absichtlich für die Nachwelt festgehalten.
+  - ✗ Er entstand schon während der Flucht als Eintrag in ein Tagebuch. – Er wurde erst 1951 aufgeschrieben.
+  - ✗ Er stammt von jemandem, der die Flucht nur aus Erzählungen kannte. – Die Person hat die Flucht selbst erlebt.
+- Lösung: Er wurde sechs Jahre später für eine Dokumentation aufgeschrieben.
+- Erklärung: Ein Bericht zeigt ein Erleben. Zwischen Erlebnis und Aufschreiben können Jahre liegen.
 - Link: [../?via=tutor#lyck-bericht](../?via=tutor#lyck-bericht)
 
 ### Aufgabe fluchtgruende
 
-- Aufgabe: Welche Gründe führten im Winter 1944/45 zur Flucht aus den Ostgebieten?
+- Aufgabe: Welche Gründe führten im Winter 1944/45 zur Flucht aus den Gebieten im Osten?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Rote Armee rückte vor, und die Menschen fürchteten Rache. – Sie kannten die Gewalt des Krieges im Osten und erlebten sie nun selbst.
-  - ✗ Die Alliierten hatten im Sommer 1944 beschlossen, alle Deutschen im Osten auszusiedeln. – Die Konferenz von Potsdam war erst im Sommer 1945, nach der Flucht.
-  - ✓ Viele Menschen erlebten Gewalt von sowjetischen Soldaten und flohen deshalb. – Gewalt gegen Zivilisten war ein Grund und eine Erfahrung.
-- Lösung: Die Rote Armee rückte vor, und die Menschen fürchteten Rache.; Viele Menschen erlebten Gewalt von sowjetischen Soldaten und flohen deshalb.
-- Erklärung: Die Flucht kam vor der Vertreibung, und beide hatten verschiedene Gründe.
+  - ✓ Die Rote Armee rückte vor, und die Menschen fürchteten Rache. – Viele wussten von der Gewalt der deutschen Besatzung im Osten.
+  - ✗ Die Alliierten hatten in Potsdam schon beschlossen, dass alle gehen mussten. – Die Konferenz von Potsdam war erst im Sommer 1945.
+  - ✓ Viele sowjetische Soldaten übten Gewalt gegen Zivilisten aus. – Die Menschen flohen auch vor dieser Gewalt.
+  - ✗ Die NS-Führung ließ alle Orte frühzeitig und geordnet räumen. – Sie ließ viele Orte erst spät räumen.
+- Lösung: Die Rote Armee rückte vor, und die Menschen fürchteten Rache.; Viele sowjetische Soldaten übten Gewalt gegen Zivilisten aus.
+- Erklärung: Die Flucht kam vor den Beschlüssen der Alliierten. Flucht und Vertreibung hatten nicht dieselben Gründe.
 - Link: [../?via=tutor#fluchtgruende](../?via=tutor#fluchtgruende)
 
 ### Aufgabe weg-und-ort
 
-- Aufgabe: Welche Beschreibung gehört zu welchem Weg der Flucht oder Vertreibung?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Flucht über die Ostsee – Menschen aus Ostpreußen fuhren per Schiff nach Westen, etwa nach Schleswig-Holstein und Dänemark.; Flucht aus Schlesien – Menschen zogen aus Breslau und Umgebung nach Westen, zum Beispiel nach Sachsen.; Umsiedlung von Polen – Menschen aus Lemberg und Umgebung wurden nach Westen umgesiedelt, auch nach Schlesien.; Vertreibung aus der Tschechoslowakei – Deutsche aus Böhmen mussten nach Bayern und Sachsen.
-- Erklärung: Die Umsiedlung der Polen zeigt: Auch auf der anderen Seite verloren Menschen ihre Heimat.
+- Aufgabe: Welche Aussagen über die Wege von Flucht und Vertreibung stimmen?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Aus Ostpreußen flohen Menschen über die Ostsee und über Land nach Westen. – Die Karte zeigt beide Wege.
+  - ✗ Aus der Tschechoslowakei wurden Deutsche nach Osten in die Sowjetunion geschickt. – Sie mussten nach Westen, zum Beispiel nach Bayern.
+  - ✓ Polen aus dem Osten kamen auch in Gebiete, die vorher deutsch waren. – Zum Beispiel nach Schlesien.
+  - ✗ Aus Schlesien zogen die Menschen vor allem nach Osten, nach Ostpolen. – Sie zogen nach Westen.
+- Lösung: Aus Ostpreußen flohen Menschen über die Ostsee und über Land nach Westen.; Polen aus dem Osten kamen auch in Gebiete, die vorher deutsch waren.
+- Erklärung: Die meisten Wege führten nach Westen. Auch viele Polen verloren ihre Heimat.
 - Link: [../?via=tutor#weg-und-ort](../?via=tutor#weg-und-ort)
 
 ### Aufgabe ursache
@@ -137,29 +159,42 @@ Aus der Erfahrung von Krieg, Verfolgung und Flucht entstand das Grundgesetz von 
 - Aufgabe: Welche Aussage über Ursache und Bewertung von Flucht und Vertreibung ist richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie waren eine gerechte Strafe für alle Deutschen, die im Osten gelebt hatten. – Viele Betroffene waren Kinder oder hatten nichts verbrochen. Kollektive Strafe ist Unrecht.
-  - ✓ Sie waren Folge des Krieges, den das Reich begonnen hatte, und für die Betroffenen trotzdem Unrecht. – Beides gilt zugleich.
-  - ✗ Sie hatten mit dem Krieg nichts zu tun, sondern entstanden erst durch den Wiederaufbau. – Ohne den Krieg und die deutsche Besatzung hätte es sie nicht gegeben.
-- Lösung: Sie waren Folge des Krieges, den das Reich begonnen hatte, und für die Betroffenen trotzdem Unrecht.
+  - ✓ Ihre Ursache war der Krieg, den Deutschland begonnen hatte. Das Leid war trotzdem Unrecht. – Beides gilt zugleich.
+  - ✗ Ihre Ursache war der Krieg, den Deutschland begonnen hatte. Deshalb geschah den Menschen kein Unrecht. – Auch wer die Ursache kennt, darf das Leid Unrecht nennen: Viele Betroffene hatten nichts verbrochen.
+  - ✗ Ihre Ursache waren allein die Beschlüsse von Potsdam, mit denen die Flucht begann. – Die Flucht begann schon vor Potsdam.
+- Lösung: Ihre Ursache war der Krieg, den Deutschland begonnen hatte. Das Leid war trotzdem Unrecht.
 - Erklärung: Erklären heißt nicht entschuldigen, und das Leid der einen hebt das der anderen nicht auf.
 - Link: [../?via=tutor#ursache](../?via=tutor#ursache)
 
 ### Aufgabe eine-gruppe
 
-- Aufgabe: Nach dem Krieg wurden auch Polen aus ihrer Heimat im Osten umgesiedelt.
+- Aufgabe: Nach dem Krieg wurden auch Polen aus ihrer Heimat im Osten vertrieben.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt.
-- Erklärung: Viele Polen wurden aus dem Osten umgesiedelt, den die Sowjetunion behielt.
+- Erklärung: Viele Polen mussten den Osten verlassen, den die Sowjetunion behielt.
 - Link: [../?via=tutor#eine-gruppe](../?via=tutor#eine-gruppe)
 
 ### Aufgabe gegenwart
 
-- Aufgabe: Welcher Satz verbindet die Geschichte dieser App mit dem Grundgesetz?
+- Aufgabe: Welche Aussage über das Grundgesetz stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Artikel 1 regelt, wie der Bundeskanzler gewählt wird, und steht deshalb vorn. – Er enthält die Würde des Menschen, kein Wahlrecht.
-  - ✓ Artikel 1 stellt die Würde jedes Menschen an den Anfang, als Antwort auf die NS-Zeit. – Er steht bewusst am Anfang.
-  - ✗ Artikel 1 erlaubt dem Staat, Menschen aus Sicherheitsgründen ihre Rechte zu nehmen. – Die Würde ist unantastbar, auch für den Staat.
-- Lösung: Artikel 1 stellt die Würde jedes Menschen an den Anfang, als Antwort auf die NS-Zeit.
-- Erklärung: Das Grundgesetz wurde 1949 als Antwort auf die NS-Zeit geschrieben.
+  - ✓ Artikel 1 schützt die Würde jedes Menschen, auch gegen den Staat. – Die Würde ist unantastbar.
+  - ✗ Artikel 1 schützt die Würde aller, die einen deutschen Pass haben. – Er sagt „des Menschen“, also aller Menschen.
+  - ✗ Artikel 3 erlaubt Nachteile wegen der Herkunft, wenn die Mehrheit das will. – Artikel 3 verbietet das.
+- Lösung: Artikel 1 schützt die Würde jedes Menschen, auch gegen den Staat.
+- Erklärung: Das Grundgesetz wurde 1949 nach der NS-Diktatur geschrieben.
 - Link: [../?via=tutor#gegenwart](../?via=tutor#gegenwart)
+
+### Aufgabe flucht-erklaeren
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage der Menschen am Ende des Krieges war und was sie dazu brachte, aus ihrer Heimat zu fliehen oder andere daraus zu vertreiben. Was hätte sich von außen ändern müssen, damit die Menschen anders gehandelt hätten? Denke an Staaten und ihre Entscheidungen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Flucht: Die Rote Armee rückte vor, die Menschen fürchteten Rache und Gewalt. Quelle: [/vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/#gruende](../../../vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/#gruende)
+  - P2 (Inhalt) Vertreibung: Viele hatten unter der deutschen Besatzung gelitten, und die Alliierten stimmten zu. Quelle: [/vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/#gruende](../../../vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/#gruende)
+  - P3 (Inhalt) Von außen: Du nennst Entscheidungen von Staaten, vor allem den Krieg, den Deutschland begann. Quelle: [/vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/#gruende](../../../vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/#gruende)
+  - P4 (Form) Du begründest (weil …, deshalb …) und erklärst, ohne Gewalt zu entschuldigen.
+- Musterantwort: Am Ende des Krieges rückte die Rote Armee nach Westen vor. Viele Deutsche flohen, weil sie Rache und Gewalt fürchteten. Sie mussten oft mitten im Winter los, weil die NS-Führung die Orte erst spät räumen ließ. Andere wurden vertrieben. Viele Polen und Tschechen hatten unter der deutschen Besatzung gelitten und wollten nicht mehr mit Deutschen zusammenleben. Die Alliierten stimmten der Vertreibung zu, weil sie neuen Streit verhindern wollten. Auch Polen mussten ihre Heimat verlassen, weil die Sowjetunion den Osten Polens behielt. Anders wäre es vor allem gekommen, wenn Deutschland den Krieg nicht begonnen und im Osten keinen Vernichtungskrieg geführt hätte. Hätte Deutschland früher aufgegeben und die Orte rechtzeitig räumen lassen, wären wahrscheinlich weniger Menschen gestorben. Auch die Alliierten hätten anders entscheiden und der Vertreibung nicht zustimmen können. Das erklärt das Handeln, entschuldigt aber keine Gewalt.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#flucht-erklaeren](../?via=tutor#flucht-erklaeren)

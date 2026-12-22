@@ -45,27 +45,33 @@ Reading one date from three views and forming a reasoned judgement.
 
 **Key question of this chapter: Was 8 May 1945 a defeat or a liberation?**
 
-After this page you can say how people in Germany, in the Soviet Union and in Poland see the day, and justify your judgement. You build on the surrender from the page before.
+The answer depends on whom you ask, because people had experienced different things in the war. On this page you get to know their views. After it you can say how people in Germany, in the Soviet Union and in Poland see the day, and justify your judgement. You build on the surrender, which you already know.
 
-### Three views
+### Different views
 
-**View of the persecuted and the occupied:** For people whom the Nazi regime had persecuted, and for people in the resistance, the day was liberation. For Poland the German occupation ended, under which millions of people had been murdered. But Poland lost its areas in the east to the Soviet Union and came under Soviet influence. Liberation and new dependence lay close together.
+**View of the persecuted.** The Nazis had persecuted and murdered Jews, Sinti and Roma, political opponents and many others. For the survivors the day was liberation because the persecution ended.
 
-**Soviet view:** In the Soviet Union the victory over the German Reich was celebrated on 9 May. Because of the time difference the surrender was already after midnight there. The victory stood for the sacrifice of millions of people.
+**Polish view.** In Poland the German occupation ended, under which millions of people had been murdered. Nevertheless the country did not become really free. The Soviet Union kept Poland's areas in the east and made sure that communists who depended on it governed Poland. Liberation and new dependence lay close together.
 
-**German view:** For many Germans the day meant defeat, hunger, fear and loss in 1945. Others were relieved that the fighting ended.
+**Soviet view.** In the Soviet Union the victory over Germany was celebrated on 9 May, because due to the time difference it was already after midnight there at the surrender. The victory meant a lot to people, for millions had lost their lives for it.
+
+**German view.** Many Germans experienced the day as defeat in 1945. They were hungry and afraid and had lost a great deal. Some had also believed in Hitler. Others were relieved because the fighting ended.
+
+**Looking back.** Forty years later Federal President Richard von Weizsäcker spoke about this day in the Bundestag:
 
 > 8 May was a day of liberation. It freed all of us from the inhuman system of Nazi tyranny. […] We must not separate 8 May 1945 from 30 January 1933.
 >
 > – Richard von Weizsäcker, Speech in the Bundestag on the 40th anniversary of the end of the Second World War, 1985
 
-Source card for the speech of 1985:
+On 30 January 1933 Hitler became Reich Chancellor, that is, head of government. Weizsäcker means: the hardship of 1945 began with this dictatorship, not only with the end of the war.
+
+Who said this, when, for whom and to what end? Source card for the speech of 1985:
 - Question | Answer
 - What? | Three sentences from a speech
 - Who? | Richard von Weizsäcker, then Federal President
 - When? | 8 May 1985, forty years after the end of the war
 - For whom? | For the Bundestag and the public of the Federal Republic
-- Why? | He wanted to offer a shared view of 8 May: first liberation, and at the same time a reason to ask how the dictatorship came about.
+- Why? | He wanted to offer a shared view of 8 May: the day was first of all a liberation. At the same time it is a reason to ask how the dictatorship came about.
 - Remains or tradition? | Tradition: a later interpretation, not a source for what people felt in 1945
 
 ### Practice
@@ -82,32 +88,32 @@ Source card for the speech of 1985:
 
 ### Exercise sicht-und-aussage
 
-- Task: Which statement fits which view of 8 May?
+- Task: Which statement belongs to which view of 8 May?
 - Answer format: match each item on the left with one on the right
-- Solution: Soviet view – The victory is celebrated on 9 May and recalls the victims.; Polish view – The occupation ends, but the country loses the east and comes under Soviet influence.; View of the persecuted – The day ends the rule that persecuted them.; View of many Germans in 1945 – Defeat brings hunger, fear and loss, but also the end of the fighting.
+- Solution: Soviet view – The celebration comes a day later than in many other countries.; Polish view – Even afterwards one was not entirely free.; View of the persecuted – For those still alive, the danger to their lives ended.; View of many Germans in 1945 – Alongside hardship some also felt they could breathe again.
 - Explanation: The same date, different experiences. No view cancels the others.
 - Link: [../?via=tutor#sicht-und-aussage](../?via=tutor#sicht-und-aussage)
 
 ### Exercise jahre-diktatur
 
-- Task: Weizsäcker says one must not separate 8 May 1945 from 30 January 1933, the day Hitler became chancellor. How many full years lay in between?
+- Task: Weizsäcker wants 8 May 1945 to be seen together with the start of Hitler's dictatorship. How many full years lay between that start and the surrender?
 - Answer format: type a number (years)
 - Solution: 12 years
-- Explanation: Twelve full years: the dictatorship was the prehistory of the surrender.
+- Explanation: The dictatorship lasted twelve full years. It is the prehistory of the surrender.
 - Typical mistakes and what the app says:
   - 13: From January 1933 to May 1945 is twelve years and a little over three months, so twelve full years.
 - Link: [../?via=tutor#jahre-diktatur](../?via=tutor#jahre-diktatur)
 
 ### Exercise rede-einordnen
 
-- Task: What does Weizsäcker's speech of 1985 show as a source?
+- Task: Why did Weizsäcker give this speech in 1985?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It shows how the Federal President wanted to interpret 8 May in 1985, not what people felt in 1945. – The speech was given forty years later, a judgement in hindsight.
-  - ✗ It shows how people in Germany themselves experienced 8 May 1945. – The speech interprets the day. It does not claim everyone felt it so.
-  - ✗ It shows how the Allies judged the surrender in their reports in 1945. – The speech dates from 1985 and comes from the Federal Republic.
-- Solution: It shows how the Federal President wanted to interpret 8 May in 1985, not what people felt in 1945.
-- Explanation: The card asks "When?" and "For whom?": that is 1985 and the Federal Republic.
+  - ✓ He wanted to show that the day brought freedom and that one must ask how the dictatorship came about. – This is what the card says.
+  - ✗ He wanted to show that the Germans had already celebrated the day as liberation in 1945. – Many Germans experienced the day as a defeat in 1945.
+  - ✗ He wanted to recall that the hardship of the Germans began only with the surrender. – He says the opposite: one must not separate 1945 from 1933.
+- Solution: He wanted to show that the day brought freedom and that one must ask how the dictatorship came about.
+- Explanation: The speech is an interpretation in hindsight. It does not show what people felt in 1945.
 - Link: [../?via=tutor#rede-einordnen](../?via=tutor#rede-einordnen)
 
 ### Exercise urteilsbelege
@@ -115,10 +121,11 @@ Source card for the speech of 1985:
 - Task: Which pieces of evidence support the judgement "8 May was also a liberation"?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Nazi regime lost its power and persecuted no one any more. – For the persecuted it was the end of persecution.
-  - ✓ In Poland the German occupation ended. – The killing and terror of the occupation ended.
-  - ✗ Many Germans lost their homes in the east in 1945. – That is evidence of suffering, but it supports the judgement of defeat, not liberation.
-- Solution: The Nazi regime lost its power and persecuted no one any more.; In Poland the German occupation ended.
+  - ✓ The persecuted no longer had to fear the Nazis. – Their persecution ended.
+  - ✓ In Poland the German occupation ended. – The killing and terror of the occupiers ended.
+  - ✗ The Soviet Union kept the areas in the east of Poland. – That speaks against Poland becoming fully free.
+  - ✗ The surrender was signed in Berlin-Karlshorst. – That is a fact but says nothing about liberation.
+- Solution: The persecuted no longer had to fear the Nazis.; In Poland the German occupation ended.
 - Explanation: Evidence must fit the judgement it is meant to support.
 - Link: [../?via=tutor#urteilsbelege](../?via=tutor#urteilsbelege)
 
@@ -127,9 +134,9 @@ Source card for the speech of 1985:
 - Task: Which answer to the key question is best supported?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ For many Germans a defeat that at the same time freed them from dictatorship; for the persecuted and occupied countries above all a liberation. – The judgement distinguishes for whom and in what respect.
-  - ✗ A defeat for all Germans because Germany lost the war and was occupied. – That overlooks the persecuted and the people who suffered under the occupation.
-  - ✗ The same for everyone in Europe, namely the day the weapons fell silent. – The three views show differences.
-- Solution: For many Germans a defeat that at the same time freed them from dictatorship; for the persecuted and occupied countries above all a liberation.
+  - ✓ For many Germans a defeat that also freed them from dictatorship. For the persecuted above all a liberation. – The judgement distinguishes for whom and in what respect.
+  - ✗ For most Germans a liberation already in 1945, because Weizsäcker says so in his speech. – The speech is an interpretation of 1985, not evidence of what people felt in 1945.
+  - ✗ For Poland a complete liberation, for the Soviet Union above all the start of new unfreedom. – It was the other way round: Poland fell into new dependence, the Soviet Union celebrated victory.
+- Solution: For many Germans a defeat that also freed them from dictatorship. For the persecuted above all a liberation.
 - Explanation: A good judgement lets different things stand side by side and justifies its weighting.
 - Link: [../?via=tutor#urteil-kapitel](../?via=tutor#urteil-kapitel)
