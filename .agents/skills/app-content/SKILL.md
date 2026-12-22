@@ -5,7 +5,7 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-Explainer „Der Zweite Weltkrieg“ (Strang `geschichte/nationalsozialismus`), Repo `geschichte-zweiter-weltkrieg`. Deutsch und Englisch, beide vollständig. Regeln des Epics: `konzepte/epic/regeln.md` im Branch `vorgaben` (Nachtrag 5 gilt für alles, was Gewalt und Täter betrifft).
+Explainer „Der Zweite Weltkrieg“ (Strang `geschichte/nationalsozialismus`), Repo `geschichte-zweiter-weltkrieg`. Deutsch und Englisch, beide vollständig. Regeln des Epics: `konzepte/epic/regeln.md` im Branch `vorgaben` (Nachtrag 5 gilt für alles, was Gewalt und Täter betrifft, Nachtrag 6 für die Sprache).
 
 ## Curriculum
 
@@ -18,9 +18,11 @@ Kapitel 2 `vernichtungskrieg-und-kriegsende`: `vernichtungskrieg` (`vernichtungs
 
 ## Content structure
 
-Eine Seite: Abschnitte `einstieg` (Ziel, Karte oder Quelle), `quelle` oder `erklaerung`, `uebung` (mindestens vier Übungen verschiedener Art). Die erste Seite jedes Kapitels beginnt mit `ZeitstrahlAnzeige`. Kapitel 2 beginnt mit einem Hinweis in einem Satz, dass es um Gewalt und Mord geht. Höchstens 350 Wörter Lesetext je Seite.
+Eine Seite: Abschnitte `einstieg` (Ziel, Karte oder Quelle), `quelle` oder `erklaerung`, `uebung` (mindestens vier Übungen verschiedener Art). Die erste Seite jedes Kapitels beginnt mit `ZeitstrahlAnzeige` (davor ein Satz, welche Frage er beantwortet; `texte.ausschnitt` setzen). Kapitel 2 beginnt mit einem Hinweis in einem Satz, dass es um Gewalt und Mord geht. Möglichst höchstens 350 Wörter Lesetext je Seite; Verständlichkeit geht vor (Nachtrag 6), mehrere Seiten liegen darüber. Jedes Kapitel endet mit einer offenen Aufgabe (Lage und Gründe; was sich von außen hätte ändern müssen, bezogen auf Staaten, Bündnisse, Entscheidungen) mit Musterantwort.
 
 ## Terminology
+
+Sprache nach Wolf Schneider: ein Gedanke je Absatz, Zusammenhänge und Motive ausschreiben, vor Karte, Tabelle und Zeitstrahl ein Fragesatz, „Darstellung“ nur neben einer Quelle. Motive von Tätern und Soldaten nie entschuldigend. „Deutschland“ (einmal erklärt: damals „Deutsches Reich“), „Wehrmacht“, „Rote Armee“, „die Alliierten“.
 
 „Du“ (Deutsch) und „you“ (Englisch). Täterwörter („Lebensraum“, „Blitzkrieg“, „Volksgemeinschaft“) stehen in Anführungszeichen und werden erklärt. NS-Symbole erscheinen nie in eigenen Grafiken. Glossar: `definition`-Blöcke, je Begriff nur einmal (die Seite, die ihn zuerst erklärt). „Vertreibung“ und „Flucht“ werden unterschieden, Leid und Schuld nicht gegeneinander aufgerechnet.
 

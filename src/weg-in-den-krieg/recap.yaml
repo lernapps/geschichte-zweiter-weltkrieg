@@ -8,32 +8,49 @@ blocks:
   - type: text
     text:
       de: |
-        Kannst du das schon? **Ich kann die Grundgedanken der NS-Ideologie erklären, zum Beispiel „Rassenlehre“, „Führerprinzip“ und „Volksgemeinschaft“.** Diese Wörter der Nationalsozialisten stehen hier in Anführungszeichen: Sie sind keine Tatsachen, sondern eine Ideologie, die Menschen in „Wertvolle“ und „Minderwertige“ einteilte. Zu ihr gehörte auch der Wunsch nach „Lebensraum im Osten“.
+        Kannst du das schon? **Ich kann die Grundgedanken der NS-Ideologie erklären, zum Beispiel „Rassenlehre“, „Führerprinzip“ und „Volksgemeinschaft“.** Diese Wörter der Nationalsozialisten stehen hier in Anführungszeichen, weil sie keine Tatsachen beschreiben. Sie gehören zu einer Ideologie, die Menschen in „Wertvolle“ und „Minderwertige“ einteilte. Zu ihr gehörte auch der Wunsch nach „Lebensraum im Osten“: Deutsche sollten dort Land erobern und besiedeln, auf Kosten der Menschen, die dort lebten.
 
-        **Ich kann erklären, wie die Pariser Friedensverträge Europa neu ordneten und wozu der Völkerbund gegründet wurde.** Der Versailler Vertrag von 1919 begrenzte das deutsche Heer, entmilitarisierte das Rheinland und verbot den Zusammenschluss von Deutschland und Österreich. Der Völkerbund sollte den Frieden sichern.
+        **Ich kann erklären, wie die Pariser Friedensverträge Europa neu ordneten und wozu der Völkerbund gegründet wurde.** Zu diesen Verträgen gehört der Versailler Vertrag von 1919. Er begrenzte das deutsche Heer und verbot Soldaten im Rheinland. Er verbot auch, dass sich Deutschland und Österreich zusammenschlossen. Viele Deutsche hielten den Vertrag für ungerecht. Der Völkerbund, ein Zusammenschluss vieler Staaten, sollte den Frieden sichern.
       en: |
-        Can you do this already? **I can explain the main ideas of Nazi ideology, for example "racial theory", the "Führer principle" and the "people's community".** These words of the Nazis are in quotation marks here: they are not facts but an ideology that sorted people into "valuable" and "inferior". It also included the wish for "living space in the East".
+        Can you do this already? **I can explain the main ideas of Nazi ideology, for example "racial theory", the "Führer principle" and the "people's community".** These words of the Nazis are in quotation marks here because they do not describe facts. They belong to an ideology that sorted people into "valuable" and "inferior". It also included the wish for "living space in the East": Germans were to conquer and settle land there, at the cost of the people who lived there.
 
-        **I can explain how the Paris peace treaties reorganised Europe and why the League of Nations was founded.** The Treaty of Versailles of 1919 limited the German army, demilitarised the Rhineland and forbade Germany and Austria to unite. The League of Nations was meant to keep the peace.
+        **I can explain how the Paris peace treaties reorganised Europe and why the League of Nations was founded.** One of these treaties is the Treaty of Versailles of 1919. It limited the German army and forbade soldiers in the Rhineland. It also forbade Germany and Austria to unite. Many Germans thought the treaty was unjust. The League of Nations, an association of many states, was meant to keep the peace.
   - type: self-test
     question:
-      de: Was verbot der Versailler Vertrag Deutschland?
-      en: What did the Treaty of Versailles forbid Germany?
+      de: "Was verbot der Versailler Vertrag Deutschland?"
+      en: "What did the Treaty of Versailles forbid Germany?"
     options:
-      - text: { de: Ein großes Heer und den Zusammenschluss mit Österreich, en: A large army and union with Austria }
+      - text:
+          { de: "Ein großes Heer und den Zusammenschluss mit Österreich", en: "A large army and union with Austria" }
         correct: true
         info:
           {
-            de: "Ja: Das Heer wurde klein gehalten, und Deutschland durfte sich nicht mit Österreich vereinen.",
-            en: "Yes: the army was kept small, and Germany was not allowed to unite with Austria.",
+            de: "Ja: Das Heer wurde begrenzt, und Deutschland durfte sich nicht mit Österreich zusammenschließen.",
+            en: "Yes: the army was limited, and Germany was not allowed to unite with Austria.",
           }
-      - text: { de: Handel mit anderen Staaten, en: Trade with other states }
+      - text:
+          {
+            de: "Jedes eigene Heer und den Zusammenschluss mit Österreich",
+            en: "Any army of its own and union with Austria",
+          }
         correct: false
-        info: { de: "Der Handel war nicht verboten.", en: "Trade was not forbidden." }
+        info:
+          {
+            de: "Ein Heer durfte es geben, aber nur ein begrenztes.",
+            en: "There could be an army, but only a limited one.",
+          }
+      - text:
+          {
+            de: "Ein großes Heer und Soldaten an der Grenze zu Polen",
+            en: "A large army and soldiers on the border with Poland",
+          }
+        correct: false
+        info:
+          { de: "Das Verbot für Soldaten galt für das Rheinland.", en: "The ban on soldiers applied to the Rhineland." }
     right:
       {
-        de: "Das sind die Regeln, die Hitler später Schritt für Schritt brach.",
-        en: "These are the rules Hitler later broke step by step.",
+        de: "Das sind zwei der Regeln, die Hitler später Schritt für Schritt brach.",
+        en: "These are two of the rules that Hitler later broke step by step.",
       }
     wrong:
       {

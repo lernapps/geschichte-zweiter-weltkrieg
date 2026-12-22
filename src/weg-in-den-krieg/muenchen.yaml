@@ -16,20 +16,36 @@ blocks:
           de: |
             Nach dieser Seite kannst du das Münchner Abkommen beurteilen und dein Urteil mit Belegen begründen. Du baust auf der Karte der letzten Seite auf.
 
-            Am 29. und 30. September 1938 trafen sich in München Hitler, Mussolini, der britische Premier Chamberlain und der französische Premier Daladier. Sie beschlossen: Die Tschechoslowakei muss das **Sudetengebiet** an das Deutsche Reich abtreten. Die Tschechoslowakei war nicht eingeladen. Hitler hatte für den 1. Oktober einen Angriff geplant. Die Politik, einem Aggressor nachzugeben, um den Frieden zu retten, heißt **Appeasement** („Beschwichtigung“). Ein Foto der Teilnehmer (Bundesarchiv, Bild 183-R69173) kannst du im Bildportal des Bundesarchivs ansehen; wir zeigen es nicht, weil die Nutzungsrechte nicht geklärt sind.
+            **Hitlers Forderung.** 1938 verlangte Hitler das **Sudetengebiet** von der Tschechoslowakei. Er begründete das damit, dass dort viele deutschsprachige Menschen lebten. In Wahrheit wollte er die ganze Tschechoslowakei zerschlagen. Für den 1. Oktober hatte er einen Angriff geplant.
+
+            **Die Konferenz.** Am 29. und 30. September 1938 trafen sich in München vier Regierungschefs: Hitler, der italienische Diktator Mussolini, der britische Premierminister Chamberlain und der französische Premierminister Daladier. Hitler hatte vorher versichert, das Sudetengebiet sei seine letzte Gebietsforderung in Europa. Die vier beschlossen: Die Tschechoslowakei muss das Sudetengebiet an Deutschland abgeben. Die Tschechoslowakei selbst war nicht eingeladen.
+
+            **Das Nachgeben.** Großbritannien und Frankreich kamen Hitler entgegen, um den Frieden zu retten. Diese Politik heißt **Appeasement** („Beschwichtigung“).
+
+            Ein Foto der Teilnehmer (Bundesarchiv, Bild 183-R69173) kannst du im Bildportal des Bundesarchivs ansehen; wir zeigen es nicht, weil die Nutzungsrechte nicht geklärt sind.
           en: |
             After this page you can judge the Munich Agreement and support your judgement with evidence. You build on the map of the last page.
 
-            On 29 and 30 September 1938 Hitler, Mussolini, the British prime minister Chamberlain and the French prime minister Daladier met in Munich. They decided that Czechoslovakia had to hand the **Sudetenland** over to the German Reich. Czechoslovakia was not invited. Hitler had planned an attack for 1 October. The policy of giving in to an aggressor in order to save the peace is called **appeasement**. You can look at a photo of those taking part (Federal Archives, picture 183-R69173) in the picture portal of the German Federal Archives; we do not show it because the usage rights are not clear.
+            **Hitler's demand.** In 1938 Hitler demanded the **Sudetenland** from Czechoslovakia. His reason was that many German-speaking people lived there. In truth he wanted to break up the whole of Czechoslovakia. He had planned an attack for 1 October.
+
+            **The conference.** On 29 and 30 September 1938 four heads of government met in Munich: Hitler, the Italian dictator Mussolini, the British prime minister Chamberlain and the French prime minister Daladier. Hitler had given an assurance beforehand that the Sudetenland was his last territorial demand in Europe. The four decided that Czechoslovakia had to hand the Sudetenland over to Germany. Czechoslovakia itself was not invited.
+
+            **Giving in.** Britain and France gave way to Hitler in order to save the peace. This policy is called **appeasement**.
+
+            You can look at a photo of those taking part (Federal Archives, picture 183-R69173) in the picture portal of the German Federal Archives; we do not show it because the usage rights are not clear.
       - type: definition
         term: { de: Appeasement, en: Appeasement }
         explanation:
-          de: "Eine Politik, die einem Aggressor entgegenkommt, um einen Krieg zu vermeiden. Das englische Wort meint „beschwichtigen“."
-          en: 'A policy of giving way to an aggressor to avoid a war. The word means "calming down".'
+          de: "Eine Politik, die einem Aggressor, also einem Angreifer, entgegenkommt, um einen Krieg zu vermeiden. Das englische Wort meint „beschwichtigen“."
+          en: 'A policy of giving way to an aggressor, that is an attacker, to avoid a war. The word means "calming down".'
   - type: section
     id: quelle
     title: { de: Eine Quelle und drei Sichten, en: One source and three views }
     blocks:
+      - type: text
+        text:
+          de: "Als Chamberlain aus München zurückkam, sagte er vor seinem Amtssitz in London:"
+          en: "When Chamberlain came back from Munich, he said outside his official home in London:"
       - type: quote
         text:
           de: "Meine guten Freunde, zum zweiten Mal in unserer Geschichte ist aus Deutschland Friede in Ehren nach Downing Street zurückgekehrt. Ich glaube, es ist Friede für unsere Zeit."
@@ -48,6 +64,10 @@ blocks:
             en: "https://emersonkent.com/speeches/peace_in_our_time.htm",
           }
         licence: gemeinfrei
+      - type: text
+        text:
+          de: "Wer sagte das, zu wem und warum? Das Quellenkärtchen antwortet darauf."
+          en: "Who said this, to whom and why? The source card answers this."
       - type: table
         caption: { de: Quellenkärtchen zu Chamberlains Satz, en: Source card for Chamberlain's sentence }
         header:
@@ -72,19 +92,27 @@ blocks:
                 en: "He wanted to calm people and justify the agreement.",
               }
           - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
-            - { de: "Überrest: ein Zeugnis aus der Zeit selbst", en: "Remains: testimony from the time itself" }
+            - { de: "Überrest: eine Quelle aus der Zeit selbst", en: "Remains: a source from the time itself" }
       - type: text
         text:
           de: |
-            **Sicht Chamberlains:** Er wollte einen neuen Krieg wie 1914 verhindern. Großbritannien rüstete noch auf, und viele Briten waren kriegsmüde.
+            Warum handelten die Beteiligten so? Die folgenden Absätze zeigen ihre Lage und ihre Ziele.
 
-            **Sicht der Tschechoslowakei:** Sie hatte eine große Armee, starke Grenzbefestigungen und ein Bündnis mit Frankreich. Sie fühlte sich verraten und musste ihr Grenzgebiet mit den Befestigungen räumen.
+            **Sicht Chamberlains:** Er wollte unbedingt einen neuen Krieg wie den von 1914 verhindern, weil damals Millionen Menschen gestorben waren. Viele Briten waren deshalb gegen einen Krieg. Außerdem rüstete Großbritannien noch auf. Chamberlain hoffte, dass Hitler nach diesem Zugeständnis zufrieden sein würde.
+
+            **Sicht Frankreichs:** Frankreich war mit der Tschechoslowakei verbündet. Trotzdem gab Daladier nach, denn auch in Frankreich fürchteten viele einen neuen Krieg, und ohne Großbritannien wollte die Regierung nicht kämpfen.
+
+            **Sicht der Tschechoslowakei:** Sie hatte eine große Armee, starke Grenzbefestigungen und das Bündnis mit Frankreich. Weil ihr nun niemand helfen wollte, gab ihre Regierung nach. Sie fühlte sich verraten und musste das Grenzgebiet mit den Befestigungen räumen.
 
             **Sicht der Kritiker in Großbritannien:** Sie hielten das Abkommen für eine Niederlage, weil es Hitler nur stärker machte.
           en: |
-            **Chamberlain's view:** He wanted to prevent a new war like 1914. Britain was still arming, and many Britons were tired of war.
+            Why did those involved act in this way? The following paragraphs show their situation and their aims.
 
-            **Czechoslovakia's view:** It had a large army, strong border fortifications and an alliance with France. It felt betrayed and had to give up its border area with the fortifications.
+            **Chamberlain's view:** He very much wanted to prevent a new war like that of 1914, because millions of people had died then. For this reason many Britons were against a war. In addition, Britain was still arming. Chamberlain hoped that Hitler would be satisfied after this concession.
+
+            **France's view:** France was allied with Czechoslovakia. Nevertheless Daladier gave in, because in France too many feared a new war, and without Britain the government did not want to fight.
+
+            **Czechoslovakia's view:** It had a large army, strong border fortifications and the alliance with France. Because no one now wanted to help it, its government gave in. It felt betrayed and had to give up the border area with the fortifications.
 
             **View of critics in Britain:** They thought the agreement was a defeat because it only made Hitler stronger.
   - type: section
@@ -94,67 +122,79 @@ blocks:
       - type: single-choice
         id: chamberlain-einordnen
         text:
-          de: "Wie ist Chamberlains Satz als Quelle richtig einzuordnen?"
-          en: "How should Chamberlain's sentence be classified as a source?"
+          de: "Wozu sagte Chamberlain „Friede für unsere Zeit“?"
+          en: 'Why did Chamberlain say "peace for our time"?'
         options:
           - text:
               {
-                de: "Der Satz beweist, dass der Friede 1938 tatsächlich gesichert war.",
-                en: "The sentence proves that peace really was secured in 1938.",
-              }
-            correct: false
-            info: { de: "Elf Monate später begann der Krieg.", en: "Eleven months later the war began." }
-          - text:
-              {
-                de: "Der Satz zeigt, was Chamberlain 1938 hoffte und der Öffentlichkeit sagen wollte.",
-                en: "The sentence shows what Chamberlain hoped in 1938 and wanted to tell the public.",
+                de: "Er wollte die Briten beruhigen und das Abkommen rechtfertigen.",
+                en: "He wanted to calm the British and justify the agreement.",
               }
             correct: true
             info:
               {
-                de: "Eine Quelle zeigt die Sicht und Absicht ihres Verfassers.",
-                en: "A source shows its author's view and aim.",
+                de: "Er sprach zur Öffentlichkeit, und viele fürchteten einen Krieg.",
+                en: "He spoke to the public, and many feared a war.",
               }
           - text:
               {
-                de: "Der Satz ist die Zusammenfassung eines Historikers über die Ereignisse von 1938.",
-                en: "The sentence is a historian's summary of the events of 1938.",
+                de: "Er wollte Hitler warnen, dass Großbritannien beim nächsten Mal kämpft.",
+                en: "He wanted to warn Hitler that Britain would fight next time.",
+              }
+            correct: false
+            info: { de: "Die Sätze enthalten keine Warnung.", en: "The sentences contain no warning." }
+          - text:
+              {
+                de: "Er wollte die Briten darauf vorbereiten, dass bald ein Krieg kommt.",
+                en: "He wanted to prepare the British for a war that would come soon.",
               }
             correct: false
             info:
-              { de: "Es ist eine Rede von 1938, also eine Quelle.", en: "It is a speech of 1938, so it is a source." }
+              {
+                de: "Er sagte das Gegenteil: Er glaube an Frieden.",
+                en: "He said the opposite: that he believed in peace.",
+              }
         explanation:
-          de: "Die Frage „Für wen?“ auf dem Kärtchen zeigt: Er sprach zur Öffentlichkeit und wollte beruhigen."
-          en: 'The question "For whom?" on the card shows: he spoke to the public and wanted to reassure it.'
+          de: "Eine Quelle zeigt, was ihr Verfasser sagen wollte. Ob der Friede wirklich sicher war, zeigt sie nicht."
+          en: "A source shows what its author wanted to say. It does not show whether peace really was secure."
       - type: matching
         id: sichten-zuordnen
         text:
-          de: "Die Aussagen fassen die Sichten zusammen, es sind keine Zitate. Welche Sicht gehört zu welchem Argument?"
-          en: "The statements sum up the views, they are not quotations. Which view goes with which argument?"
+          de: "Welche Sicht gehört zu welchem Satz? Die Sätze sind keine Zitate, sie fassen die Sichten zusammen."
+          en: "Which view goes with which statement? The statements are not quotations, they sum up the views."
         pairs:
-          - left: { de: Sicht Chamberlains, en: Chamberlain's view }
+          - left: { de: "Sicht Chamberlains", en: "Chamberlain's view" }
             right:
               {
-                de: "Ein Krieg muss vermieden werden, solange Großbritannien nicht bereit ist.",
-                en: "A war must be avoided while Britain is not ready.",
+                de: "Wir brauchen Zeit, und vielleicht ist er danach zufrieden.",
+                en: "We need time, and perhaps he will be satisfied afterwards.",
               }
-          - left: { de: Sicht der Tschechoslowakei, en: Czechoslovakia's view }
+          - left: { de: "Sicht Frankreichs", en: "France's view" }
             right:
               {
-                de: "Wir hätten uns mit Armee und Befestigungen gewehrt, wurden aber nicht gefragt.",
-                en: "We would have defended ourselves with army and fortifications but were not asked.",
+                de: "Ohne unseren Partner ziehen wir nicht in den Kampf.",
+                en: "We will not go into battle without our partner.",
               }
-          - left: { de: Sicht der Kritiker in Großbritannien, en: View of critics in Britain }
+          - left: { de: "Sicht der Tschechoslowakei", en: "Czechoslovakia's view" }
             right:
-              { de: "Nachgeben macht den Angreifer nur stärker.", en: "Giving in only makes the aggressor stronger." }
+              {
+                de: "Uns wurde genommen, womit wir uns hätten schützen können.",
+                en: "We were robbed of what we could have protected ourselves with.",
+              }
+          - left: { de: "Sicht der Kritiker in Großbritannien", en: "View of critics in Britain" }
+            right:
+              {
+                de: "Wer heute nachgibt, hat es morgen mit einem Stärkeren zu tun.",
+                en: "Whoever gives in today will face a stronger man tomorrow.",
+              }
         distractors:
           - {
               de: "Frankreich und Großbritannien hätten sofort den Krieg erklären müssen.",
               en: "France and Britain should have declared war at once.",
             }
         explanation:
-          de: "Jede Sicht hat ihren Grund. Dass Hitler in München nur die Zusage brauchte, aber den Krieg wollte, sieht man erst im Rückblick."
-          en: "Each view has its reason. That Hitler only needed the promise but wanted war is clear only in hindsight."
+          de: "Jede Sicht hat ihren Grund. Erst im Rückblick sieht man deutlich, dass Hitler trotz seiner Versicherung mehr wollte."
+          en: "Each view has its reason. Only in hindsight is it clear that Hitler wanted more despite his assurance."
       - type: multiple-choice
         id: belege
         text:
@@ -195,53 +235,57 @@ blocks:
             correct: false
             info: { de: "Sie war nicht eingeladen.", en: "It was not invited." }
         explanation:
-          de: "Belege nennen Tatsachen, keine Meinungen."
-          en: "Evidence names facts, not opinions."
+          de: "Ein Beleg ist eine Tatsache, die ein Urteil stützt. Eine Meinung ist kein Beleg."
+          en: "Evidence is a fact that supports a judgement. An opinion is not evidence."
       - type: single-choice
         id: urteil
         text:
-          de: "Welcher Satz ist ein Urteil mit Beleg und nicht nur eine Behauptung?"
-          en: "Which sentence is a judgement with evidence and not just a claim?"
+          de: "Welcher Beleg passt zu dem Urteil „Man hätte Hitler 1938 vielleicht stoppen können“?"
+          en: 'Which evidence fits the judgement "Hitler could perhaps have been stopped in 1938"?'
         options:
           - text:
               {
-                de: "Man hätte Hitler stoppen können, denn er hielt das Abkommen schon im März 1939 nicht ein.",
-                en: "Hitler could have been stopped, because he did not keep the agreement as early as March 1939.",
+                de: "Die Tschechoslowakei hatte eine große Armee und starke Befestigungen.",
+                en: "Czechoslovakia had a large army and strong fortifications.",
               }
             correct: true
-            info:
-              { de: "Ein Urteil nennt eine belegbare Tatsache.", en: "A judgement names a fact that can be proved." }
+            info: { de: "Diese Tatsache macht Widerstand denkbar.", en: "This fact makes resistance conceivable." }
           - text:
               {
-                de: "Man hätte Hitler stoppen können, denn Chamberlain war ein schwacher Politiker.",
-                en: "Hitler could have been stopped, because Chamberlain was a weak politician.",
+                de: "In München trafen sich vier Regierungschefs zu einer Konferenz.",
+                en: "Four heads of government met for a conference in Munich.",
               }
             correct: false
             info:
               {
-                de: "Das ist eine Meinung über eine Person, kein Beleg.",
-                en: "That is an opinion about a person, not evidence.",
+                de: "Das stimmt, sagt aber nichts darüber, ob Widerstand möglich war.",
+                en: "That is true but says nothing about whether resistance was possible.",
               }
           - text:
               {
-                de: "Man hätte Hitler nicht stoppen können, denn so etwas gelingt nie.",
-                en: "Hitler could not have been stopped, because such things never work.",
+                de: "Hitler sprach in der Öffentlichkeit oft davon, dass er Frieden wolle.",
+                en: "Hitler often said in public that he wanted peace.",
               }
             correct: false
-            info: { de: "Das ist eine Behauptung ohne Beleg.", en: "That is a claim without evidence." }
+            info:
+              {
+                de: "Seine Worte zeigen nicht, ob man ihn hätte aufhalten können.",
+                en: "His words do not show whether he could have been stopped.",
+              }
         explanation:
-          de: "Ob man Hitler hätte stoppen können, ist unter Historikern umstritten. Ein gutes Urteil nennt Belege und ihre Grenzen."
-          en: "Historians disagree. A good judgement says what speaks for and what against."
+          de: "Ein Beleg ist eine Tatsache, die zum Urteil passt. Historiker streiten, ob man Hitler 1938 hätte stoppen können."
+          en: "Evidence is a fact that fits the judgement. Historians disagree whether Hitler could have been stopped in 1938."
       - type: ordering
         id: muenchen-ordnen
         text:
           de: "Ordne diese Ereignisse um das Münchner Abkommen von früh nach spät."
           en: "Put these events around the Munich Agreement in order, earliest first."
         items:
-          - { de: Hitler plant den Angriff auf die Tschechoslowakei, en: Hitler plans the attack on Czechoslovakia }
+          - { de: "„Anschluss“ Österreichs", en: '"Anschluss" of Austria' }
           - { de: Die Konferenz von München beschließt die Abtretung, en: The Munich conference decides on the cession }
-          - { de: Die Wehrmacht besetzt das Sudetengebiet, en: The army occupies the Sudetenland }
-          - { de: Die Wehrmacht besetzt Prag, en: The army occupies Prague }
+          - { de: Die Wehrmacht besetzt das Sudetengebiet, en: The Wehrmacht occupies the Sudetenland }
+          - { de: Die Wehrmacht besetzt Prag, en: The Wehrmacht occupies Prague }
+          - { de: Hitler-Stalin-Pakt, en: Hitler-Stalin Pact }
         explanation:
-          de: "Angriffsplan für den 1. Oktober 1938, Konferenz 29. und 30. September, Besetzung im Oktober, Prag im März 1939."
-          en: "Attack plan for 1 October 1938, conference 29 and 30 September, occupation in October, Prague in March 1939."
+          de: "Österreich kam im März 1938 an die Reihe. Die Konferenz tagte im September, die Besetzung folgte im Oktober, Prag im März 1939 und der Pakt im August 1939."
+          en: "Austria came first in March 1938. The conference met in September, the occupation followed in October, Prague in March 1939 and the pact in August 1939."

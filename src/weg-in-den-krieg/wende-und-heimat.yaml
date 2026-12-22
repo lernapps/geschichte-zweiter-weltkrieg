@@ -3,8 +3,8 @@ title:
   de: Die Wende und der Krieg zu Hause
   en: The turning point and the war at home
 description:
-  de: Warum sich der Krieg 1942 und 1943 drehte und was der Bombenkrieg für die Menschen bedeutete.
-  en: Why the war turned in 1942 and 1943 and what the bombing war meant for people.
+  de: Warum sich der Krieg 1942 und 1943 gegen Deutschland wendete und was der Bombenkrieg für die Menschen bedeutete.
+  en: Why the war turned against Germany in 1942 and 1943 and what the bombing war meant for people.
 competencies: [zweiter-weltkrieg]
 blocks:
   - type: section
@@ -21,13 +21,13 @@ blocks:
       - type: text
         text:
           de: |
-            Nach dieser Seite kannst du erklären, warum sich der Krieg gegen das Reich wendete, und du kennst eine Folge des Krieges für die Menschen in deutschen Städten. Du baust auf der Karte von 1942 auf.
+            Nach dieser Seite kannst du erklären, warum sich der Krieg gegen Deutschland wendete, und du kennst eine Folge des Krieges für die Menschen in deutschen Städten. Du baust auf der Karte von 1942 auf.
 
-            Auf der Karte war der deutsche Machtbereich 1942 am größten. Zwei Jahre später war er schon geschrumpft. **Warum?** Das fragst du nun.
+            1942 war der deutsche Machtbereich am größten. Zwei Jahre später war er schon stark geschrumpft. **Warum?** Darum geht es zuerst.
           en: |
-            After this page you can explain why the war turned against the Reich, and you know one consequence of the war for people in German cities. You build on the map of 1942.
+            After this page you can explain why the war turned against Germany, and you know one consequence of the war for people in German cities. You build on the map of 1942.
 
-            On the map the German sphere of power was largest in 1942. Two years later it had already shrunk. **Why?** That is what you ask now.
+            In 1942 the area under German power was at its largest. Two years later it had already shrunk a great deal. **Why?** That is the first question.
   - type: section
     id: wende
     title: { de: Mehrere Gründe, en: Several reasons }
@@ -35,50 +35,71 @@ blocks:
       - type: text
         text:
           de: |
-            Im Dezember 1941 griff Japan den Flottenstützpunkt Pearl Harbor an, vier Tage später erklärte das Reich den USA den Krieg. Damit stand eine Wirtschaft mit riesiger Industrie gegen das Reich. Im Winter 1942/43 schloss die Rote Armee, das Heer der Sowjetunion, die deutsche Armee in **Stalingrad** ein; sie ergab sich Anfang Februar 1943. Das Reich kämpfte nun an mehreren Fronten: in der Sowjetunion, in Nordafrika und Italien und ab Juni 1944 auch in der Normandie. Die Alliierten, so hießen die Gegner des Reichs, bauten mehr Flugzeuge, Panzer und Schiffe als das Reich.
+            **Die USA.** Im Dezember 1941 griff Japan, ein Verbündeter Deutschlands, den US-Flottenstützpunkt Pearl Harbor an. Vier Tage später erklärte Deutschland den USA den Krieg. Hitler stellte sich damit an die Seite Japans, weil er einen Krieg mit den USA ohnehin erwartete. Nun stand auch die riesige Industrie der USA gegen Deutschland.
+
+            **Stalingrad.** Im Winter 1942/43 schloss die Rote Armee, die Armee der Sowjetunion, eine deutsche Armee in der Stadt **Stalingrad** ein. Das eingeschlossene Gebiet nennt man **Kessel**. Die sowjetischen Soldaten verteidigten ihr eigenes Land. Die eingeschlossene Armee ergab sich Anfang Februar 1943.
+
+            **Mehrere Fronten.** Deutschland musste nun an mehreren Fronten zugleich kämpfen. Eine **Front** ist dort, wo sich die Armeen bekämpfen. Fronten gab es in der Sowjetunion, in Nordafrika und Italien und ab Juni 1944 auch in der Normandie in Frankreich.
+
+            **Mehr Waffen.** Die Gegner Deutschlands, die **Alliierten**, wollten Hitlers Herrschaft beenden. Sie bauten zusammen mehr Flugzeuge, Panzer und Schiffe als Deutschland.
           en: |
-            In December 1941 Japan attacked the naval base of Pearl Harbor, and four days later the Reich declared war on the USA. This put an economy with a huge industry against the Reich. In the winter of 1942/43 the Red Army, the army of the Soviet Union, encircled the German army in **Stalingrad**; it surrendered at the beginning of February 1943. The Reich now fought on several fronts: in the Soviet Union, in North Africa and Italy and from June 1944 also in Normandy. The Allies, as the Reich's opponents were called, built more aircraft, tanks and ships than the Reich.
+            **The USA.** In December 1941 Japan, an ally of Germany, attacked the US naval base of Pearl Harbor. Four days later Germany declared war on the USA. In this way Hitler took Japan's side, because he expected a war with the USA anyway. Now the huge industry of the USA also stood against Germany.
+
+            **Stalingrad.** In the winter of 1942/43 the Red Army, the army of the Soviet Union, encircled a German army in the city of **Stalingrad**. The encircled area is called a **pocket**. The Soviet soldiers were defending their own country. The encircled army surrendered at the beginning of February 1943.
+
+            **Several fronts.** Germany now had to fight on several fronts at once. A **front** is where the armies fight each other. There were fronts in the Soviet Union, in North Africa and Italy and from June 1944 also in Normandy in France.
+
+            **More weapons.** The opponents of Germany, the **Allies**, wanted to end Hitler's rule. Together they built more aircraft, tanks and ships than Germany.
       - type: multiple-choice
         id: wendegruende
         text:
-          de: "Welche Entwicklungen trugen dazu bei, dass sich der Krieg gegen das Reich wendete?"
-          en: "Which developments helped the war turn against the Reich?"
+          de: "Welche Entwicklungen trugen dazu bei, dass sich der Krieg gegen Deutschland wendete?"
+          en: "Which developments helped the war turn against Germany?"
         options:
-          - text: { de: "Der Kriegseintritt der USA nach Pearl Harbor", en: "The entry of the USA after Pearl Harbor" }
-            correct: true
-            info: { de: "Die Alliierten hatten nun viel mehr Industrie.", en: "The Allies now had much more industry." }
-          - text: { de: "Der Krieg an mehreren Fronten zugleich", en: "The war on several fronts at once" }
+          - text:
+              {
+                de: "Die USA traten nach Pearl Harbor in den Krieg ein.",
+                en: "The USA entered the war after Pearl Harbor.",
+              }
             correct: true
             info:
               {
-                de: "Das Reich musste Truppen und Material verteilen.",
-                en: "The Reich had to spread its troops and material.",
+                de: "Nun stand auch ihre riesige Industrie gegen Deutschland.",
+                en: "Now their huge industry also stood against Germany.",
               }
           - text:
               {
-                de: "Ein Verzicht der USA auf Waffenlieferungen an die Alliierten 1942",
-                en: "A US decision in 1942 to stop supplying weapons to the Allies",
+                de: "Deutschland musste an mehreren Fronten zugleich kämpfen.",
+                en: "Germany had to fight on several fronts at once.",
+              }
+            correct: true
+            info:
+              {
+                de: "Deutschland musste Truppen und Material verteilen.",
+                en: "Germany had to spread its troops and material.",
+              }
+          - text:
+              {
+                de: "Japan griff die Sowjetunion an und band so die Rote Armee.",
+                en: "Japan attacked the Soviet Union and so tied up the Red Army.",
               }
             correct: false
             info:
               {
-                de: "Im Gegenteil: Die USA lieferten viel Material.",
-                en: "On the contrary: the USA supplied a great deal of material.",
+                de: "Japan griff die USA an, nicht die Sowjetunion.",
+                en: "Japan attacked the USA, not the Soviet Union.",
               }
-          - text: { de: "Die Niederlage der Armee in Stalingrad", en: "The defeat of the army at Stalingrad" }
+          - text:
+              { de: "Eine deutsche Armee ergab sich in Stalingrad.", en: "A German army surrendered at Stalingrad." }
             correct: true
-            info:
-              {
-                de: "Sie war ein Wendepunkt im Osten, aber nicht der einzige.",
-                en: "It was a turning point in the east, but not the only one.",
-              }
+            info: { de: "Das war ein Grund, aber nicht der einzige.", en: "That was one reason, but not the only one." }
         explanation:
-          de: "Stalingrad allein entschied den Krieg nicht. Mehrere Gründe wirkten zusammen."
-          en: "Stalingrad alone did not decide the war. Several reasons worked together."
+          de: "Stalingrad allein entschied den Krieg nicht, denn mehrere Gründe wirkten zusammen."
+          en: "Stalingrad alone did not decide the war, because several reasons worked together."
       - type: text
         text:
-          de: "Wie erlebte ein Soldat den Winter an der Wolga? Ein Brief nach Weihnachten 1942:"
-          en: "How did a soldier experience the winter on the Volga? A letter after Christmas 1942:"
+          de: "Wie erlebte ein deutscher Soldat den Winter in Stalingrad an der Wolga, einem großen Fluss? Er gehörte zu der Armee, die die Sowjetunion überfallen hatte. Nach Weihnachten 1942 schrieb er in einem Brief:"
+          en: "How did a German soldier experience the winter in Stalingrad on the Volga, a large river? He belonged to the army that had invaded the Soviet Union. After Christmas 1942 he wrote in a letter:"
       # reading-text
       - type: quote
         text:
@@ -102,6 +123,10 @@ blocks:
             en: "Printed in Aus Politik und Zeitgeschichte B 52/1955, p. 796, https://www.bpb.de/system/files/apuz_files/1955-52/APuZ_1955_52.pdf; short quotation under § 51 of the German copyright act; English: own translation",
           }
         licence: Zitat
+      - type: text
+        text:
+          de: "Wie weit kann man diesem Brief trauen? Das Quellenkärtchen gibt Hinweise."
+          en: "How far can one trust this letter? The source card gives clues."
       - type: table
         caption: { de: "Quellenkärtchen zum Stalingrad-Brief", en: "Source card for the Stalingrad letter" }
         header:
@@ -121,7 +146,10 @@ blocks:
           - - { de: "Für wen?", en: "For whom?" }
             - { de: "Für seine Familie zu Hause", en: "For his family at home" }
           - - { de: "Warum?", en: "Why?" }
-            - { de: "Er wollte berichten und die Seinen beruhigen.", en: "He wanted to report and to calm his family." }
+            - {
+                de: "Er wollte berichten und seine Familie beruhigen.",
+                en: "He wanted to report and to calm his family.",
+              }
           - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
             - {
                 de: "Überrest, aber mit Vorbehalt: Die Briefe wurden beschlagnahmt, Anschrift und Absender entfernt. Die Sammlung „Letzte Briefe aus Stalingrad“ wurde von Herausgebern ausgewählt und bearbeitet, ihre Echtheit ist umstritten.",
@@ -130,14 +158,22 @@ blocks:
       - type: definition
         term: { de: Alliierte, en: Allies }
         explanation:
-          de: "Die Gegner des Deutschen Reichs im Zweiten Weltkrieg, vor allem Großbritannien, die Sowjetunion und die USA."
-          en: "The opponents of the German Reich in the Second World War, above all Britain, the Soviet Union and the USA."
+          de: "Die Gegner Deutschlands im Zweiten Weltkrieg, vor allem Großbritannien, die Sowjetunion und die USA."
+          en: "The opponents of Germany in the Second World War, above all Britain, the Soviet Union and the USA."
       - type: text
         text:
           de: |
-            **Der Krieg kam nach Hause.** Britische Flugzeuge bombten schon seit 1940 deutsche Städte, ab 1942 mit amerikanischer Hilfe massiv, um die Industrie zu treffen und die Menschen zu zermürben. Im Juli 1943 zerstörte der Feuersturm große Teile Hamburgs. Dresden wurde im Februar 1945 angegriffen; die Historikerkommission der Stadt schätzte 2010, dass dabei etwa 18 000 bis 25 000 Menschen starben. Insgesamt starben im Bombenkrieg in Deutschland nach Schätzungen der Forschung etwa 350 000 bis 600 000 Menschen. Zuvor hatte die deutsche Luftwaffe selbst Städte bombardiert, darunter Warschau, Rotterdam, Coventry und London.
+            **Der Krieg kam nach Hause.** Zuerst hatte die deutsche Luftwaffe Städte in anderen Ländern bombardiert, darunter Warschau, Rotterdam, Coventry und London.
+
+            Britische Flugzeuge bombten seit 1940 auch deutsche Städte. Ab 1942 griffen sie viel stärker an, später zusammen mit den Amerikanern. So wollten die Alliierten die Rüstungsindustrie treffen und den Menschen den Mut zum Weiterkämpfen nehmen.
+
+            Im Juli 1943 zerstörte ein Feuersturm große Teile Hamburgs. Dresden wurde im Februar 1945 angegriffen. Die Historikerkommission der Stadt schätzte 2010, dass dabei etwa 18 000 bis 25 000 Menschen starben. Im Bombenkrieg starben in Deutschland nach Schätzungen der Forschung insgesamt etwa 350 000 bis 600 000 Menschen.
           en: |
-            **The war came home.** British aircraft had bombed German cities since 1940, from 1942 massively and with American help, to hit industry and wear people down. In July 1943 a firestorm destroyed large parts of Hamburg. Dresden was attacked in February 1945; the city's commission of historians estimated in 2010 that about 18,000 to 25,000 people died there. In all, an estimated 350,000 to 600,000 people died in the bombing war in Germany. Before that the German air force had itself bombed cities, among them Warsaw, Rotterdam, Coventry and London.
+            **The war came home.** First the German air force had bombed cities in other countries, among them Warsaw, Rotterdam, Coventry and London.
+
+            British aircraft bombed German cities too from 1940. From 1942 they attacked much more heavily, later together with the Americans. In this way the Allies wanted to hit the arms industry and take away people's will to go on fighting.
+
+            In July 1943 a firestorm destroyed large parts of Hamburg. Dresden was attacked in February 1945. The city's commission of historians estimated in 2010 that about 18,000 to 25,000 people died there. In all, an estimated 350,000 to 600,000 people died in the bombing war in Germany.
       - type: text
         text:
           de: "Eine Hamburgerin schrieb ihren Kindern über einen Angriff im Sommer 1943:"
@@ -146,7 +182,7 @@ blocks:
       - type: quote
         text:
           de: "In der Nacht vom Dienstag auf Mittwoch war nämlich wieder ein ganz schwerer Terrorangriff, mir schien er noch viel fürchterlicher als der am Sonnabend. […] Das Licht ging sofort aus, und wir saßen erst im Dunkeln, dann bei einem flackernden Lichtchen, alle mit nassen Tüchern um Nase und Mund, und das Getöse war derartig, die Einschläge so unausgesetzt, daß das ganze Haus wackelte und Mörtel herunterrieselte und Scheiben klirrten. […] Ich habe noch nie solche richtige Todesangst empfunden, solche Todesnähe."
-          en: 'In the night from Tuesday to Wednesday there was another very heavy "terror raid", it seemed to me even much more terrible than the one on Saturday. […] The light went out at once, and we sat first in the dark, then by a flickering little light, all with wet cloths around nose and mouth, and the din was such, the impacts so incessant, that the whole house shook and mortar trickled down and windowpanes rattled. […] I have never felt such real fear of death, such nearness of death.'
+          en: "In the night from Tuesday to Wednesday there was another very heavy terror raid, it seemed to me even much more terrible than the one on Saturday. […] The light went out at once, and we sat first in the dark, then by a flickering little light, all with wet cloths around nose and mouth, and the din was such, the impacts so incessant, that the whole house shook and mortar trickled down and windowpanes rattled. […] I have never felt such real fear of death, such nearness of death."
         origin:
           author: { de: "Mathilde Wolff-Mönckeberg", en: "Mathilde Wolff-Mönckeberg" }
           work:
@@ -161,6 +197,10 @@ blocks:
             en: "Briefe, die sie nicht erreichten, ed. Ruth Evans, Hamburg 1980, pp. 91–92, after https://germanhistorydocs.org/de/deutschland-nationalsozialismus-1933-1945/ghdi:document-1588; short quotation under § 51 of the German copyright act, not under a free licence; English: own translation",
           }
         licence: Zitat
+      - type: text
+        text:
+          de: "Wer schrieb hier, für wen und warum? Das Quellenkärtchen antwortet darauf."
+          en: "Who wrote this, for whom and why? The source card answers this."
       - type: table
         caption: { de: "Quellenkärtchen zum Brief aus Hamburg", en: "Source card for the letter from Hamburg" }
         header:
@@ -191,13 +231,16 @@ blocks:
                 en: 'She recorded what she had experienced. "Terror raid" is her word, not ours.',
               }
           - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
-            - { de: "Überrest: ein persönliches Zeugnis aus der Zeit", en: "Remains: a personal witness from the time" }
+            - {
+                de: "Überrest: ein persönliches Zeugnis aus der Zeit",
+                en: "Remains: a personal testimony from the time",
+              }
       - type: note
         title: { de: Zahlen, en: Numbers }
         blocks:
           - type: text
             text:
-              de: "Alle Zahlen sind Schätzungen der Forschung und hängen davon ab, wen man zählt; Überblicke bieten das Lebendige Museum Online (LeMO) des Deutschen Historischen Museums und die Bundeszentrale für politische Bildung. Quelle für Dresden: Abschlussbericht der Historikerkommission zur Zahl der Opfer der Luftangriffe auf Dresden, 2010."
+              de: "Alle Zahlen sind Schätzungen der Forschung. Sie hängen davon ab, wen man zählt. Überblicke bieten das Lebendige Museum Online (LeMO) des Deutschen Historischen Museums und die Bundeszentrale für politische Bildung. Quelle für Dresden: Abschlussbericht der Historikerkommission zur Zahl der Opfer der Luftangriffe auf Dresden, 2010."
               en: "All numbers are estimates by researchers and depend on whom one counts; overviews are given by LeMO of the German Historical Museum and the Federal Agency for Civic Education. Source for Dresden: final report of the commission of historians on the number of victims of the air raids on Dresden, 2010."
   - type: section
     id: uebung
@@ -206,71 +249,63 @@ blocks:
       - type: single-choice
         id: stalingrad-brief-einordnen
         text:
-          de: "Was kann man aus dem Stalingrad-Brief sicher ableiten und was nicht?"
-          en: "What can you safely conclude from the Stalingrad letter and what not?"
+          de: "Warum muss man beim Brief aus Stalingrad besonders vorsichtig sein?"
+          en: "Why must one be especially careful with the letter from Stalingrad?"
         options:
           - text:
               {
-                de: "Wie ein Soldat im Kessel schrieb, wenn er die Familie beruhigen wollte. Ob die Sammlung unverändert ist, bleibt wegen der Bearbeitung offen.",
-                en: "How a soldier in the pocket wrote when he wanted to calm his family. Whether the collection is unchanged remains open because of the editing.",
+                de: "Herausgeber haben die Briefe ausgewählt und bearbeitet, die Echtheit ist umstritten.",
+                en: "Editors selected and edited the letters, and their authenticity is disputed.",
               }
             correct: true
-            info:
-              {
-                de: "Quellenkritik fragt nach Urheber, Weg der Überlieferung und Absicht.",
-                en: "Source criticism asks about author, the path of transmission and purpose.",
-              }
+            info: { de: "Das steht in der letzten Zeile des Kärtchens.", en: "This is in the last line of the card." }
           - text:
               {
-                de: "Wie die Lage in Stalingrad wirklich war, denn ein Brief aus dem Kessel kann nicht irren.",
-                en: "What the situation in Stalingrad was really like, because a letter from the pocket cannot be wrong.",
+                de: "Der Soldat schrieb den Brief erst viele Jahre nach dem Krieg aus der Erinnerung.",
+                en: "The soldier wrote the letter from memory many years after the war.",
               }
             correct: false
-            info:
-              {
-                de: "Ein Brief zeigt nur die Sicht und Absicht des Schreibenden, und dieser wollte beruhigen.",
-                en: "A letter shows only the view and purpose of the writer, and he wanted to calm.",
-              }
+            info: { de: "Er schrieb ihn nach Weihnachten 1942.", en: "He wrote it after Christmas 1942." }
           - text:
               {
-                de: "Dass alle Soldaten in Stalingrad zu Weihnachten warm und gut versorgt waren.",
-                en: "That all soldiers in Stalingrad were warm and well supplied at Christmas.",
+                de: "Der Soldat richtete den Brief an seine Vorgesetzten, die ihn loben sollten.",
+                en: "The soldier addressed the letter to his superiors so that they would praise him.",
               }
             correct: false
-            info: { de: "Ein einzelner Brief sagt nichts über alle.", en: "A single letter says nothing about all." }
+            info: { de: "Er schrieb an seine Familie.", en: "He wrote to his family." }
         explanation:
-          de: "Die Kärtchenzeile „Überrest oder Tradition?“ hält den Vorbehalt fest: Die Auswahl der Briefe ist von Herausgebern gemacht, die Echtheit der Sammlung ist umstritten."
-          en: 'The card line "Remains or tradition?" notes the reservation: the letters were selected by editors, and the authenticity of the collection is disputed.'
+          de: "Quellenkritik fragt, wer schrieb, für wen und auf welchem Weg der Text zu uns kam."
+          en: "Source criticism asks who wrote, for whom, and how the text reached us."
       - type: single-choice
         id: hamburg-brief
         text:
-          de: "Was zeigt der Brief aus Hamburg über den Bombenkrieg?"
-          en: "What does the letter from Hamburg show about the bombing war?"
+          de: "Was weiß man über den Brief aus Hamburg?"
+          en: "What do we know about the letter from Hamburg?"
         options:
           - text:
               {
-                de: "Wie ein Mensch einen Angriff erlebte: Angst, Dunkelheit und ein Haus, das wackelte.",
-                en: "How one person experienced a raid: fear, darkness and a house that shook.",
+                de: "Die Schreiberin richtete ihn an ihre Kinder, er wurde aber nie abgeschickt.",
+                en: "The writer addressed it to her children, but it was never sent.",
               }
             correct: true
-            info: { de: "Es ist ein persönliches Zeugnis.", en: "It is a personal witness." }
+            info: { de: "So steht es auf dem Kärtchen.", en: "This is what the card says." }
           - text:
               {
-                de: "Wie viele Menschen Hamburg 1943 insgesamt verloren hat.",
-                en: "How many people Hamburg lost in all in 1943.",
+                de: "Die Schreiberin verfasste ihn Jahre nach dem Krieg für ein Geschichtsbuch.",
+                en: "The writer composed it years after the war for a history book.",
               }
             correct: false
-            info: { de: "Der Brief nennt keine Zahlen.", en: "The letter names no numbers." }
+            info: { de: "Sie schrieb im Sommer 1943.", en: "She wrote in the summer of 1943." }
           - text:
               {
-                de: "Welche Stadtteile die Flugzeuge trafen und warum.",
-                en: "Which districts the aircraft hit and why.",
+                de: "Die Schreiberin ließ ihn in der Zeitung drucken, um anderen Mut zu machen.",
+                en: "The writer had it printed in the newspaper to encourage others.",
               }
             correct: false
-            info: { de: "Darüber sagt der Brief nichts.", en: "The letter says nothing about that." }
+            info: { de: "Er war für ihre Kinder bestimmt.", en: "It was meant for her children." }
         explanation:
-          de: "Ein Zeugnis zeigt Erleben, keine Statistik. Beides zusammen gibt ein genaueres Bild."
-          en: "A witness shows experience, not statistics. Both together give a more exact picture."
+          de: "Ein persönliches Zeugnis zeigt, was ein Mensch erlebte. Wie viele betroffen waren, zeigt es nicht."
+          en: "A personal testimony shows what one person experienced. It does not show how many were affected."
       - type: ordering
         id: wendepunkte
         text:
@@ -320,42 +355,40 @@ blocks:
             correct: false
             info:
               {
-                de: "Sie begannen früher und trafen viele Zivilisten.",
-                en: "They began earlier and hit many civilians.",
+                de: "Sie begannen früher und trafen viele Menschen, die nicht kämpften.",
+                en: "They began earlier and hit many people who were not fighting.",
               }
         explanation:
-          de: "Das Leid der Zivilbevölkerung ist real und wird nicht gegen das Leid anderer aufgerechnet."
-          en: "The suffering of the civilian population is real and is not set against the suffering of others."
+          de: "Das Leid der Menschen in den bombardierten Städten ist wirklich geschehen. Man rechnet es nicht gegen das Leid anderer auf."
+          en: "The suffering of the people in the bombed cities really happened. It is not set against the suffering of others."
       - type: matching
         id: ereignis-und-bedeutung
         text:
-          de: "Welche Bedeutung hatte das Ereignis für den Kriegsverlauf?"
-          en: "What did the event mean for the course of the war?"
+          de: "Was geschah an welchem Ort?"
+          en: "What happened at which place?"
         pairs:
-          - left: { de: Kriegseintritt der USA, en: Entry of the USA }
+          - left: { de: "Pearl Harbor", en: "Pearl Harbor" }
             right:
               {
-                de: "Die Alliierten erhielten die Industrie einer Großmacht.",
-                en: "The Allies gained the industry of a great power.",
+                de: "Ein Angriff, nach dem Deutschland einem weiteren Staat den Krieg erklärte.",
+                en: "An attack after which Germany declared war on one more state.",
               }
-          - left: { de: Stalingrad, en: Stalingrad }
+          - left: { de: "Stalingrad", en: "Stalingrad" }
+            right: { de: "Eine eingeschlossene Armee gab auf.", en: "An encircled army gave up." }
+          - left: { de: "Hamburg", en: "Hamburg" }
             right:
               {
-                de: "Eine deutsche Armee ergab sich, der Vormarsch im Osten war gebrochen.",
-                en: "A German army surrendered, the advance in the east was broken.",
+                de: "Im Sommer 1943 zerstörte ein Feuersturm große Teile der Stadt.",
+                en: "In the summer of 1943 a firestorm destroyed large parts of the city.",
               }
-          - left: { de: Landung in der Normandie, en: Landing in Normandy }
+          - left: { de: "Dresden", en: "Dresden" }
             right:
               {
-                de: "Im Westen entstand eine zweite Front gegen das Reich.",
-                en: "A second front against the Reich arose in the west.",
+                de: "Im Februar 1945 starben bei Luftangriffen etwa 18 000 bis 25 000 Menschen.",
+                en: "In February 1945 about 18,000 to 25,000 people died in air raids.",
               }
-          - left: { de: Feuersturm in Hamburg, en: Firestorm in Hamburg }
-            right:
-              {
-                de: "Der Krieg erreichte die Zivilbevölkerung in den deutschen Städten.",
-                en: "The war reached the civilian population in the German cities.",
-              }
+        distractors:
+          - { de: "Hier landeten die Alliierten im Juni 1944.", en: "The Allies landed here in June 1944." }
         explanation:
-          de: "Zusammen zeigen die Ereignisse, wie sich die Kräfte verschoben."
-          en: "Together the events show how the balance of forces shifted."
+          de: "Die Orte zeigen, wie sich der Krieg wendete und wie er nach Deutschland kam."
+          en: "The places show how the war turned and how it came to Germany."

@@ -23,11 +23,19 @@ blocks:
           de: |
             Nach dieser Seite kannst du erklären, wie die USA in den Krieg eintraten und wie der Krieg in Asien endete. Du baust auf der Seite zur Wende auf.
 
-            Japan führte schon seit 1937 Krieg gegen China und hatte weite Teile des Landes besetzt. Es verbündete sich mit dem Deutschen Reich und Italien (**Achsenmächte**). Am 7. Dezember 1941 griff Japan den Flottenstützpunkt Pearl Harbor auf Hawaii an.
+            **Japan und China.** Japan wollte über Ostasien herrschen und brauchte dafür Rohstoffe. Deshalb führte es seit 1937 Krieg gegen China und hatte weite Teile des Landes besetzt. Die Menschen in China wehrten sich.
+
+            **Die Verbündeten.** Japan verbündete sich mit Deutschland und Italien. Die drei nannte man **Achsenmächte**.
+
+            **Der Angriff.** Die USA waren gegen Japans Eroberungen und lieferten Japan 1941 kein Öl mehr. Die japanische Führung wollte trotzdem weiter erobern. Sie wollte die Flotte der USA ausschalten, ehe diese eingreifen konnte. Deshalb griff Japan am 7. Dezember 1941 den Flottenstützpunkt Pearl Harbor auf Hawaii an.
           en: |
             After this page you can explain how the USA entered the war and how the war in Asia ended. You build on the page on the turning point.
 
-            Japan had been at war with China since 1937 and had occupied large parts of the country. It allied itself with the German Reich and Italy (the **Axis powers**). On 7 December 1941 Japan attacked the naval base of Pearl Harbor in Hawaii.
+            **Japan and China.** Japan wanted to rule East Asia and needed raw materials for this. So it had been at war with China since 1937 and had occupied large parts of the country. The people in China fought back.
+
+            **The allies.** Japan allied itself with Germany and Italy. The three were called the **Axis powers**.
+
+            **The attack.** The USA opposed Japan's conquests and in 1941 stopped delivering oil to Japan. The Japanese leaders nevertheless wanted to go on conquering. They wanted to knock out the US fleet before it could step in. For this reason Japan attacked the naval base of Pearl Harbor in Hawaii on 7 December 1941.
       - type: figure
         image: images/uss-arizona-pearl-harbor-1941.jpg
         alt:
@@ -42,8 +50,8 @@ blocks:
       - type: definition
         term: { de: Achsenmächte, en: Axis powers }
         explanation:
-          de: "Das Bündnis des Deutschen Reichs, Italiens und Japans im Zweiten Weltkrieg."
-          en: "The alliance of the German Reich, Italy and Japan in the Second World War."
+          de: "Das Bündnis Deutschlands, Italiens und Japans im Zweiten Weltkrieg."
+          en: "The alliance of Germany, Italy and Japan in the Second World War."
   - type: section
     id: verlauf
     title: { de: Vom Angriff bis zum Atombombenabwurf, en: From the attack to the atomic bomb }
@@ -51,9 +59,29 @@ blocks:
       - type: text
         text:
           de: |
-            Nach Pearl Harbor traten die USA in den Krieg ein. Hitler erklärte ihnen vier Tage später den Krieg, so wurde aus zwei Kriegen ein **Weltkrieg**. Im Juni 1942 gewannen die USA die Seeschlacht bei Midway und brachen Japans Vormarsch. Sie eroberten Insel für Insel zurück. Japan kämpfte weiter. Am 6. August 1945 warfen die USA eine Atombombe auf Hiroshima, am 8. August erklärte die Sowjetunion Japan den Krieg, und am 9. August fiel eine zweite Bombe auf Nagasaki. Die meisten Opfer waren Zivilisten. Die Schätzungen der Forschung liegen für Hiroshima bei etwa 70 000 bis 140 000 Toten und für Nagasaki bei etwa 40 000 bis 70 000, je nachdem, bis wann und wen man zählt. Am 15. August erklärte Japan die Kapitulation, am 2. September 1945 wurde sie unterzeichnet.
+            **Weltkrieg.** Nach Pearl Harbor traten die USA in den Krieg ein, weil sie angegriffen worden waren. Vier Tage später erklärte Hitler ihnen den Krieg. So wurde aus zwei Kriegen ein **Weltkrieg**.
+
+            **Die Wende in Asien.** Im Juni 1942 gewannen die USA die Seeschlacht bei Midway und stoppten Japans Vormarsch. Dann eroberten sie Insel für Insel zurück. Japans Führung kämpfte trotzdem weiter. Sie hoffte, noch Bedingungen für das Kriegsende aushandeln zu können.
+
+            **Die Atombomben.** Am 6. August 1945 warfen die USA eine Atombombe auf die Stadt Hiroshima. Am 8. August erklärte auch die Sowjetunion Japan den Krieg. Das hatte sie ihren Verbündeten zugesagt, und sie wollte Gebiete in Asien gewinnen. Am 9. August warfen die USA eine zweite Bombe auf Nagasaki.
+
+            **Die Gründe der USA.** Die Regierung der USA wollte den Krieg schnell beenden, ohne bei einer Landung in Japan viele eigene Soldaten zu verlieren. Historiker streiten, ob sie auch der Sowjetunion ihre Stärke zeigen wollte.
+
+            **Die Opfer.** Die meisten Opfer waren Zivilisten, also Menschen, die nicht kämpfen. Die Schätzungen der Forschung liegen für Hiroshima bei etwa 70 000 bis 140 000 Toten und für Nagasaki bei etwa 40 000 bis 70 000, je nachdem, bis wann und wen man zählt.
+
+            **Das Ende.** Am 15. August gab Japan bekannt, dass es sich ergibt (Kapitulation). Am 2. September 1945 wurde die Kapitulation unterzeichnet.
           en: |
-            After Pearl Harbor the USA entered the war. Hitler declared war on them four days later, so two wars became a **world war**. In June 1942 the USA won the naval battle of Midway and stopped Japan's advance. They won back island after island. Japan fought on. On 6 August 1945 the USA dropped an atomic bomb on Hiroshima, on 8 August the Soviet Union declared war on Japan, and on 9 August a second bomb fell on Nagasaki. Most of the victims were civilians. Research estimates range from about 70,000 to 140,000 dead in Hiroshima and about 40,000 to 70,000 in Nagasaki, depending on until when and whom one counts. On 15 August Japan announced its surrender, and it was signed on 2 September 1945.
+            **World war.** After Pearl Harbor the USA entered the war because it had been attacked. Four days later Hitler declared war on it. So two wars became a **world war**.
+
+            **The turn in Asia.** In June 1942 the USA won the naval battle of Midway and stopped Japan's advance. Then it won back island after island. Japan's leaders nevertheless fought on. They hoped they could still negotiate terms for ending the war.
+
+            **The atomic bombs.** On 6 August 1945 the USA dropped an atomic bomb on the city of Hiroshima. On 8 August the Soviet Union too declared war on Japan. It had promised its allies to do this, and it wanted to gain territory in Asia. On 9 August the USA dropped a second bomb on Nagasaki.
+
+            **The reasons of the USA.** The US government wanted to end the war quickly, without losing many of its own soldiers in a landing in Japan. Historians argue whether it also wanted to show the Soviet Union its strength.
+
+            **The victims.** Most of the victims were civilians, that is, people who do not fight. Research estimates range from about 70,000 to 140,000 dead in Hiroshima and about 40,000 to 70,000 in Nagasaki, depending on until when and whom one counts.
+
+            **The end.** On 15 August Japan announced that it would surrender. The surrender was signed on 2 September 1945.
       - type: figure
         image: images/genbaku-dom-hiroshima-2023.jpg
         alt:
@@ -77,12 +105,12 @@ blocks:
         items:
           - { de: Japan führt Krieg gegen China, en: Japan wages war against China }
           - { de: Japan greift Pearl Harbor an, en: Japan attacks Pearl Harbor }
-          - { de: Das Reich erklärt den USA den Krieg, en: The Reich declares war on the USA }
+          - { de: Deutschland erklärt den USA den Krieg, en: Germany declares war on the USA }
           - { de: Die USA gewinnen die Seeschlacht bei Midway, en: The USA win the naval battle of Midway }
           - { de: Japan erklärt die Kapitulation, en: Japan announces its surrender }
         explanation:
-          de: "China 1937, Pearl Harbor 7. Dezember 1941, Kriegserklärung des Reichs vier Tage später, Midway Juni 1942, Kapitulation August 1945."
-          en: "China 1937, Pearl Harbor 7 December 1941, the Reich's declaration of war four days later, Midway June 1942, surrender August 1945."
+          de: "Krieg gegen China seit 1937, Pearl Harbor am 7. Dezember 1941, Kriegserklärung Deutschlands vier Tage später, Midway im Juni 1942, Kapitulation im August 1945."
+          en: "War against China from 1937, Pearl Harbor on 7 December 1941, Germany's declaration of war four days later, Midway in June 1942, surrender in August 1945."
       - type: number
         id: jahre-china
         text:
@@ -99,8 +127,8 @@ blocks:
                 en: "From 1937 to 1941 is four years, not five.",
               }
         explanation:
-          de: "Vier Jahre: Der Krieg in Asien begann also lange vor dem in Europa und vor dem Kriegseintritt der USA."
-          en: "Four years: the war in Asia began long before the one in Europe and before the entry of the USA."
+          de: "Vier Jahre: Der Krieg in Asien begann also lange vor dem Krieg in Europa und lange bevor die USA eintraten."
+          en: "Four years: so the war in Asia began long before the war in Europe and long before the USA entered."
       - type: single-choice
         id: warum-weltkrieg
         text:
@@ -109,8 +137,8 @@ blocks:
         options:
           - text:
               {
-                de: "Die Kriege in Asien und Europa verbanden sich, weil Japan und das Reich nun gemeinsam gegen die USA standen.",
-                en: "The wars in Asia and Europe joined because Japan and the Reich now stood together against the USA.",
+                de: "Die Kriege in Asien und Europa verbanden sich, weil Japan und Deutschland nun gemeinsam gegen die USA standen.",
+                en: "The wars in Asia and Europe joined because Japan and Germany now stood together against the USA.",
               }
             correct: true
             info: { de: "Aus zwei getrennten Kriegen wurde ein gemeinsamer.", en: "Two separate wars became one." }
@@ -127,63 +155,67 @@ blocks:
               }
           - text:
               {
-                de: "Nach Pearl Harbor schlossen Japan und die Sowjetunion ein Bündnis gegen das Reich.",
-                en: "After Pearl Harbor Japan and the Soviet Union made an alliance against the Reich.",
+                de: "Nach Pearl Harbor schlossen Japan und die Sowjetunion ein Bündnis gegen Deutschland.",
+                en: "After Pearl Harbor Japan and the Soviet Union made an alliance against Germany.",
               }
             correct: false
-            info: { de: "Japan und das Reich waren Verbündete.", en: "Japan and the Reich were allies." }
+            info: { de: "Japan und Deutschland waren Verbündete.", en: "Japan and Germany were allies." }
         explanation:
-          de: "Der Angriff auf Pearl Harbor brachte die USA in den Krieg, und die Kriegserklärung des Reichs verband die Kriege."
-          en: "The attack on Pearl Harbor brought the USA into the war, and the Reich's declaration of war joined the wars."
+          de: "Der Angriff auf Pearl Harbor brachte die USA in den Krieg, und die Kriegserklärung Deutschlands verband die Kriege."
+          en: "The attack on Pearl Harbor brought the USA into the war, and Germany's declaration of war joined the wars."
       - type: multiple-choice
         id: atombombe-urteil
         text:
-          de: "Über die Atombomben wird bis heute gestritten. Eine Tatsache lässt sich belegen, eine Wertung nicht. Welche Aussagen sind Tatsachen?"
-          en: "The atomic bombs are still disputed. A fact can be proved, a judgement cannot. Which statements are facts?"
+          de: "Welche Gründe hatte die Regierung der USA für die Atombomben?"
+          en: "What reasons did the US government have for the atomic bombs?"
         options:
-          - text:
-              {
-                de: "Die USA warfen Anfang August 1945 zwei Atombomben auf japanische Städte.",
-                en: "At the beginning of August 1945 the USA dropped two atomic bombs on Japanese cities.",
-              }
+          - text: { de: "Sie wollte den Krieg schnell beenden.", en: "It wanted to end the war quickly." }
             correct: true
-            info: { de: "Das lässt sich belegen.", en: "This can be proved." }
+            info: { de: "Japan kämpfte noch immer weiter.", en: "Japan was still fighting on." }
           - text:
               {
-                de: "Der Abwurf war notwendig, um den Krieg zu beenden.",
-                en: "The dropping was necessary to end the war.",
-              }
-            correct: false
-            info:
-              {
-                de: "Das ist eine Wertung, über die Historiker streiten.",
-                en: "That is a judgement over which historians argue.",
-              }
-          - text:
-              {
-                de: "Japan erklärte nach den Abwürfen die Kapitulation.",
-                en: "Japan announced its surrender after the bombs.",
+                de: "Sie wollte bei einer Landung in Japan nicht viele Soldaten verlieren.",
+                en: "It did not want to lose many soldiers in a landing in Japan.",
               }
             correct: true
             info:
               {
-                de: "Ob die Bomben der einzige Grund waren, ist umstritten. Dass es danach geschah, ist belegt.",
-                en: "Whether the bombs were the only reason is disputed. That it happened afterwards is proved.",
+                de: "Eine Landung hätte viele eigene Soldaten das Leben gekostet.",
+                en: "A landing would have cost many of its own soldiers their lives.",
               }
-          - text: { de: "Die Bomben waren ein Verbrechen.", en: "The bombs were a crime." }
+          - text:
+              {
+                de: "Sie wollte der Sowjetunion helfen, Gebiete in Asien zu gewinnen.",
+                en: "It wanted to help the Soviet Union gain territory in Asia.",
+              }
             correct: false
-            info: { de: "Auch das ist eine Wertung.", en: "That is also a judgement." }
+            info:
+              {
+                de: "Gebiete gewinnen wollte die Sowjetunion selbst. Das war kein Grund der USA.",
+                en: "It was the Soviet Union that wanted to gain territory. That was not a reason of the USA.",
+              }
+          - text:
+              {
+                de: "Sie wollte Japan zwingen, den USA wieder Öl zu liefern.",
+                en: "It wanted to force Japan to deliver oil to the USA again.",
+              }
+            correct: false
+            info:
+              {
+                de: "Es war umgekehrt: Die USA hatten Japan kein Öl mehr geliefert.",
+                en: "It was the other way round: the USA had stopped delivering oil to Japan.",
+              }
         explanation:
-          de: "Tatsachen kann man belegen. Wertungen brauchen Begründungen, und Historiker gewichten sie verschieden."
-          en: "Facts can be proved. Judgements need reasons, and historians weigh them differently."
+          de: "Ob die Bomben notwendig waren, ist bis heute umstritten. Historiker streiten auch, ob die USA der Sowjetunion ihre Stärke zeigen wollten."
+          en: "Whether the bombs were necessary is still disputed. Historians also argue whether the USA wanted to show the Soviet Union its strength."
   - type: section
     id: rueckblick
     title: { de: Rückblick auf das Kapitel, en: Looking back at the chapter }
     blocks:
       - type: text
         text:
-          de: "**Leitfrage: Hätte man Hitler aufhalten können?** Du hast gesehen: Hitler brach Schritt für Schritt Verträge, und andere Staaten ließen es zu. Das nächste Kapitel zeigt, was der Krieg im Osten war und wie er endete."
-          en: "**Key question: Could Hitler have been stopped?** You have seen that Hitler broke treaties step by step and other states let it happen. The next chapter shows what the war in the east was and how it ended."
+          de: "**Leitfrage: Hätte man Hitler aufhalten können?** Du hast gesehen: Hitler brach Schritt für Schritt Verträge. Andere Staaten ließen es lange zu, weil viele Menschen dort einen neuen Krieg fürchteten. Das nächste Kapitel zeigt, was der Krieg im Osten war und wie er endete."
+          en: "**Key question: Could Hitler have been stopped?** You have seen that Hitler broke treaties step by step. Other states let it happen for a long time because many people there feared a new war. The next chapter shows what the war in the east was and how it ended."
       - type: single-choice
         id: kapitel-urteil
         text:
@@ -192,30 +224,64 @@ blocks:
         options:
           - text:
               {
-                de: "Teilweise ja: Frühe Schritte blieben ohne Widerstand, doch wie viel er geholfen hätte, ist umstritten.",
-                en: "In part yes: early steps met no resistance, but how much it would have helped is disputed.",
+                de: "Vielleicht: Gegen frühe Schritte wehrte sich niemand. Ob Widerstand Hitler aufgehalten hätte, ist aber umstritten.",
+                en: "Perhaps: no one resisted the early steps. But it is disputed whether resistance would have stopped Hitler.",
               }
             correct: true
             info:
-              { de: "Das Urteil nennt Belege und seine Grenzen.", en: "The judgement names evidence and its limits." }
+              {
+                de: "Das Urteil nennt einen Beleg und seine Grenze.",
+                en: "The judgement names evidence and its limit.",
+              }
           - text:
               {
-                de: "Ja: Ein einziger Protest 1933 hätte den Krieg sicher verhindert.",
-                en: "Yes: a single protest in 1933 would surely have prevented the war.",
+                de: "Ja: Großbritannien und Frankreich waren 1938 voll gerüstet und hätten Hitler nur drohen müssen.",
+                en: "Yes: Britain and France were fully armed in 1938 and only had to threaten Hitler.",
               }
             correct: false
-            info: { de: "Das ist eine Behauptung ohne Beleg.", en: "That is a claim without evidence." }
+            info: { de: "Großbritannien rüstete 1938 noch auf.", en: "Britain was still arming in 1938." }
           - text:
               {
-                de: "Nein: Der Krieg war unvermeidlich, weil Hitler Verträge brach.",
-                en: "No: the war was unavoidable because Hitler broke treaties.",
+                de: "Nein: Die anderen Staaten erfuhren von Hitlers Schritten erst, als der Krieg schon begonnen hatte.",
+                en: "No: the other states learned of Hitler's steps only when the war had already begun.",
               }
             correct: false
             info:
               {
-                de: "Dass er Verträge brach, zeigt Absicht, nicht Unvermeidlichkeit: Bei jedem Schritt testete er, ob andere ihn hinnahmen.",
-                en: "That he broke treaties shows intent, not inevitability: at every step he tested whether others accepted it.",
+                de: "Sie kannten die Schritte und stimmten in München sogar einem zu.",
+                en: "They knew of the steps and in Munich even agreed to one.",
               }
         explanation:
-          de: "Gute Antworten auf eine Leitfrage nennen Belege und Grenzen."
-          en: "Good answers to a key question name evidence and limits."
+          de: "Eine gute Antwort auf eine Leitfrage nennt Belege und sagt, wo ihre Grenzen sind."
+          en: "A good answer to a key question names evidence and says where its limits are."
+      - type: open-task
+        id: muenchen-erklaeren
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage im September 1938 vor dem Münchner Abkommen war und was die Menschen, die darüber entschieden, dazu brachte, Hitler nachzugeben. Was hätte sich von außen ändern müssen, damit die Menschen anders gehandelt hätten? Denke dabei an Staaten, Bündnisse und Entscheidungen."
+          en: "Describe in your own words what the situation was in September 1938 before the Munich Agreement and what made the people who decided about it give in to Hitler. What would have had to change from outside for these people to act differently? Think of states, alliances and decisions."
+        points:
+          - text:
+              de: "Hitler verlangte das Sudetengebiet und hatte einen Angriff geplant."
+              en: "Hitler demanded the Sudetenland and had planned an attack."
+            source: /weg-in-den-krieg/muenchen/#einstieg
+          - text:
+              de: "Großbritannien und Frankreich fürchteten einen neuen Krieg und gaben deshalb nach."
+              en: "Britain and France feared a new war and therefore gave in."
+            source: /weg-in-den-krieg/muenchen/#quelle
+          - text:
+              de: "Die Tschechoslowakei war nicht eingeladen und blieb ohne Hilfe."
+              en: "Czechoslovakia was not invited and was left without help."
+            source: /weg-in-den-krieg/muenchen/#quelle
+          - text:
+              de: "Du nennst eine Änderung bei Staaten, Bündnissen oder Entscheidungen und begründest sie."
+              en: "You name a change in states, alliances or decisions and give a reason for it."
+            kind: form
+        solution:
+          de: |
+            Hitler verlangte 1938 das Sudetengebiet und plante einen Angriff auf die Tschechoslowakei. Chamberlain wollte einen Krieg wie 1914 verhindern. Viele Briten waren gegen einen Krieg, und Großbritannien rüstete noch auf. Chamberlain hoffte, Hitler werde danach zufrieden sein. Daladier wollte ohne Großbritannien nicht kämpfen. Die Tschechoslowakei war nicht eingeladen und gab nach, weil ihr niemand half.
+
+            Anders hätte es kommen können, wenn Frankreich sein Bündnis mit der Tschechoslowakei eingehalten und Großbritannien Frankreich unterstützt hätte. Auch eine Konferenz mit der Tschechoslowakei am Tisch wäre eine andere Entscheidung gewesen. Ob Hitler dann nachgegeben hätte, weiß niemand sicher.
+          en: |
+            In 1938 Hitler demanded the Sudetenland and planned an attack on Czechoslovakia. Chamberlain wanted to prevent a war like that of 1914. Many Britons were against a war, and Britain was still arming. Chamberlain hoped that Hitler would then be satisfied. Daladier did not want to fight without Britain. Czechoslovakia was not invited and gave in because no one helped it.
+
+            Things could have gone differently if France had kept its alliance with Czechoslovakia and Britain had supported France. A conference with Czechoslovakia at the table would also have been a different decision. No one knows for certain whether Hitler would then have backed down.
