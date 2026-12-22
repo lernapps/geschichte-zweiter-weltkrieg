@@ -2,7 +2,7 @@
 
 How the war in Europe ended. From 1943 the area under German control shrank because the Allies advanced: the Red
 Army from the east, to liberate its country and defeat Germany; in June 1944 mainly Americans and British landed
-in France (Normandy). In autumn 1944 the Red Army reached East Prussia. Although the war was lost, the Nazi
+in France (Normandy). In autumn 1944 the Red Army reached East Prussia. Romania and Bulgaria changed sides in 1944. Although the war was lost, the Nazi
 leadership did not give up; those unwilling to fight could be sentenced to death. Soldiers fought on because
 some still supported Hitler, others obeyed out of fear or feared revenge for German crimes.
 

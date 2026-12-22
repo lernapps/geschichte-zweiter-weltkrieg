@@ -32,7 +32,8 @@ sondern auch die Wehrmacht.
 
 Wie der Krieg in Europa endete. Ab 1943 wurde der deutsche Machtbereich kleiner, weil die Alliierten vorrückten:
 die Rote Armee von Osten, um ihr Land zu befreien und Deutschland zu besiegen; im Juni 1944 landeten vor allem
-Amerikaner und Briten in Frankreich (Normandie). Im Herbst 1944 erreichte die Rote Armee Ostpreußen. Obwohl der
+Amerikaner und Briten in Frankreich (Normandie). Im Herbst 1944 erreichte die Rote Armee Ostpreußen. Rumänien
+und Bulgarien wechselten 1944 die Seite. Obwohl der
 Krieg verloren war, gab die NS-Führung nicht auf; Kampfunwillige konnten zum Tod verurteilt werden. Soldaten
 kämpften weiter, weil manche hinter Hitler standen, andere aus Angst gehorchten oder Rache für deutsche
 Verbrechen fürchteten.

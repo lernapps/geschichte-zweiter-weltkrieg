@@ -73,7 +73,7 @@ Wer berichtet hier, wann, für wen und wozu? Quellenkärtchen zum Bericht aus Ly
 - Wer? | Eine Person aus Lyck, wohl eine Abiturientin oder ein Abiturient; der Name ist abgekürzt
 - Wann? | Erlebt im Januar 1945, aufgeschrieben 1951
 - Für wen? | Für eine staatliche Dokumentation der Vertreibung
-- Warum? | Das Bundesvertriebenenministerium sammelte Berichte, um die Vertreibung zu dokumentieren. Zwischen Erlebnis und Bericht liegen sechs Jahre.
+- Warum? | Das Ministerium für Vertriebene sammelte Berichte, um die Vertreibung zu dokumentieren. Zwischen Erlebnis und Bericht liegen sechs Jahre.
 - Überrest oder Tradition? | Tradition: eine spätere Erinnerung, absichtlich für die Nachwelt festgehalten
 
 - Aufgabe `lyck-bericht` (unten)

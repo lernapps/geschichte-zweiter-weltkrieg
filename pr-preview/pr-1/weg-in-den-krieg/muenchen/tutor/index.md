@@ -45,7 +45,7 @@ Eine Entscheidung beurteilen: Hätte man Hitler 1938 aufhalten können?
 
 ### Eine Entscheidung ohne die Betroffenen
 
-Nach dieser Seite kannst du das Münchner Abkommen beurteilen und dein Urteil mit Belegen begründen. Du baust auf der Karte der letzten Seite auf.
+Nach dieser Seite kannst du das Münchner Abkommen beurteilen und dein Urteil mit Belegen begründen. Ein **Beleg** ist eine Tatsache, die ein Urteil stützt. Eine Meinung ist kein Beleg, und eine Tatsache, die zur Frage nichts sagt, auch nicht. Du baust auf der Karte der letzten Seite auf.
 
 **Hitlers Forderung.** 1938 verlangte Hitler das **Sudetengebiet** von der Tschechoslowakei. Er begründete das damit, dass dort viele deutschsprachige Menschen lebten. In Wahrheit wollte er die ganze Tschechoslowakei zerschlagen. Für den 1. Oktober hatte er einen Angriff geplant.
 
@@ -147,6 +147,6 @@ Warum handelten die Beteiligten so? Die folgenden Absätze zeigen ihre Lage und 
 
 - Aufgabe: Ordne diese Ereignisse um das Münchner Abkommen von früh nach spät.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. „Anschluss“ Österreichs, 2. Die Konferenz von München beschließt die Abtretung, 3. Die Wehrmacht besetzt das Sudetengebiet, 4. Die Wehrmacht besetzt Prag, 5. Hitler-Stalin-Pakt
-- Erklärung: Österreich kam im März 1938 an die Reihe. Die Konferenz tagte im September, die Besetzung folgte im Oktober, Prag im März 1939 und der Pakt im August 1939.
+- Lösung: 1. „Anschluss“ Österreichs, 2. Die Konferenz von München beschließt die Abtretung, 3. Die Wehrmacht besetzt das Sudetengebiet, 4. Die Wehrmacht besetzt Böhmen und Mähren, 5. Hitler-Stalin-Pakt
+- Erklärung: Österreich kam im März 1938 an die Reihe. Die Konferenz tagte im September, die Besetzung folgte im Oktober, Böhmen und Mähren im März 1939 und der Pakt im August 1939.
 - Link: [../?via=tutor#muenchen-ordnen](../?via=tutor#muenchen-ordnen)

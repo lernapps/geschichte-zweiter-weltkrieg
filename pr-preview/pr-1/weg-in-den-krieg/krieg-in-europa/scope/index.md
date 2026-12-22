@@ -6,13 +6,13 @@ Die angeblichen polnischen Angriffe, etwa auf den Sender Gleiwitz, hatte die SS 
 NS-Staates) selbst gespielt. Der Angriff sollte wie Verteidigung aussehen; in Wahrheit wollte Hitler
 „Lebensraum“ im Osten.
 
-Nach der Besetzung Prags glaubten Großbritannien und Frankreich Hitler nicht mehr, versprachen Polen Hilfe und
+Nach der Besetzung von Böhmen und Mähren glaubten Großbritannien und Frankreich Hitler nicht mehr, versprachen Polen Hilfe und
 erklärten Deutschland zwei Tage nach dem Überfall den Krieg. Polen wurde im Herbst 1939 besiegt. Die Sowjetunion
 besetzte den Osten, wie im Zusatzprotokoll vereinbart; das Zentrum stand als „Generalgouvernement“ unter
 deutscher Besatzung. „Blitzkrieg“ nannten die Nationalsozialisten schnelle Vorstöße mit Panzern und Flugzeugen.
 
 1940 besetzte die Wehrmacht Dänemark und Norwegen (April), die Niederlande, Belgien und Frankreich
-(Waffenstillstand im Juni). Die neutralen Länder griff Deutschland an, um besser gegen Frankreich und
+(Waffenstillstand im Juni). Elsass-Lothringen gliederte Deutschland sich ein. Schweden und Spanien blieben neutral. Die neutralen Länder griff Deutschland an, um besser gegen Frankreich und
 Großbritannien kämpfen zu können; Großbritannien hielt stand. Im Juni 1941 brach Hitler den Pakt und überfiel
 die Sowjetunion, um „Lebensraum“ und Rohstoffe zu erobern und den Kommunismus zu vernichten. 1941 und 1942 kamen
 Jugoslawien, Griechenland und große Teile der Sowjetunion unter deutsche Herrschaft oder die der Verbündeten.

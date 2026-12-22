@@ -51,11 +51,11 @@ Dieses Kapitel handelt von Gewalt und Mord im Krieg. Wir zeigen keine Fotos von 
 
 **Leitfrage dieses Kapitels: War der 8. Mai 1945 eine Niederlage oder eine Befreiung?** Um sie zu beantworten, musst du wissen, was der Krieg im Osten für die Menschen dort bedeutete. Danach kannst du erklären, warum der Krieg gegen die Sowjetunion ein **Vernichtungskrieg** war. Du baust auf der Karte von 1942 und dem ersten Kapitel auf.
 
-Wann geschah das? Das zeigt der Zeitstrahl.
+Suche auf dem Zeitstrahl den Überfall auf die Sowjetunion: Wann geschah er?
 
 Interaktiv: Zeitstrahl von der Urgeschichte bis heute. Am rechten Ende der Neuzeit ist der Zweite Weltkrieg von 1939 bis 1945 markiert. Davor stehen der Erste Weltkrieg (1914) und die Weimarer Republik (1919). Eingetragen sind: 1939 Überfall auf Polen, 1941 Überfall auf die Sowjetunion, 1945 Kriegsende in Europa.
 
-**Der Überfall.** Deutschland hieß damals „Deutsches Reich“. Am 22. Juni 1941 griff Deutschland die Sowjetunion an, ohne Kriegserklärung und obwohl es 1939 einen Pakt mit ihr geschlossen hatte. Die Wehrmacht, die deutsche Armee, kämpfte nun gegen die Rote Armee, die Armee der Sowjetunion. Für die Menschen dort ging es darum, ihr Land und ihr Leben zu verteidigen.
+**Der Überfall.** Am 22. Juni 1941 griff Deutschland die Sowjetunion an, ohne Kriegserklärung und obwohl es 1939 einen Pakt mit ihr geschlossen hatte. Die Wehrmacht, die deutsche Armee, kämpfte nun gegen die Rote Armee, die Armee der Sowjetunion. Für die Menschen dort ging es darum, ihr Land und ihr Leben zu verteidigen.
 
 **Die Ziele.** Die Nationalsozialisten wollten im Osten „Lebensraum“ erobern, also Land für deutsche Siedler. Die Menschen dort hielten sie für „minderwertig“. Deshalb wollten sie auf deren Leben keine Rücksicht nehmen. Außerdem wollten sie den Kommunismus vernichten, der die Sowjetunion regierte.
 

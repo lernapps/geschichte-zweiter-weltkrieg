@@ -86,7 +86,7 @@ Source card for the Stalingrad letter:
 
 **The war came home.** First the German air force had bombed cities in other countries, among them Warsaw, Rotterdam, Coventry and London.
 
-British aircraft bombed German cities too from 1940. From 1942 they attacked much more heavily, later together with the Americans. In this way the Allies wanted to hit the arms industry and take away people's will to go on fighting.
+British aircraft bombed German cities too from 1940. From 1942 they attacked much more heavily, later together with the Americans. In this way the Allies wanted to hit the arms industry and take away people's will to go on fighting. Residential areas were hit too.
 
 In July 1943 a firestorm destroyed large parts of Hamburg. Dresden was attacked in February 1945. The city's commission of historians estimated in 2010 that about 18,000 to 25,000 people died there. In all, an estimated 350,000 to 600,000 people died in the bombing war in Germany.
 

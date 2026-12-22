@@ -66,13 +66,13 @@ Quellenkärtchen zu Hitlers Satz (Propaganda):
 - Warum? | Der Angriff sollte wie Verteidigung aussehen. Die Behauptung ist falsch: Die angeblichen polnischen Angriffe, zum Beispiel auf den Sender Gleiwitz, hatte die SS selbst gespielt. Die SS (Schutzstaffel) war eine Terrororganisation des NS-Staates.
 - Überrest oder Tradition? | Überrest: eine Quelle, die Propaganda zeigt, aber keine Tatsachen schildert
 
-### Die Karte in drei Etappen
+### Die Karte in drei Ständen
 
-**Polen.** Nach der Besetzung Prags glaubten Großbritannien und Frankreich Hitler nicht mehr. Deshalb versprachen sie Polen Hilfe. Dieses Versprechen hielten sie und erklärten Deutschland zwei Tage nach dem Überfall den Krieg. Polen wehrte sich, wurde aber im Herbst 1939 besiegt. Die Sowjetunion besetzte den Osten des Landes, wie es im Zusatzprotokoll vereinbart war. Das Zentrum Polens stand nun unter deutscher Besatzung. Die Besatzer nannten es „Generalgouvernement“.
+**Polen.** Nach der Besetzung von Böhmen und Mähren glaubten Großbritannien und Frankreich Hitler nicht mehr. Deshalb versprachen sie Polen Hilfe. Dieses Versprechen hielten sie und erklärten Deutschland zwei Tage nach dem Überfall den Krieg. Polen wehrte sich, wurde aber im Herbst 1939 besiegt. Die Sowjetunion besetzte den Osten des Landes, wie es im Zusatzprotokoll vereinbart war. Das Zentrum Polens stand nun unter deutscher Besatzung. Die Besatzer nannten es „Generalgouvernement“.
 
 **Schnelle Angriffe.** Die Nationalsozialisten nannten ihre Taktik **„Blitzkrieg“**: schnelle Vorstöße mit Panzern und Flugzeugen.
 
-**Der Westen.** 1940 besetzte die Wehrmacht Dänemark, Norwegen, die Niederlande, Belgien und Frankreich. Dänemark, Norwegen, die Niederlande und Belgien waren neutral, wollten also in keinem Krieg mitkämpfen. Deutschland griff sie trotzdem an, um besser gegen Frankreich und Großbritannien kämpfen zu können. Großbritannien hielt trotzdem stand.
+**Der Westen.** Im April 1940 besetzte die Wehrmacht Dänemark und Norwegen. Ab Mai eroberte sie die Niederlande, Belgien und große Teile Frankreichs. Im Juni schloss Frankreich einen **Waffenstillstand**, das heißt: Die Kämpfe hörten auf. Elsass-Lothringen, ein Gebiet im Osten Frankreichs, gliederte Deutschland sich ein. Im Süden blieb **Vichy-Frankreich**: dem Namen nach selbstständig, aber von Deutschland abhängig. Dänemark, Norwegen, die Niederlande und Belgien waren neutral, wollten also in keinem Krieg mitkämpfen. Deutschland griff sie trotzdem an, um besser gegen Frankreich und Großbritannien kämpfen zu können. Großbritannien hielt stand. Schweden und Spanien blieben neutral und wurden nicht besetzt.
 
 **Die Sowjetunion.** Im Juni 1941 brach Hitler den Pakt und überfiel die Sowjetunion. Er wollte dort „Lebensraum“ und Rohstoffe erobern und den Kommunismus, die Staatsordnung der Sowjetunion, vernichten. Die Menschen dort kämpften um ihr Land und ihr Leben.
 
@@ -80,7 +80,7 @@ Quellenkärtchen zu Hitlers Satz (Propaganda):
 
 **Verbündete.** Zu den Verbündeten gehörten Italien, Ungarn, Rumänien und Bulgarien. Ihre Regierungen erhofften sich vom Bündnis auch neue Gebiete.
 
-Welche Länder waren wann besetzt oder verbündet? Darauf antwortet die Karte in drei Ständen. Den Osten zeigt sie nur bis zum Kartenrand.
+Welche Länder waren wann besetzt oder verbündet? Klicke die drei Stände der Karte durch. Violett gestreift ist, was die Sowjetunion besetzte. Den Osten zeigt die Karte nur bis zum Rand.
 
 - **„Blitzkrieg“**: Das Wort der Nationalsozialisten für ihre schnelle Angriffstaktik: Die Wehrmacht sollte den Gegner mit Panzern und Flugzeugen überrennen, ehe er sich ordnen konnte.
 

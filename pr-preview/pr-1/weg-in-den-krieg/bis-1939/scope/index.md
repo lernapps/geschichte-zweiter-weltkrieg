@@ -13,7 +13,7 @@ verstieß gegen den Versailler Vertrag, viele begrüßten ihn, Gegner und Juden 
 Grenzgebiet der Tschechoslowakei mit vielen deutschsprachigen Menschen, an Deutschland kam, um Krieg zu
 verhindern. März 1939 Besetzung von Böhmen und Mähren trotz des Abkommens: Protektorat, dem Namen nach
 geschützt, in Wirklichkeit beherrscht. Die Slowakei wurde ein abhängiger Staat, Litauen musste das Memelland
-abgeben. Weil kaum jemand Hitler aufhielt, wagte er immer mehr. Reparationen brach keiner dieser Schritte.
+abgeben. Weil kaum jemand Hitler aufhielt, wagte er immer mehr.
 
 Am 23. August 1939 schlossen Deutschland und die Sowjetunion den Hitler-Stalin-Pakt, einen Nichtangriffspakt,
 obwohl sie Feinde waren. Hitler wollte nicht im Westen und Osten zugleich kämpfen. Stalin traute Großbritannien

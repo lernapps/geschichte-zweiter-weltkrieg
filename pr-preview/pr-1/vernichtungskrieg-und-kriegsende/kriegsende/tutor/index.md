@@ -51,13 +51,15 @@ Diese Seite spricht von Tod und Zerstörung im Krieg. Wir zeigen keine Fotos von
 
 Nach dieser Seite kannst du beschreiben, wie der Krieg in Europa endete, und eine Bilanz ziehen. Du baust auf der Karte von 1942 und dem Vernichtungskrieg auf.
 
-**Die Gegner rücken vor.** Ab 1943 wurde der deutsche Machtbereich kleiner, weil die Alliierten vorrückten, also die Staaten, die gemeinsam gegen Deutschland kämpften. Von Osten kam die Rote Armee, die Armee der Sowjetunion. Sie wollte ihr Land befreien und Deutschland besiegen. Im Westen landeten 1944 die Alliierten, vor allem Amerikaner und Briten, in Frankreich, um die besetzten Länder zu befreien und Deutschland zu besiegen. Schon im Herbst 1944 erreichte die Rote Armee Ostpreußen.
+**Die Gegner rücken vor.** Ab 1943 wurde der deutsche Machtbereich kleiner, weil die Alliierten vorrückten, also die Staaten, die gemeinsam gegen Deutschland kämpften. Von Osten kam die Rote Armee, die Armee der Sowjetunion. Sie wollte ihr Land befreien und Deutschland besiegen. Im Westen landeten im Juni 1944 die Alliierten, vor allem Amerikaner und Briten, in der Normandie in Frankreich, um die besetzten Länder zu befreien und Deutschland zu besiegen. Schon im Herbst 1944 erreichte die Rote Armee Ostpreußen. Auch Rumänien und Bulgarien, bisher Verbündete Deutschlands, wechselten 1944 die Seite.
 
 **Deutschland kämpft weiter.** Der Krieg war verloren, trotzdem gab die NS-Führung nicht auf. Wer nicht mehr kämpfen wollte, den konnten deutsche Gerichte zum Tod verurteilen. Viele Soldaten kämpften weiter. Manche standen noch immer hinter Hitler, andere gehorchten aus Angst. Manche fürchteten die Rache für deutsche Verbrechen.
 
-Wie weit reichte die deutsche Herrschaft 1942, und was war im Mai 1945 davon übrig? Das zeigt die Karte.
+Wie weit reichte die deutsche Herrschaft 1942, und was war im Mai 1945 davon übrig? Vergleiche die beiden Karten.
 
-Interaktiv: Karte von Europa in zwei Ständen. 1942: der deutsche Machtbereich in größter Ausdehnung. Mai 1945: nur noch Deutschland, von den Alliierten besetzt; die Gebiete östlich von Oder und Neiße stehen unter polnischer und sowjetischer Verwaltung.
+Interaktiv: Karte von Europa 1942: der deutsche Machtbereich in größter Ausdehnung.
+
+Interaktiv: Karte von Europa im Mai 1945: Deutschland ist besetzt; die Gebiete östlich von Oder und Neiße stehen unter polnischer und sowjetischer Verwaltung.
 
 ### Kapitulation und Bilanz
 

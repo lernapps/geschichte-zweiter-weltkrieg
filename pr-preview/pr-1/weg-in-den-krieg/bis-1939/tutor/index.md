@@ -45,7 +45,9 @@ Wie Hitler bis 1939 Schritt für Schritt Verträge brach und das Gebiet Deutschl
 
 ### Die Leitfrage und dein Ziel
 
-Wann war der Zweite Weltkrieg, und was geschah davor? Darauf antwortet der Zeitstrahl.
+Wann war der Zweite Weltkrieg, und was geschah davor? Darauf antwortet der **Zeitstrahl**.
+
+Oben siehst du die Epochen von der Urgeschichte bis heute. Das Zeichen ≈ heißt: Die lange Urgeschichte ist stark verkürzt. Die dunkle Marke rechts unter „Neuzeit“ ist der Zweite Weltkrieg. Der **Ausschnitt** darunter vergrößert diese Jahre, die Nummern stehen in der Liste darunter. Anklicken musst du hier nichts.
 
 Interaktiv: Zeitstrahl von der Urgeschichte bis heute. Am rechten Ende der Neuzeit ist der Zweite Weltkrieg von 1939 bis 1945 markiert. Davor stehen der Erste Weltkrieg (1914) und die Weimarer Republik (1919). Eingetragen sind: 1939 Überfall auf Polen, 1941 Überfall auf die Sowjetunion, 1945 Kriegsende in Europa.
 
@@ -73,7 +75,9 @@ Deutschland in den Grenzen von 1937 ist die Ausgangslage. Von dort aus wuchs es,
 
 **Böhmen und Mähren.** Trotz des Abkommens besetzte die Wehrmacht im März 1939 auch Böhmen und Mähren. Dort entstand ein **Protektorat**: Es hieß „geschützt“, wurde aber von Deutschland beherrscht. Die Slowakei wurde ein abhängiger Staat. Im selben Monat musste Litauen das Memelland an Deutschland abgeben.
 
-Wie weit reichte Deutschland nach jedem Schritt? Darauf antwortet die Karte. Klicke die drei Stände durch: Was **neu** dazukommt, hat einen dicken Rand.
+Wie weit reichte Deutschland nach jedem Schritt? Darauf antwortet die **Karte**.
+
+Über der Karte stehen Knöpfe, je einer für einen **Stand**, also einen Zeitpunkt. Unter der Karte stehen ein Satz zum Stand und eine Liste der Gebiete. Farbe und Muster zeigen, wie ein Gebiet zu Deutschland steht: Blau gestreift gehört es zu Deutschland, rot kariert wird es von Deutschland beherrscht, grün gepunktet ist es ein abhängiger oder verbündeter Staat. Was **neu** dazukommt, hat einen dicken Rand. Klicke die drei Stände durch.
 
 Interaktiv: Karte von Mitteleuropa in drei Ständen. 1937: Deutschland. 1938: dazu Österreich und das Sudetenland. März 1939: dazu Böhmen und Mähren als Protektorat, die Slowakei als abhängiger Staat und das Memelland.
 
@@ -136,8 +140,8 @@ Warum ließen die anderen Staaten Hitler gewähren? Das zeigt die nächste Seite
 
 - Aufgabe: Welche Regel des Versailler Vertrags oder eines Abkommens brach welcher Schritt?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Allgemeine Wehrpflicht – Das Heer sollte ein kleines Berufsheer bleiben.; Einmarsch ins Rheinland – Das Rheinland sollte frei von Truppen bleiben.; „Anschluss“ Österreichs – Deutschland und Österreich durften sich nicht vereinen.; Besetzung Prags im März 1939 – Das Münchner Abkommen hatte nur das Sudetengebiet erlaubt.
-- Erklärung: Jeder Schritt brach eine bestimmte Regel oder Zusage. Weil kaum jemand Hitler aufhielt, wagte er immer mehr. Die Reparationen, also die Zahlungen an die Sieger des Ersten Weltkriegs, brach keiner dieser Schritte.
+- Lösung: Allgemeine Wehrpflicht – Das Heer sollte ein kleines Berufsheer bleiben.; Einmarsch ins Rheinland – Das Rheinland sollte frei von Truppen bleiben.; „Anschluss“ Österreichs – Deutschland und Österreich durften sich nicht vereinen.; Besetzung von Böhmen und Mähren – Das Münchner Abkommen hatte nur das Sudetengebiet erlaubt.
+- Erklärung: Jeder Schritt brach eine bestimmte Regel oder Zusage. Weil kaum jemand Hitler aufhielt, wagte er immer mehr.
 - Link: [../?via=tutor#schritt-und-vertragsbruch](../?via=tutor#schritt-und-vertragsbruch)
 
 ### Aufgabe karte-lesen

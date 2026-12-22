@@ -51,13 +51,15 @@ This page speaks of death and destruction in the war. We show no photos of dead 
 
 After this page you can describe how the war in Europe ended and take stock. You build on the map of 1942 and the war of annihilation.
 
-**The enemies advance.** From 1943 the German sphere of power became smaller because the Allies advanced, that is, the states that fought together against Germany. From the east came the Red Army, the army of the Soviet Union. It wanted to free its country and defeat Germany. In the west the Allies, above all Americans and British, landed in France in 1944 to free the occupied countries and to defeat Germany. As early as autumn 1944 the Red Army reached East Prussia.
+**The enemies advance.** From 1943 the German sphere of power became smaller because the Allies advanced, that is, the states that fought together against Germany. From the east came the Red Army, the army of the Soviet Union. It wanted to free its country and defeat Germany. In the west the Allies, above all Americans and British, landed in Normandy in France in June 1944 to free the occupied countries and to defeat Germany. As early as autumn 1944 the Red Army reached East Prussia. Romania and Bulgaria, until then allies of Germany, also changed sides in 1944.
 
 **Germany fights on.** The war was lost, but the Nazi leadership did not give up. German courts could sentence to death anyone who refused to go on fighting. Many soldiers fought on. Some still supported Hitler, others obeyed out of fear. Some feared revenge for German crimes.
 
-How far did German rule reach in 1942, and what was left of it in May 1945? The map shows it.
+How far did German rule reach in 1942, and what was left of it in May 1945? Compare the two maps.
 
-Interactive: Map of Europe in two stages. 1942: the German sphere of power at its greatest extent. May 1945: only Germany, occupied by the Allies; the areas east of the Oder and Neisse are under Polish and Soviet administration.
+Interactive: Map of Europe 1942: the German sphere of power at its greatest extent.
+
+Interactive: Map of Europe in May 1945: Germany is occupied; the areas east of the Oder and Neisse are under Polish and Soviet administration.
 
 ### Surrender and balance
 

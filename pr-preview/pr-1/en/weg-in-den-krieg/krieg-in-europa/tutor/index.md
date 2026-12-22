@@ -68,11 +68,11 @@ Source card for Hitler's sentence (propaganda):
 
 ### The map in three stages
 
-**Poland.** After the occupation of Prague, Britain and France no longer believed Hitler. So they promised Poland help. They kept this promise and declared war on Germany two days after the invasion. Poland defended itself but was defeated in autumn 1939. The Soviet Union occupied the east of the country, as agreed in the additional protocol. The centre of Poland was now under German occupation. The occupiers called it the "General Government".
+**Poland.** After the occupation of Bohemia and Moravia, Britain and France no longer believed Hitler. So they promised Poland help. They kept this promise and declared war on Germany two days after the invasion. Poland defended itself but was defeated in autumn 1939. The Soviet Union occupied the east of the country, as agreed in the additional protocol. The centre of Poland was now under German occupation. The occupiers called it the "General Government".
 
 **Fast attacks.** The Nazis called their tactic **"Blitzkrieg"**: fast advances with tanks and aircraft.
 
-**The west.** In 1940 the Wehrmacht occupied Denmark, Norway, the Netherlands, Belgium and France. Denmark, Norway, the Netherlands and Belgium were neutral, that is, they did not want to fight in any war. Germany attacked them anyway in order to fight France and Britain more easily. Britain nevertheless held out.
+**The west.** In April 1940 the Wehrmacht occupied Denmark and Norway. From May it conquered the Netherlands, Belgium and large parts of France. In June France signed an **armistice**, which means: the fighting stopped. Germany took over Alsace-Lorraine, a region in the east of France. In the south **Vichy France** remained: independent in name, but dependent on Germany. Denmark, Norway, the Netherlands and Belgium were neutral, that is, they did not want to fight in any war. Germany attacked them anyway in order to fight France and Britain more easily. Britain held out. Sweden and Spain stayed neutral and were not occupied.
 
 **The Soviet Union.** In June 1941 Hitler broke the pact and invaded the Soviet Union. There he wanted to conquer "living space" and raw materials and to destroy communism, the political system of the Soviet Union. The people there fought for their country and their lives.
 
@@ -80,7 +80,7 @@ Source card for Hitler's sentence (propaganda):
 
 **Allies.** The allies included Italy, Hungary, Romania and Bulgaria. Their governments also hoped to gain new territory from the alliance.
 
-Which countries were occupied or allied, and when? The map answers this in three stages. It shows the east only up to the edge of the map.
+Which countries were occupied or allied, and when? Click through the three stages of the map. Purple stripes mark what the Soviet Union occupied. The map shows the east only up to its edge.
 
 - **"Blitzkrieg"**: The Nazis' word for their fast attack tactic: the Wehrmacht was to overrun the enemy with tanks and aircraft before he could organise himself.
 

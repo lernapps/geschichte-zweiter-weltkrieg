@@ -120,7 +120,7 @@ Picture: The ruin of the Atomic Bomb Dome in Hiroshima with its bare dome frame,
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The wars in Asia and Europe joined because Japan and Germany now stood together against the USA. – Two separate wars became one.
   - ✗ After Pearl Harbor Japan and the Soviet Union made an alliance against Germany. – Japan and Germany were allies.
-  - ✗ With Pearl Harbor European states for the first time joined a war in Asia. – European colonial powers were involved in Asia earlier, and Pearl Harbor lay in the Pacific.
+  - ✗ After Pearl Harbor Japan attacked China for the first time. – Japan had been at war with China since 1937.
 - Solution: The wars in Asia and Europe joined because Japan and Germany now stood together against the USA.
 - Explanation: The attack on Pearl Harbor brought the USA into the war, and Germany's declaration of war joined the wars.
 - Link: [../?via=tutor#warum-weltkrieg](../?via=tutor#warum-weltkrieg)

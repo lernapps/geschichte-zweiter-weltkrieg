@@ -51,11 +51,11 @@ This chapter is about violence and killing in the war. We show no photos of dead
 
 **Key question of this chapter: Was 8 May 1945 a defeat or a liberation?** To answer it, you need to know what the war in the east meant for the people there. After this page you can explain why the war against the Soviet Union was a **war of annihilation**. You build on the map of 1942 and the first chapter.
 
-When did this happen? The timeline shows it.
+Find the invasion of the Soviet Union on the timeline: when did it happen?
 
 Interactive: Timeline from prehistory to today. At the right end of modern times the Second World War from 1939 to 1945 is marked. Before it come the First World War (1914) and the Weimar Republic (1919). Marked: 1939 invasion of Poland, 1941 invasion of the Soviet Union, 1945 end of the war in Europe.
 
-**The invasion.** Germany was then called the "German Reich". On 22 June 1941 Germany attacked the Soviet Union, without a declaration of war and although it had made a pact with it in 1939. The Wehrmacht, the German army, now fought against the Red Army, the army of the Soviet Union. For the people there it was a matter of defending their country and their lives.
+**The invasion.** On 22 June 1941 Germany attacked the Soviet Union, without a declaration of war and although it had made a pact with it in 1939. The Wehrmacht, the German army, now fought against the Red Army, the army of the Soviet Union. For the people there it was a matter of defending their country and their lives.
 
 **The aims.** The Nazis wanted to conquer "living space" in the east, that is, land for German settlers. They regarded the people there as "inferior". Therefore they did not intend to show any consideration for their lives. They also wanted to destroy communism, which ruled the Soviet Union.
 

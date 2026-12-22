@@ -86,7 +86,7 @@ Quellenkärtchen zum Stalingrad-Brief:
 
 **Der Krieg kam nach Hause.** Zuerst hatte die deutsche Luftwaffe Städte in anderen Ländern bombardiert, darunter Warschau, Rotterdam, Coventry und London.
 
-Britische Flugzeuge bombten seit 1940 auch deutsche Städte. Ab 1942 griffen sie viel stärker an, später zusammen mit den Amerikanern. So wollten die Alliierten die Rüstungsindustrie treffen und den Menschen den Mut zum Weiterkämpfen nehmen.
+Britische Flugzeuge bombten seit 1940 auch deutsche Städte. Ab 1942 griffen sie viel stärker an, später zusammen mit den Amerikanern. So wollten die Alliierten die Rüstungsindustrie treffen und den Menschen den Mut zum Weiterkämpfen nehmen. Getroffen wurden auch Wohngebiete.
 
 Im Juli 1943 zerstörte ein Feuersturm große Teile Hamburgs. Dresden wurde im Februar 1945 angegriffen. Die Historikerkommission der Stadt schätzte 2010, dass dabei etwa 18 000 bis 25 000 Menschen starben. Im Bombenkrieg starben in Deutschland nach Schätzungen der Forschung insgesamt etwa 350 000 bis 600 000 Menschen.
 

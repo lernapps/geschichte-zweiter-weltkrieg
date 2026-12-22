@@ -26,7 +26,7 @@ verstieß gegen den Versailler Vertrag, viele begrüßten ihn, Gegner und Juden 
 Grenzgebiet der Tschechoslowakei mit vielen deutschsprachigen Menschen, an Deutschland kam, um Krieg zu
 verhindern. März 1939 Besetzung von Böhmen und Mähren trotz des Abkommens: Protektorat, dem Namen nach
 geschützt, in Wirklichkeit beherrscht. Die Slowakei wurde ein abhängiger Staat, Litauen musste das Memelland
-abgeben. Weil kaum jemand Hitler aufhielt, wagte er immer mehr. Reparationen brach keiner dieser Schritte.
+abgeben. Weil kaum jemand Hitler aufhielt, wagte er immer mehr.
 
 Am 23. August 1939 schlossen Deutschland und die Sowjetunion den Hitler-Stalin-Pakt, einen Nichtangriffspakt,
 obwohl sie Feinde waren. Hitler wollte nicht im Westen und Osten zugleich kämpfen. Stalin traute Großbritannien
@@ -59,7 +59,7 @@ Belege dafür, dass man Hitler vielleicht hätte stoppen können: die Armee und 
 das Bündnis mit Frankreich; im März 1939 besetzte Hitler trotz des Abkommens Böhmen und Mähren. Historiker
 streiten darüber. Ein Beleg ist eine Tatsache, die ein Urteil stützt, eine Meinung ist keiner. Reihenfolge:
 „Anschluss“ Österreichs März 1938, Konferenz September 1938, Besetzung des Sudetengebiets Oktober 1938,
-Besetzung Prags März 1939, Hitler-Stalin-Pakt August 1939.
+Besetzung von Böhmen und Mähren März 1939, Hitler-Stalin-Pakt August 1939.
 
 ## Der Krieg in Europa bis 1942
 
@@ -69,13 +69,13 @@ Die angeblichen polnischen Angriffe, etwa auf den Sender Gleiwitz, hatte die SS 
 NS-Staates) selbst gespielt. Der Angriff sollte wie Verteidigung aussehen; in Wahrheit wollte Hitler
 „Lebensraum“ im Osten.
 
-Nach der Besetzung Prags glaubten Großbritannien und Frankreich Hitler nicht mehr, versprachen Polen Hilfe und
+Nach der Besetzung von Böhmen und Mähren glaubten Großbritannien und Frankreich Hitler nicht mehr, versprachen Polen Hilfe und
 erklärten Deutschland zwei Tage nach dem Überfall den Krieg. Polen wurde im Herbst 1939 besiegt. Die Sowjetunion
 besetzte den Osten, wie im Zusatzprotokoll vereinbart; das Zentrum stand als „Generalgouvernement“ unter
 deutscher Besatzung. „Blitzkrieg“ nannten die Nationalsozialisten schnelle Vorstöße mit Panzern und Flugzeugen.
 
 1940 besetzte die Wehrmacht Dänemark und Norwegen (April), die Niederlande, Belgien und Frankreich
-(Waffenstillstand im Juni). Die neutralen Länder griff Deutschland an, um besser gegen Frankreich und
+(Waffenstillstand im Juni). Elsass-Lothringen gliederte Deutschland sich ein. Schweden und Spanien blieben neutral. Die neutralen Länder griff Deutschland an, um besser gegen Frankreich und
 Großbritannien kämpfen zu können; Großbritannien hielt stand. Im Juni 1941 brach Hitler den Pakt und überfiel
 die Sowjetunion, um „Lebensraum“ und Rohstoffe zu erobern und den Kommunismus zu vernichten. 1941 und 1942 kamen
 Jugoslawien, Griechenland und große Teile der Sowjetunion unter deutsche Herrschaft oder die der Verbündeten.

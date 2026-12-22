@@ -45,7 +45,9 @@ How Hitler broke treaties step by step until 1939 and the area of Germany grew.
 
 ### The key question and your aim
 
-When was the Second World War, and what happened before it? The timeline answers this.
+When was the Second World War, and what happened before it? The **timeline** answers this.
+
+At the top you see the periods from prehistory to today. The sign ≈ means: the long prehistory is shortened a lot. The dark mark on the right below “Modern times” is the Second World War. The **close-up** below enlarges these years, and the numbers are explained in the list below it. There is nothing to click here.
 
 Interactive: Timeline from prehistory to today. At the right end of modern times the Second World War from 1939 to 1945 is marked. Before it come the First World War (1914) and the Weimar Republic (1919). Marked: 1939 invasion of Poland, 1941 invasion of the Soviet Union, 1945 end of the war in Europe.
 
@@ -73,7 +75,9 @@ Germany within its borders of 1937 is the starting point. From there it grew bec
 
 **Bohemia and Moravia.** Despite the agreement, the Wehrmacht also occupied Bohemia and Moravia in March 1939. A **protectorate** was set up there: it was called "protected" but ruled by Germany. Slovakia became a dependent state. In the same month Lithuania had to hand the Memel territory over to Germany.
 
-How far did Germany reach after each step? The map answers this. Click through the three stages: what is **new** has a thick edge.
+How far did Germany reach after each step? The **map** answers this.
+
+Above the map there are buttons, one for each **stage**, that is, a point in time. Below the map you find a sentence about the stage and a list of the areas. Colour and pattern show how an area stands to Germany: with blue stripes it belongs to Germany, with red checks it is ruled by Germany, with green dots it is a dependent or allied state. What is **new** has a thick edge. Click through the three stages.
 
 Interactive: Map of central Europe in three stages. 1937: Germany. 1938: Austria and the Sudetenland are added. March 1939: Bohemia and Moravia as a protectorate, Slovakia as a dependent state and the Memel territory are added.
 
@@ -136,8 +140,8 @@ Why did the other states let Hitler go ahead? The next page shows this with the 
 
 - Task: Which rule of the Treaty of Versailles or of an agreement did each step break?
 - Answer format: match each item on the left with one on the right
-- Solution: General conscription – The army was to remain a small professional force.; March into the Rhineland – The Rhineland was to stay free of troops.; "Anschluss" of Austria – Germany and Austria were not allowed to unite.; Occupation of Prague in March 1939 – The Munich Agreement had allowed only the Sudetenland.
-- Explanation: Each step broke a particular rule or promise. Because hardly anyone stopped Hitler, he dared more and more. None of these steps broke the rules on reparations, the payments to the winners of the First World War.
+- Solution: General conscription – The army was to remain a small professional force.; March into the Rhineland – The Rhineland was to stay free of troops.; "Anschluss" of Austria – Germany and Austria were not allowed to unite.; Occupation of Bohemia and Moravia – The Munich Agreement had allowed only the Sudetenland.
+- Explanation: Each step broke a particular rule or promise. Because hardly anyone stopped Hitler, he dared more and more.
 - Link: [../?via=tutor#schritt-und-vertragsbruch](../?via=tutor#schritt-und-vertragsbruch)
 
 ### Exercise karte-lesen

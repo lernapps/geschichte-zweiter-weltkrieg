@@ -120,7 +120,7 @@ Bild: Die Ruine der Atombombenkuppel von Hiroshima mit freiliegendem Kuppelgerü
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Kriege in Asien und Europa verbanden sich, weil Japan und Deutschland nun gemeinsam gegen die USA standen. – Aus zwei getrennten Kriegen wurde ein gemeinsamer.
   - ✗ Nach Pearl Harbor schlossen Japan und die Sowjetunion ein Bündnis gegen Deutschland. – Japan und Deutschland waren Verbündete.
-  - ✗ Mit Pearl Harbor griffen erstmals auch Staaten Europas in einen Krieg in Asien ein. – Europäische Kolonialmächte waren in Asien schon vorher beteiligt, und Pearl Harbor lag im Pazifik.
+  - ✗ Nach Pearl Harbor griff Japan zum ersten Mal auch China an. – Gegen China führte Japan schon seit 1937 Krieg.
 - Lösung: Die Kriege in Asien und Europa verbanden sich, weil Japan und Deutschland nun gemeinsam gegen die USA standen.
 - Erklärung: Der Angriff auf Pearl Harbor brachte die USA in den Krieg, und die Kriegserklärung Deutschlands verband die Kriege.
 - Link: [../?via=tutor#warum-weltkrieg](../?via=tutor#warum-weltkrieg)

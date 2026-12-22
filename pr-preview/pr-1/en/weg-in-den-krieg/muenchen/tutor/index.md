@@ -45,7 +45,7 @@ Judging a decision: could Hitler have been stopped in 1938?
 
 ### A decision without those concerned
 
-After this page you can judge the Munich Agreement and support your judgement with evidence. You build on the map of the last page.
+After this page you can judge the Munich Agreement and support your judgement with evidence. **Evidence** is a fact that supports a judgement. An opinion is not evidence, and neither is a fact that says nothing about the question. You build on the map of the last page.
 
 **Hitler's demand.** In 1938 Hitler demanded the **Sudetenland** from Czechoslovakia. His reason was that many German-speaking people lived there. In truth he wanted to break up the whole of Czechoslovakia. He had planned an attack for 1 October.
 
@@ -147,6 +147,6 @@ Why did those involved act in this way? The following paragraphs show their situ
 
 - Task: Put these events around the Munich Agreement in order, earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. "Anschluss" of Austria, 2. The Munich conference decides on the cession, 3. The Wehrmacht occupies the Sudetenland, 4. The Wehrmacht occupies Prague, 5. Hitler-Stalin Pact
-- Explanation: Austria came first in March 1938. The conference met in September, the occupation followed in October, Prague in March 1939 and the pact in August 1939.
+- Solution: 1. "Anschluss" of Austria, 2. The Munich conference decides on the cession, 3. The Wehrmacht occupies the Sudetenland, 4. The Wehrmacht occupies Bohemia and Moravia, 5. Hitler-Stalin Pact
+- Explanation: Austria came first in March 1938. The conference met in September, the occupation followed in October, Bohemia and Moravia in March 1939 and the pact in August 1939.
 - Link: [../?via=tutor#muenchen-ordnen](../?via=tutor#muenchen-ordnen)

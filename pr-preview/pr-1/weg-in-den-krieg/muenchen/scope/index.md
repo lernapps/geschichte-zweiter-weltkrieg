@@ -22,7 +22,7 @@ Belege dafür, dass man Hitler vielleicht hätte stoppen können: die Armee und 
 das Bündnis mit Frankreich; im März 1939 besetzte Hitler trotz des Abkommens Böhmen und Mähren. Historiker
 streiten darüber. Ein Beleg ist eine Tatsache, die ein Urteil stützt, eine Meinung ist keiner. Reihenfolge:
 „Anschluss“ Österreichs März 1938, Konferenz September 1938, Besetzung des Sudetengebiets Oktober 1938,
-Besetzung Prags März 1939, Hitler-Stalin-Pakt August 1939.
+Besetzung von Böhmen und Mähren März 1939, Hitler-Stalin-Pakt August 1939.
 
 ## Gehört nicht dazu
 
