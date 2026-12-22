@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Der Zweite Wel
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -124,8 +126,8 @@ Wer befahl was, wann, für wen und wozu? Quellenkärtchen zum Erlass:
 - Aufgabe: Was weiß man über die Aussage aus Gdynia?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die polnische Regierung sammelte sie im Ausland, um Hilfe für Polen zu gewinnen. – Darum sollte man sie ernst nehmen und mit anderen Quellen vergleichen.
   - ✗ Ein deutsches Gericht nahm sie auf, um die beiden Gendarmen zu bestrafen. – Sie erschien in einem Buch für Leser im Ausland.
+  - ✓ Die polnische Regierung sammelte sie im Ausland, um Hilfe für Polen zu gewinnen. – Darum sollte man sie ernst nehmen und mit anderen Quellen vergleichen.
   - ✗ Die Frau schrieb sie nach dem Krieg als Erinnerung für ihre Kinder auf. – Sie wurde schon 1942 gedruckt, mitten im Krieg.
 - Lösung: Die polnische Regierung sammelte sie im Ausland, um Hilfe für Polen zu gewinnen.
 - Erklärung: Die Aussage zeigt, was eine Frau erlebte. Dass viele Polen so vertrieben wurden, belegen andere Quellen.
@@ -136,9 +138,9 @@ Wer befahl was, wann, für wen und wozu? Quellenkärtchen zum Erlass:
 - Aufgabe: Woran erkennt man, dass die Gewalt gegen Zivilisten geplant war?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Erlass stammt vom Mai 1941, also aus der Zeit vor dem Überfall. – Der Überfall begann erst im Juni.
   - ✗ Der Erlass berichtet, was Soldaten in den ersten Kriegswochen getan hatten. – Als er geschrieben wurde, hatte der Überfall noch nicht begonnen.
   - ✗ Der Erlass wurde nach dem Krieg von einem Gericht über die Täter verfasst. – Er ist ein Befehl der Wehrmachtführung von 1941.
+  - ✓ Der Erlass stammt vom Mai 1941, also aus der Zeit vor dem Überfall. – Der Überfall begann erst im Juni.
 - Lösung: Der Erlass stammt vom Mai 1941, also aus der Zeit vor dem Überfall.
 - Erklärung: Ein Befehl vor dem Überfall zeigt Absicht und Planung.
 - Link: [../?via=tutor#erlass-einordnen](../?via=tutor#erlass-einordnen)
@@ -148,10 +150,10 @@ Wer befahl was, wann, für wen und wozu? Quellenkärtchen zum Erlass:
 - Aufgabe: Welche Aussagen über die Befehle und Pläne für den Krieg im Osten stimmen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die meisten gestorbenen sowjetischen Kriegsgefangenen fielen im Kampf. – Die meisten starben in den Lagern durch Hunger, Kälte und Krankheit.
   - ✓ Soldaten mussten nach Gewalt gegen Zivilisten nicht vor Gericht. – Das regelte der Erlass vom 13. Mai 1941.
   - ✗ Gefangene Kommissare sollten vor ein Militärgericht kommen. – Sie sollten erschossen werden.
   - ✓ Die Planer wussten, dass ihre Pläne für das Essen der Truppe Millionen das Leben kosten würden. – Die Truppe sollte sich aus dem besetzten Land ernähren.
-  - ✗ Die meisten gestorbenen sowjetischen Kriegsgefangenen fielen im Kampf. – Die meisten starben in den Lagern durch Hunger, Kälte und Krankheit.
 - Lösung: Soldaten mussten nach Gewalt gegen Zivilisten nicht vor Gericht.; Die Planer wussten, dass ihre Pläne für das Essen der Truppe Millionen das Leben kosten würden.
 - Erklärung: Zusammen zeigen die Befehle und Pläne, dass Zivilisten und Gefangene nicht geschont werden sollten.
 - Link: [../?via=tutor#massnahme-und-wirkung](../?via=tutor#massnahme-und-wirkung)

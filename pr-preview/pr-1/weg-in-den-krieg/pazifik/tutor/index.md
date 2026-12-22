@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Der Zweite Wel
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -117,8 +119,8 @@ Bild: Die Ruine der Atombombenkuppel von Hiroshima mit freiliegendem Kuppelgerü
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Kriege in Asien und Europa verbanden sich, weil Japan und Deutschland nun gemeinsam gegen die USA standen. – Aus zwei getrennten Kriegen wurde ein gemeinsamer.
-  - ✗ Mit Pearl Harbor griffen erstmals auch Staaten Europas in einen Krieg in Asien ein. – Europäische Kolonialmächte waren in Asien schon vorher beteiligt, und Pearl Harbor lag im Pazifik.
   - ✗ Nach Pearl Harbor schlossen Japan und die Sowjetunion ein Bündnis gegen Deutschland. – Japan und Deutschland waren Verbündete.
+  - ✗ Mit Pearl Harbor griffen erstmals auch Staaten Europas in einen Krieg in Asien ein. – Europäische Kolonialmächte waren in Asien schon vorher beteiligt, und Pearl Harbor lag im Pazifik.
 - Lösung: Die Kriege in Asien und Europa verbanden sich, weil Japan und Deutschland nun gemeinsam gegen die USA standen.
 - Erklärung: Der Angriff auf Pearl Harbor brachte die USA in den Krieg, und die Kriegserklärung Deutschlands verband die Kriege.
 - Link: [../?via=tutor#warum-weltkrieg](../?via=tutor#warum-weltkrieg)
@@ -128,10 +130,10 @@ Bild: Die Ruine der Atombombenkuppel von Hiroshima mit freiliegendem Kuppelgerü
 - Aufgabe: Welche Gründe hatte die Regierung der USA für die Atombomben?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Sie wollte Japan zwingen, den USA wieder Öl zu liefern. – Es war umgekehrt: Die USA hatten Japan kein Öl mehr geliefert.
   - ✓ Sie wollte den Krieg schnell beenden. – Japan kämpfte noch immer weiter.
   - ✓ Sie wollte bei einer Landung in Japan nicht viele Soldaten verlieren. – Eine Landung hätte viele eigene Soldaten das Leben gekostet.
   - ✗ Sie wollte der Sowjetunion helfen, Gebiete in Asien zu gewinnen. – Gebiete gewinnen wollte die Sowjetunion selbst. Das war kein Grund der USA.
-  - ✗ Sie wollte Japan zwingen, den USA wieder Öl zu liefern. – Es war umgekehrt: Die USA hatten Japan kein Öl mehr geliefert.
 - Lösung: Sie wollte den Krieg schnell beenden.; Sie wollte bei einer Landung in Japan nicht viele Soldaten verlieren.
 - Erklärung: Ob die Bomben notwendig waren, ist bis heute umstritten. Historiker streiten auch, ob die USA der Sowjetunion ihre Stärke zeigen wollten.
 - Link: [../?via=tutor#atombombe-urteil](../?via=tutor#atombombe-urteil)
@@ -141,8 +143,8 @@ Bild: Die Ruine der Atombombenkuppel von Hiroshima mit freiliegendem Kuppelgerü
 - Aufgabe: Welche Antwort auf die Leitfrage passt zu dem, was du in diesem Kapitel erfahren hast?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Vielleicht: Gegen frühe Schritte wehrte sich niemand. Ob Widerstand Hitler aufgehalten hätte, ist aber umstritten. – Das Urteil nennt einen Beleg und seine Grenze.
   - ✗ Ja: Großbritannien und Frankreich waren 1938 voll gerüstet und hätten Hitler nur drohen müssen. – Großbritannien rüstete 1938 noch auf.
+  - ✓ Vielleicht: Gegen frühe Schritte wehrte sich niemand. Ob Widerstand Hitler aufgehalten hätte, ist aber umstritten. – Das Urteil nennt einen Beleg und seine Grenze.
   - ✗ Nein: Die anderen Staaten erfuhren von Hitlers Schritten erst, als der Krieg schon begonnen hatte. – Sie kannten die Schritte und stimmten in München sogar einem zu.
 - Lösung: Vielleicht: Gegen frühe Schritte wehrte sich niemand. Ob Widerstand Hitler aufgehalten hätte, ist aber umstritten.
 - Erklärung: Eine gute Antwort auf eine Leitfrage nennt Belege und sagt, wo ihre Grenzen sind.

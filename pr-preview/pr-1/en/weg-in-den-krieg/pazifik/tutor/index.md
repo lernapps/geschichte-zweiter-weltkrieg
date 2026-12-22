@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Second World War�
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -117,8 +119,8 @@ Picture: The ruin of the Atomic Bomb Dome in Hiroshima with its bare dome frame,
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The wars in Asia and Europe joined because Japan and Germany now stood together against the USA. – Two separate wars became one.
-  - ✗ With Pearl Harbor European states for the first time joined a war in Asia. – European colonial powers were involved in Asia earlier, and Pearl Harbor lay in the Pacific.
   - ✗ After Pearl Harbor Japan and the Soviet Union made an alliance against Germany. – Japan and Germany were allies.
+  - ✗ With Pearl Harbor European states for the first time joined a war in Asia. – European colonial powers were involved in Asia earlier, and Pearl Harbor lay in the Pacific.
 - Solution: The wars in Asia and Europe joined because Japan and Germany now stood together against the USA.
 - Explanation: The attack on Pearl Harbor brought the USA into the war, and Germany's declaration of war joined the wars.
 - Link: [../?via=tutor#warum-weltkrieg](../?via=tutor#warum-weltkrieg)
@@ -128,10 +130,10 @@ Picture: The ruin of the Atomic Bomb Dome in Hiroshima with its bare dome frame,
 - Task: What reasons did the US government have for the atomic bombs?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ It wanted to force Japan to deliver oil to the USA again. – It was the other way round: the USA had stopped delivering oil to Japan.
   - ✓ It wanted to end the war quickly. – Japan was still fighting on.
   - ✓ It did not want to lose many soldiers in a landing in Japan. – A landing would have cost many of its own soldiers their lives.
   - ✗ It wanted to help the Soviet Union gain territory in Asia. – It was the Soviet Union that wanted to gain territory. That was not a reason of the USA.
-  - ✗ It wanted to force Japan to deliver oil to the USA again. – It was the other way round: the USA had stopped delivering oil to Japan.
 - Solution: It wanted to end the war quickly.; It did not want to lose many soldiers in a landing in Japan.
 - Explanation: Whether the bombs were necessary is still disputed. Historians also argue whether the USA wanted to show the Soviet Union its strength.
 - Link: [../?via=tutor#atombombe-urteil](../?via=tutor#atombombe-urteil)
@@ -141,8 +143,8 @@ Picture: The ruin of the Atomic Bomb Dome in Hiroshima with its bare dome frame,
 - Task: Which answer to the key question fits what you learned in this chapter?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Perhaps: no one resisted the early steps. But it is disputed whether resistance would have stopped Hitler. – The judgement names evidence and its limit.
   - ✗ Yes: Britain and France were fully armed in 1938 and only had to threaten Hitler. – Britain was still arming in 1938.
+  - ✓ Perhaps: no one resisted the early steps. But it is disputed whether resistance would have stopped Hitler. – The judgement names evidence and its limit.
   - ✗ No: the other states learned of Hitler's steps only when the war had already begun. – They knew of the steps and in Munich even agreed to one.
 - Solution: Perhaps: no one resisted the early steps. But it is disputed whether resistance would have stopped Hitler.
 - Explanation: A good answer to a key question names evidence and says where its limits are.
