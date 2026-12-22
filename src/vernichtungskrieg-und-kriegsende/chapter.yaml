@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Vernichtungskrieg und Kriegsende, en: War of annihilation and the end of the war }
+summary:
+  de: Warum der Krieg im Osten ein Vernichtungskrieg war, wie der Krieg 1945 endete und warum Millionen Menschen fliehen mussten oder vertrieben wurden.
+  en: Why the war in the east was a war of annihilation, how the war ended in 1945 and why millions of people had to flee or were expelled.
+pages: [vernichtungskrieg, kriegsende, achter-mai, flucht-und-vertreibung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /vernichtungskrieg-und-kriegsende/vernichtungskrieg/#massnahme-und-wirkung
+        - /vernichtungskrieg-und-kriegsende/vernichtungskrieg/#vom-plan-zur-folge
+    - exercises:
+        - /vernichtungskrieg-und-kriegsende/kriegsende/#weg-zur-kapitulation
+        - /vernichtungskrieg-und-kriegsende/kriegsende/#bedingungslos
+    - exercises:
+        - /vernichtungskrieg-und-kriegsende/achter-mai/#sicht-und-aussage
+        - /vernichtungskrieg-und-kriegsende/achter-mai/#jahre-diktatur
+    - exercises:
+        - /vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/#fluchtgruende
+        - /vernichtungskrieg-und-kriegsende/flucht-und-vertreibung/#weg-und-ort

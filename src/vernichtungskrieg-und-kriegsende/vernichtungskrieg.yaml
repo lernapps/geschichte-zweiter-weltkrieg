@@ -1,0 +1,441 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Vernichtungskrieg im Osten
+  en: War of annihilation in the East
+description:
+  de: Warum der Krieg gegen die Sowjetunion kein Krieg wie jeder andere war und was er für die Menschen bedeutete, die nicht kämpften.
+  en: Why the war against the Soviet Union was not a war like any other and what it meant for people who did not fight.
+competencies: [vernichtungskrieg]
+scope:
+  de: |
+    Warum der Krieg gegen die Sowjetunion ein Vernichtungskrieg war: Er sollte nicht nur die gegnerische Armee
+    besiegen, sondern auch große Teile der Bevölkerung töten, vertreiben oder verhungern lassen, und brach damit das
+    Kriegsrecht, das Zivilisten und Gefangene schützt. Deutschland griff am 22. Juni 1941 ohne Kriegserklärung an,
+    trotz des Pakts von 1939; die Menschen dort verteidigten Land und Leben. Die Nationalsozialisten wollten
+    „Lebensraum“ für deutsche Siedler, hielten die Menschen dort für „minderwertig“ und wollten den Kommunismus
+    vernichten.
+
+    Die Gewalt gegen Zivilisten begann schon im Herbst 1939 im besetzten Polen: In Gebieten, die „deutsch“ werden
+    sollten, auch in Gdynia, mussten polnische Familien ihre Wohnungen für Deutsche räumen. Frau J. K. berichtet,
+    wie Gendarmen sie am 17. Oktober 1939 mit ihren Kindern aus der Wohnung holten und in verriegelte Güterwagen
+    brachten. Ihre Aussage sammelte die polnische Exilregierung, um Hilfe für Polen zu gewinnen (gedruckt 1942,
+    Tradition, nicht unabhängig geprüft).
+
+    Planung: Der Erlass der Wehrmachtführung vom 13. Mai 1941, ein Überrest aus der Zeit vor dem Überfall,
+    verlangte, Angriffe von Zivilisten bis zur Vernichtung niederzukämpfen. Verdächtige kamen nicht vor ein
+    Militärgericht, ein Offizier entschied über Erschießung; deutsche Soldaten mussten nach Gewalt gegen Zivilisten
+    nicht vor Gericht. Gefangene Kommissare (politische Aufseher der Roten Armee) sollten erschossen werden. Die
+    Truppen sollten sich aus dem Land ernähren; die Planer wussten, dass Millionen verhungern würden, und planten
+    das ein.
+
+    Folgen: Millionen Zivilisten und Kriegsgefangene in der Sowjetunion und in Polen wurden verhungern gelassen,
+    erschossen oder durch Zwangsarbeit getötet. Von etwa 5,7 Millionen sowjetischen Kriegsgefangenen starben etwa
+    3,3 Millionen, meist in den Lagern durch Hunger, Kälte, Krankheit, vor allem im Winter 1941/42. Die Sowjetunion
+    verlor 24 bis 27 Millionen Menschen, mehr als die Hälfte Zivilisten (Schätzungen). Täter waren nicht nur die SS,
+    sondern auch die Wehrmacht.
+  en: |
+    Why the war against the Soviet Union was a war of extermination: it was meant not only to defeat the enemy’s
+    army but also to kill, expel or starve large parts of the population, and so broke the laws of war that protect
+    civilians and prisoners. Germany attacked on 22 June 1941 without a declaration of war, despite the pact of
+    1939; the people there defended their country and their lives. The Nazis wanted “living space” for German
+    settlers, regarded the people there as “inferior” and wanted to destroy communism.
+
+    Violence against civilians began as early as autumn 1939 in occupied Poland: in areas that were to become
+    “German”, including Gdynia, Polish families had to leave their homes for Germans. Mrs J. K. reports how
+    gendarmes took her and her children from their flat on 17 October 1939 and put them into bolted goods wagons.
+    Her statement was collected by the Polish government in exile to win help for Poland (printed 1942, a tradition,
+    not independently checked).
+
+    Planning: the decree of the Wehrmacht leadership of 13 May 1941, a remnant from before the invasion, ordered
+    that attacks by civilians be fought down to the point of annihilation. Suspects did not come before a military
+    court, an officer decided whether they were shot; German soldiers did not have to be prosecuted for violence
+    against civilians. Captured commissars (political overseers of the Red Army) were to be shot. The troops were to
+    live off the land; the planners knew that millions would starve and factored this in.
+
+    Consequences: millions of civilians and prisoners of war in the Soviet Union and in Poland were starved, shot or
+    killed by forced labour. Of about 5.7 million Soviet prisoners of war about 3.3 million died, mostly in the
+    camps from hunger, cold and disease, above all in the winter of 1941/42. The Soviet Union lost 24 to 27 million
+    people, more than half of them civilians (estimates). The perpetrators were not only the SS but also the
+    Wehrmacht.
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Worum es geht, en: What this is about }
+    blocks:
+      - type: note
+        title: { de: Hinweis, en: Note }
+        blocks:
+          - type: text
+            text:
+              de: "Dieses Kapitel handelt von Gewalt und Mord im Krieg. Wir zeigen keine Fotos von Toten. Der Mord an den Jüdinnen und Juden Europas steht in der eigenen App [„Ausgrenzung, Verfolgung und Holocaust“](https://lernapps.net/geschichte-holocaust/)."
+              en: 'This chapter is about violence and killing in the war. We show no photos of dead people. The murder of the Jews of Europe is in the separate app ["Ausgrenzung, Verfolgung und Holocaust"](https://lernapps.net/geschichte-holocaust/).'
+      - type: text
+        text:
+          de: |
+            **Leitfrage dieses Kapitels: War der 8. Mai 1945 eine Niederlage oder eine Befreiung?** Um sie zu beantworten, musst du wissen, was der Krieg im Osten für die Menschen dort bedeutete. Danach kannst du erklären, warum der Krieg gegen die Sowjetunion ein **Vernichtungskrieg** war. Du baust auf der Karte von 1942 und dem ersten Kapitel auf.
+
+            Suche auf dem Zeitstrahl den Überfall auf die Sowjetunion: Wann geschah er?
+          en: |
+            **Key question of this chapter: Was 8 May 1945 a defeat or a liberation?** To answer it, you need to know what the war in the east meant for the people there. After this page you can explain why the war against the Soviet Union was a **war of annihilation**. You build on the map of 1942 and the first chapter.
+
+            Find the invasion of the Soviet Union on the timeline: when did it happen?
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1939, bis: 1945, name: { de: Zweiter Weltkrieg, en: Second World War } }
+          frueher:
+            - { name: { de: Erster Weltkrieg, en: First World War }, jahr: 1914 }
+            - { name: { de: Weimarer Republik, en: Weimar Republic }, jahr: 1919 }
+          ereignisse:
+            - { name: { de: Überfall auf Polen, en: Invasion of Poland }, jahr: 1939 }
+            - { name: { de: Überfall auf die Sowjetunion, en: Invasion of the Soviet Union }, jahr: 1941 }
+            - { name: { de: Kriegsende in Europa, en: End of the war in Europe }, jahr: 1945 }
+          texte:
+            massstab: { de: "Maßstab: großer Zeitstrahl", en: "Scale: big timeline" }
+            kaestchen:
+              { de: "Die Epochen von der Urgeschichte bis heute.", en: "The periods from prehistory to today." }
+            satz:
+              de: "Zeitstrahl: Der Zweite Weltkrieg von 1939 bis 1945, nach dem Ersten Weltkrieg 1914 und der Weimarer Republik 1919. Eingetragen sind der Überfall auf Polen 1939, der Überfall auf die Sowjetunion 1941 und das Kriegsende in Europa 1945."
+              en: "Timeline: the Second World War from 1939 to 1945, after the First World War in 1914 and the Weimar Republic in 1919. Marked are the invasion of Poland in 1939, the invasion of the Soviet Union in 1941 and the end of the war in Europe in 1945."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+        nojs:
+          de: "Zeitstrahl von der Urgeschichte bis heute. Am rechten Ende der Neuzeit ist der Zweite Weltkrieg von 1939 bis 1945 markiert. Davor stehen der Erste Weltkrieg (1914) und die Weimarer Republik (1919). Eingetragen sind: 1939 Überfall auf Polen, 1941 Überfall auf die Sowjetunion, 1945 Kriegsende in Europa."
+          en: "Timeline from prehistory to today. At the right end of modern times the Second World War from 1939 to 1945 is marked. Before it come the First World War (1914) and the Weimar Republic (1919). Marked: 1939 invasion of Poland, 1941 invasion of the Soviet Union, 1945 end of the war in Europe."
+      - type: text
+        text:
+          de: |
+            **Der Überfall.** Am 22. Juni 1941 griff Deutschland die Sowjetunion an, ohne Kriegserklärung und obwohl es 1939 einen Pakt mit ihr geschlossen hatte. Die Wehrmacht, die deutsche Armee, kämpfte nun gegen die Rote Armee, die Armee der Sowjetunion. Für die Menschen dort ging es darum, ihr Land und ihr Leben zu verteidigen.
+
+            **Die Ziele.** Die Nationalsozialisten wollten im Osten „Lebensraum“ erobern, also Land für deutsche Siedler. Die Menschen dort hielten sie für „minderwertig“. Deshalb wollten sie auf deren Leben keine Rücksicht nehmen. Außerdem wollten sie den Kommunismus vernichten, der die Sowjetunion regierte.
+
+            **Die Folgen.** Die Deutschen töteten in der Sowjetunion und in Polen Millionen Zivilisten, also Menschen, die nicht kämpfen, und Kriegsgefangene: Sie ließen sie verhungern, erschossen sie oder zwangen sie zu schwerer Arbeit, an der viele starben.
+          en: |
+            **The invasion.** On 22 June 1941 Germany attacked the Soviet Union, without a declaration of war and although it had made a pact with it in 1939. The Wehrmacht, the German army, now fought against the Red Army, the army of the Soviet Union. For the people there it was a matter of defending their country and their lives.
+
+            **The aims.** The Nazis wanted to conquer "living space" in the east, that is, land for German settlers. They regarded the people there as "inferior". Therefore they did not intend to show any consideration for their lives. They also wanted to destroy communism, which ruled the Soviet Union.
+
+            **The consequences.** In the Soviet Union and in Poland the Germans killed millions of civilians, that is, people who do not fight, and prisoners of war: they let them starve, shot them or forced them to do hard labour from which many died.
+      - type: definition
+        term: { de: Vernichtungskrieg, en: War of annihilation }
+        explanation:
+          de: "Ein Krieg, der nicht nur die Armee des Gegners besiegen soll. Er soll auch große Teile der Bevölkerung töten, vertreiben oder verhungern lassen. Damit bricht er das Kriegsrecht, das Zivilisten und Gefangene schützt."
+          en: "A war that is meant not only to defeat the enemy army. It is also meant to kill, expel or starve large parts of the population. In doing so it breaks the laws of war that protect civilians and prisoners."
+  - type: section
+    id: zeugnis
+    title: { de: Eine Frau berichtet, en: A woman reports }
+    blocks:
+      - type: text
+        text:
+          de: "Die Gewalt gegen Zivilisten begann nicht erst 1941. Schon im Herbst 1939 besetzte Deutschland Polen. Einen Teil davon machte es zu einem Teil Deutschlands, auch die Stadt Gdynia. Die Nationalsozialisten wollten dieses Gebiet „deutsch“ machen. Deshalb mussten polnische Familien ihre Wohnungen für Deutsche räumen. Eine Betroffene berichtet:"
+          en: 'Violence against civilians did not begin only in 1941. As early as autumn 1939 Germany occupied Poland. It made one part of it a part of Germany, including the city of Gdynia. The Nazis wanted to make this area "German". Therefore Polish families had to leave their homes to Germans. One of those affected reports:'
+      # reading-text
+      - type: quote
+        text:
+          de: "Am 17. Oktober 1939 hörte ich um 8 Uhr morgens jemanden an die Tür meiner Wohnung klopfen. […] Ich fand dort zwei deutsche Gendarmen, die mir barsch sagten, ich müsse in wenigen Stunden mit meinen Kindern und allen im Haus reisefertig sein. Als ich sagte, dass ich kleine Kinder habe, dass mein Mann Kriegsgefangener sei und dass ich in so kurzer Zeit nicht reisefertig sein könne, antworteten die Gendarmen, ich müsse nicht nur bereit sein, sondern die Wohnung müsse gefegt, das Geschirr gespült und die Schlüssel in den Schränken gelassen werden, damit die Deutschen, die in meinem Haus wohnen sollten, keine Mühe hätten. […] Dann brachten sie uns zum Bahnhof, aber erst am Abend pferchten sie uns in schmutzige Güterwagen, deren Türen dann verriegelt und versiegelt wurden. In diesen Wagen, von denen die meisten mit vierzig Menschen gefüllt waren, verbrachten wir drei Tage, ohne jede Möglichkeit hinauszukommen."
+          en: "On October 17, 1939, at 8 a.m. I heard someone knocking at the door of my flat. […] I found there two German gendarmes, who roughly told me that in a few hours I had to be ready to travel with my children and everybody in the house. When I said that I had small children, that my husband was a prisoner of war, and that I could not get ready to travel in so short a time, the gendarmes answered that not only must I be ready, but that the flat must be swept, the plates and dishes washed and the keys left in the cupboards, so that the Germans who were to live in my house should have no trouble. […] Then they took us to the railway station, but only in the evening did they pack us into filthy goods trucks, the doors of which were then bolted and sealed. In these trucks, most of which were packed with forty people, we spent three days, without any possibility of getting out."
+        origin:
+          author: { de: "Frau J. K. aus Gdynia (Name abgekürzt)", en: "Mrs. J. K. of Gdynia (name abbreviated)" }
+          work: { de: "Aussage in: The Black Book of Poland", en: "Deposition in: The Black Book of Poland" }
+          year: 1939
+        source:
+          {
+            de: "The Black Book of Poland, New York 1942, S. 184, https://archive.org/details/TheBlackBookOfPoland (Public Domain Mark); englischer Wortlaut der zeitgenössischen Übersetzung; deutsche Fassung: eigene Übersetzung",
+            en: "The Black Book of Poland, New York 1942, p. 184, https://archive.org/details/TheBlackBookOfPoland (Public Domain Mark); English wording of the contemporary translation",
+          }
+        licence: Zitat
+      - type: table
+        caption:
+          {
+            de: "Wer berichtet hier, wann, für wen und warum? Quellenkärtchen zur Aussage aus Gdynia",
+            en: "Who is reporting here, when, for whom and why? Source card for the deposition from Gdynia",
+          }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Die Aussage einer Frau über ihre Vertreibung", en: "A woman's deposition about her expulsion" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Frau J. K. aus Gdynia, eine Polin; der Name ist abgekürzt",
+                en: "Mrs. J. K. of Gdynia, a Polish woman; the name is abbreviated",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - {
+                de: "Aufgeschrieben nach dem 17. Oktober 1939, gedruckt 1942",
+                en: "Written down after 17 October 1939, printed 1942",
+              }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für Leserinnen und Leser im Ausland", en: "For readers abroad" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Die polnische Regierung arbeitete nach der Besetzung im Ausland (Exilregierung). Sie sammelte Aussagen, damit die Welt von der deutschen Besatzung erfuhr und Polen half. Die Sammlung warb also auch für ihre Sache.",
+                en: "After the occupation the Polish government worked from abroad (government in exile). It collected depositions so that the world would learn about the German occupation and help Poland. So the collection was also advocacy for its cause.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Tradition: eine Aussage, die für andere festgehalten wurde; unabhängig geprüft ist sie nicht",
+                en: "Tradition: a deposition recorded for others; it has not been independently checked",
+              }
+      - type: single-choice
+        id: polen-aussage
+        text:
+          de: "Was weiß man über die Aussage aus Gdynia?"
+          en: "What do we know about the deposition from Gdynia?"
+        options:
+          - text:
+              {
+                de: "Ein deutsches Gericht nahm sie auf, um die beiden Gendarmen zu bestrafen.",
+                en: "A German court recorded it in order to punish the two gendarmes.",
+              }
+            correct: false
+            info:
+              {
+                de: "Sie erschien in einem Buch für Leser im Ausland.",
+                en: "It appeared in a book for readers abroad.",
+              }
+          - text:
+              {
+                de: "Die polnische Regierung sammelte sie im Ausland, um Hilfe für Polen zu gewinnen.",
+                en: "The Polish government collected it abroad to win help for Poland.",
+              }
+            correct: true
+            info:
+              {
+                de: "Darum sollte man sie ernst nehmen und mit anderen Quellen vergleichen.",
+                en: "So one should take it seriously and compare it with other sources.",
+              }
+          - text:
+              {
+                de: "Die Frau schrieb sie nach dem Krieg als Erinnerung für ihre Kinder auf.",
+                en: "The woman wrote it down after the war as a memory for her children.",
+              }
+            correct: false
+            info:
+              {
+                de: "Sie wurde schon 1942 gedruckt, mitten im Krieg.",
+                en: "It was printed as early as 1942, in the middle of the war.",
+              }
+        explanation:
+          de: "Die Aussage zeigt, was eine Frau erlebte. Dass viele Polen so vertrieben wurden, belegen andere Quellen."
+          en: "The deposition shows what one woman experienced. That many Poles were expelled in this way is shown by other sources."
+  - type: section
+    id: quelle
+    title: { de: Ein Erlass als Quelle, en: A decree as a source }
+    blocks:
+      - type: text
+        text:
+          de: "Die Führung der Wehrmacht plante Gewalt gegen Zivilisten schon vor dem Überfall. Das zeigt ein Erlass, also eine Anordnung von oben. Darin steht:"
+          en: "The leadership of the Wehrmacht planned violence against civilians even before the invasion. A decree, that is, an order from above, shows this. It says:"
+      # reading-text
+      - type: quote
+        text:
+          de: "Auch alle anderen Angriffe feindlicher Zivilpersonen gegen die Wehrmacht, ihre Angehörigen und das Gefolge sind von der Truppe auf der Stelle mit den äußersten Mitteln bis zur Vernichtung des Angreifers niederzukämpfen."
+          en: "Also all other attacks by enemy civilians against the Wehrmacht, its members and its followers are to be fought down by the troops on the spot with the most extreme means, up to the destruction of the attacker."
+        origin:
+          author:
+            {
+              de: "Oberkommando der Wehrmacht (Wilhelm Keitel) im Auftrag Hitlers",
+              en: "High Command of the Wehrmacht (Wilhelm Keitel) on Hitler's behalf",
+            }
+          work:
+            {
+              de: "Erlass über die Ausübung der Kriegsgerichtsbarkeit im Gebiet „Barbarossa“ (Deckname des Überfalls), Abschnitt I, Ziffer 3",
+              en: 'Decree on the exercise of military jurisdiction in the "Barbarossa" area (code name of the invasion), section I, point 3',
+            }
+          year: 1941
+        source:
+          {
+            de: "Abdruck in Aus Politik und Zeitgeschichte 1957/27, Dokument 22, https://www.bpb.de/system/files/apuz_files/1957-27/APuZ_1957_27.pdf; englisch: eigene Übersetzung",
+            en: "Printed in Aus Politik und Zeitgeschichte 1957/27, document 22, https://www.bpb.de/system/files/apuz_files/1957-27/APuZ_1957_27.pdf; English: own translation",
+          }
+        licence: gemeinfrei
+      - type: table
+        caption:
+          {
+            de: "Wer befahl was, wann, für wen und wozu? Quellenkärtchen zum Erlass",
+            en: "Who ordered what, when, for whom and to what end? Source card for the decree",
+          }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Ein Befehl der Wehrmachtführung für den Krieg im Osten",
+                en: "An order of the Wehrmacht leadership for the war in the east",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Das Oberkommando der Wehrmacht, im Auftrag Hitlers",
+                en: "The High Command of the Wehrmacht, on Hitler's behalf",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "13. Mai 1941, vor dem Überfall", en: "13 May 1941, before the invasion" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für die Soldaten und Offiziere des Heeres", en: "For the soldiers and officers of the army" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Die Truppe sollte hart gegen Zivilisten vorgehen dürfen, ohne bestraft zu werden. Soldaten, die Zivilisten Gewalt antaten, mussten kaum Strafe fürchten.",
+                en: "The troops were to be allowed to act harshly against civilians without being punished. Soldiers who did violence to civilians had little to fear.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Überrest: ein amtlicher Befehl aus der Zeit selbst",
+                en: "Remains: an official order from the time itself",
+              }
+      - type: text
+        text:
+          de: |
+            **Was der Erlass regelte.** Kriegsgerichtsbarkeit heißt: das Recht von Militärgerichten, über Straftaten zu urteilen. Feindliche Zivilisten kamen nun nicht mehr vor ein solches Gericht. Über Verdächtige entschied ein Offizier, ob sie erschossen wurden. Und deutsche Soldaten, die Zivilisten Gewalt antaten, mussten nicht vor Gericht gestellt werden.
+
+            **Weitere Befehle.** Gefangene Kommissare, die politischen Aufseher der Roten Armee, sollten erschossen werden. Die NS-Führung sah in ihnen die Träger des Kommunismus. Viele Offiziere teilten diese Feindschaft und gaben die Befehle weiter.
+
+            **Hunger.** Die deutschen Truppen sollten sich aus dem besetzten Land ernähren, damit weniger Essen aus Deutschland kommen musste. Die Planer wussten, dass dadurch Millionen Menschen verhungern würden, und planten das ein.
+
+            **Kriegsgefangene.** Von etwa 5,7 Millionen sowjetischen Kriegsgefangenen starben etwa 3,3 Millionen, die meisten in den Lagern durch Hunger, Kälte und Krankheit (Schätzung der Forschung nach Christian Streit).
+
+            **Die Toten.** Nach Schätzungen der Forschung verlor die Sowjetunion insgesamt 24 bis 27 Millionen Menschen, mehr als die Hälfte davon Zivilisten. Die Zahlen schwanken je nach Zählung. Sie stammen aus Überblicken des Deutschen Historischen Museums und der Bundeszentrale für politische Bildung.
+
+            **Die Täter.** An diesen Verbrechen war nicht nur die SS beteiligt, sondern auch die Wehrmacht.
+          en: |
+            **What the decree laid down.** Military jurisdiction means the right of military courts to judge crimes. Enemy civilians now no longer came before such a court. An officer decided whether suspects were shot. And German soldiers who did violence to civilians did not have to be put on trial.
+
+            **Further orders.** Captured commissars, the political overseers of the Red Army, were to be shot. The Nazi leadership saw them as the bearers of communism. Many officers shared this hostility and passed the orders on.
+
+            **Hunger.** The German troops were to feed themselves from the occupied land, so that less food had to come from Germany. The planners knew that millions of people would starve as a result, and built this into their plans.
+
+            **Prisoners of war.** Of about 5.7 million Soviet prisoners of war about 3.3 million died, most of them in the camps from hunger, cold and disease (estimate of research following Christian Streit).
+
+            **The dead.** By research estimates the Soviet Union lost 24 to 27 million people in all, more than half of them civilians. The numbers vary with the way of counting. They come from overviews by the German Historical Museum and the Federal Agency for Civic Education.
+
+            **The perpetrators.** Not only the SS took part in these crimes, but also the Wehrmacht.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: erlass-einordnen
+        text:
+          de: "Woran erkennt man, dass die Gewalt gegen Zivilisten geplant war?"
+          en: "How can one tell that the violence against civilians was planned?"
+        options:
+          - text:
+              {
+                de: "Der Erlass berichtet, was Soldaten in den ersten Kriegswochen getan hatten.",
+                en: "The decree reports what soldiers had done in the first weeks of the war.",
+              }
+            correct: false
+            info:
+              {
+                de: "Als er geschrieben wurde, hatte der Überfall noch nicht begonnen.",
+                en: "When it was written, the invasion had not yet begun.",
+              }
+          - text:
+              {
+                de: "Der Erlass wurde nach dem Krieg von einem Gericht über die Täter verfasst.",
+                en: "The decree was written after the war by a court judging the perpetrators.",
+              }
+            correct: false
+            info:
+              {
+                de: "Er ist ein Befehl der Wehrmachtführung von 1941.",
+                en: "It is an order of the Wehrmacht leadership from 1941.",
+              }
+          - text:
+              {
+                de: "Der Erlass stammt vom Mai 1941, also aus der Zeit vor dem Überfall.",
+                en: "The decree dates from May 1941, that is, from before the invasion.",
+              }
+            correct: true
+            info: { de: "Der Überfall begann erst im Juni.", en: "The invasion began only in June." }
+        explanation:
+          de: "Ein Befehl vor dem Überfall zeigt Absicht und Planung."
+          en: "An order before the invasion shows intent and planning."
+      - type: multiple-choice
+        id: massnahme-und-wirkung
+        text:
+          de: "Welche Aussagen über die Befehle und Pläne für den Krieg im Osten stimmen?"
+          en: "Which statements about the orders and plans for the war in the east are correct?"
+        options:
+          - text:
+              {
+                de: "Die meisten gestorbenen sowjetischen Kriegsgefangenen fielen im Kampf.",
+                en: "Most of the Soviet prisoners of war who died were killed in battle.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die meisten starben in den Lagern durch Hunger, Kälte und Krankheit.",
+                en: "Most died in the camps from hunger, cold and disease.",
+              }
+          - text:
+              {
+                de: "Soldaten mussten nach Gewalt gegen Zivilisten nicht vor Gericht.",
+                en: "Soldiers did not have to stand trial after violence against civilians.",
+              }
+            correct: true
+            info: { de: "Das regelte der Erlass vom 13. Mai 1941.", en: "The decree of 13 May 1941 laid this down." }
+          - text:
+              {
+                de: "Gefangene Kommissare sollten vor ein Militärgericht kommen.",
+                en: "Captured commissars were to come before a military court.",
+              }
+            correct: false
+            info: { de: "Sie sollten erschossen werden.", en: "They were to be shot." }
+          - text:
+              {
+                de: "Die Planer wussten, dass ihre Pläne für das Essen der Truppe Millionen das Leben kosten würden.",
+                en: "The planners knew that their plans for feeding the troops would cost millions their lives.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Truppe sollte sich aus dem besetzten Land ernähren.",
+                en: "The troops were to feed themselves from the occupied land.",
+              }
+        explanation:
+          de: "Zusammen zeigen die Befehle und Pläne, dass Zivilisten und Gefangene nicht geschont werden sollten."
+          en: "Together the orders and plans show that civilians and prisoners were not to be spared."
+      - type: true-false
+        id: krieg-wie-jeder
+        text:
+          de: "An den Verbrechen im Osten war nur die SS beteiligt, die Wehrmacht hielt sich an das Kriegsrecht."
+          en: "Only the SS took part in the crimes in the east, while the Wehrmacht kept to the laws of war."
+        answer: false
+        explanation:
+          de: "Auch die Wehrmacht war beteiligt. Ihre Führung gab Befehle, die das Kriegsrecht brachen."
+          en: "The Wehrmacht took part too. Its leadership gave orders that broke the laws of war."
+      - type: ordering
+        id: vom-plan-zur-folge
+        text:
+          de: "Ordne vom Plan bis zur Folge."
+          en: "Put these in order from plan to consequence."
+        items:
+          - { de: "Pakt mit der Sowjetunion", en: "Pact with the Soviet Union" }
+          - {
+              de: "Polnische Familien in Gdynia müssen ihre Wohnungen räumen",
+              en: "Polish families in Gdynia have to leave their homes",
+            }
+          - { de: "Erlass zur Kriegsgerichtsbarkeit", en: "Decree on military jurisdiction" }
+          - { de: "Überfall auf die Sowjetunion", en: "Invasion of the Soviet Union" }
+          - {
+              de: "Massensterben der Kriegsgefangenen in den Lagern",
+              en: "Mass death of prisoners of war in the camps",
+            }
+        explanation:
+          de: "Der Pakt kam im August 1939, die Vertreibung in Gdynia im Oktober 1939. Der Erlass folgte im Mai 1941, der Überfall im Juni 1941 und das Massensterben vor allem im Winter 1941/42."
+          en: "The pact came in August 1939, the expulsion in Gdynia in October 1939. The decree followed in May 1941, the invasion in June 1941 and the mass death above all in the winter of 1941/42."

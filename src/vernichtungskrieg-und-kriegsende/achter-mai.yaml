@@ -1,0 +1,335 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Der 8. Mai: Niederlage oder Befreiung?"
+  en: "8 May: defeat or liberation?"
+description:
+  de: "Ein Datum aus drei Sichten lesen und ein begründetes Urteil fällen."
+  en: "Reading one date from three views and forming a reasoned judgement."
+competencies: [kriegsende-1945]
+scope:
+  de: |
+    Leitfrage: War der 8. Mai 1945 eine Niederlage oder eine Befreiung? Die Antwort hängt davon ab, wen man fragt,
+    weil die Menschen Verschiedenes erlebt hatten; keine Sicht macht die anderen ungültig.
+
+    Verfolgte: Die Nationalsozialisten hatten Jüdinnen und Juden, Sinti und Roma, politische Gegner und viele andere
+    verfolgt und ermordet; für die Überlebenden war der Tag die Befreiung, die Verfolgung endete. Polen: Die
+    deutsche Besatzung mit Millionen Ermordeten endete, aber das Land wurde nicht wirklich frei, denn die
+    Sowjetunion behielt die Ostgebiete und ließ abhängige Kommunisten regieren. Sowjetunion: Sieg, gefeiert am 9.
+    Mai (Zeitverschiebung), für den Millionen ihr Leben verloren hatten. Deutsche 1945: viele erlebten eine
+    Niederlage mit Hunger, Angst und Verlust, manche hatten an Hitler geglaubt, andere waren erleichtert, weil die
+    Kämpfe endeten.
+
+    Bundespräsident Richard von Weizsäcker nannte den Tag 1985 vor dem Bundestag einen Tag der Befreiung vom
+    menschenverachtenden System der nationalsozialistischen Gewaltherrschaft und sagte, man dürfe ihn nicht vom 30.
+    Januar 1933 trennen (Hitler wird Reichskanzler), denn die Not begann mit der Diktatur, zwölf volle Jahre vor der
+    Kapitulation. Die Rede ist eine Tradition: eine spätere Deutung, die eine gemeinsame Sicht anbieten und nach den
+    Wegen in die Diktatur fragen will, kein Zeugnis dafür, was Menschen 1945 empfanden.
+
+    Ein begründetes Urteil lässt Verschiedenes nebeneinander stehen und gewichtet mit passenden Belegen, etwa: für
+    viele Deutsche eine Niederlage, die zugleich von der Diktatur befreite, für Verfolgte vor allem eine Befreiung.
+    Belege für Befreiung: Verfolgte mussten die Nationalsozialisten nicht mehr fürchten, die Besatzung Polens
+    endete.
+  en: |
+    Guiding question: was 8 May 1945 a defeat or a liberation? The answer depends on whom you ask, because people
+    had experienced different things; no view makes the others invalid.
+
+    The persecuted: the Nazis had persecuted and murdered Jews, Sinti and Roma, political opponents and many others;
+    for the survivors the day was liberation, the persecution ended. Poland: the German occupation, under which
+    millions were murdered, ended, but the country did not become truly free, as the Soviet Union kept the eastern
+    territories and had dependent communists govern. Soviet Union: victory, celebrated on 9 May (time difference),
+    for which millions had lost their lives. Germans in 1945: many experienced a defeat with hunger, fear and loss,
+    some had believed in Hitler, others were relieved that the fighting was over.
+
+    In 1985 Federal President Richard von Weizsäcker told the Bundestag that it was a day of liberation from the
+    inhuman system of National Socialist tyranny and that it must not be separated from 30 January 1933 (Hitler
+    became Chancellor), because the hardship began with the dictatorship, twelve full years before the surrender.
+    The speech is a tradition: a later interpretation that offers a shared view and asks how the road led into
+    dictatorship, not evidence of what people felt in 1945.
+
+    A well-founded judgement lets different views stand side by side and weighs them with fitting evidence, for
+    instance: for many Germans a defeat that also freed them from dictatorship, for the persecuted above all a
+    liberation. Evidence for liberation: the persecuted no longer had to fear the Nazis, and the occupation of
+    Poland ended.
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Die Leitfrage, en: The key question }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage dieses Kapitels: War der 8. Mai 1945 eine Niederlage oder eine Befreiung?**
+
+            Die Antwort hängt davon ab, wen du fragst, denn die Menschen hatten im Krieg Verschiedenes erlebt. Auf dieser Seite lernst du ihre Sichten kennen. Danach kannst du sagen, wie Menschen in Deutschland, in der Sowjetunion und in Polen den Tag sehen, und dein Urteil begründen. Du baust auf der Kapitulation auf, die du schon kennst.
+          en: |
+            **Key question of this chapter: Was 8 May 1945 a defeat or a liberation?**
+
+            The answer depends on whom you ask, because people had experienced different things in the war. On this page you get to know their views. After it you can say how people in Germany, in the Soviet Union and in Poland see the day, and justify your judgement. You build on the surrender, which you already know.
+  - type: section
+    id: quelle
+    title: { de: Verschiedene Sichten, en: Different views }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Sicht der Verfolgten.** Die Nationalsozialisten hatten Jüdinnen und Juden, Sinti und Roma, politische Gegner und viele andere verfolgt und ermordet. Für die Überlebenden war der Tag die Befreiung, weil die Verfolgung endete.
+
+            **Polnische Sicht.** In Polen endete die deutsche Besatzung, unter der Millionen Menschen ermordet worden waren. Trotzdem wurde das Land nicht wirklich frei. Die Sowjetunion behielt Polens Gebiete im Osten und sorgte dafür, dass in Polen Kommunisten regierten, die von ihr abhängig waren. Befreiung und neue Abhängigkeit lagen eng beieinander.
+
+            **Sowjetische Sicht.** In der Sowjetunion feierte man den Sieg über Deutschland am 9. Mai, weil es dort bei der Kapitulation wegen der Zeitverschiebung schon nach Mitternacht war. Der Sieg bedeutete den Menschen viel, denn Millionen hatten dafür ihr Leben verloren.
+
+            **Deutsche Sicht.** Viele Deutsche erlebten den Tag 1945 als Niederlage. Sie hatten Hunger und Angst und hatten viel verloren. Manche hatten auch an Hitler geglaubt. Andere waren erleichtert, weil die Kämpfe endeten.
+
+            **Ein Blick zurück.** Vierzig Jahre später sprach Bundespräsident Richard von Weizsäcker im Bundestag über diesen Tag:
+          en: |
+            **View of the persecuted.** The Nazis had persecuted and murdered Jews, Sinti and Roma, political opponents and many others. For the survivors the day was liberation because the persecution ended.
+
+            **Polish view.** In Poland the German occupation ended, under which millions of people had been murdered. Nevertheless the country did not become really free. The Soviet Union kept Poland's areas in the east and made sure that communists who depended on it governed Poland. Liberation and new dependence lay close together.
+
+            **Soviet view.** In the Soviet Union the victory over Germany was celebrated on 9 May, because due to the time difference it was already after midnight there at the surrender. The victory meant a lot to people, for millions had lost their lives for it.
+
+            **German view.** Many Germans experienced the day as defeat in 1945. They were hungry and afraid and had lost a great deal. Some had also believed in Hitler. Others were relieved because the fighting ended.
+
+            **Looking back.** Forty years later Federal President Richard von Weizsäcker spoke about this day in the Bundestag:
+      # reading-text
+      - type: quote
+        text:
+          de: "Der 8. Mai war ein Tag der Befreiung. Er hat uns alle befreit von dem menschenverachtenden System der nationalsozialistischen Gewaltherrschaft. […] Wir dürfen den 8. Mai 1945 nicht vom 30. Januar 1933 trennen."
+          en: "8 May was a day of liberation. It freed all of us from the inhuman system of Nazi tyranny. […] We must not separate 8 May 1945 from 30 January 1933."
+        origin:
+          author: Richard von Weizsäcker
+          work:
+            {
+              de: "Rede im Bundestag zum 40. Jahrestag der Beendigung des Zweiten Weltkrieges",
+              en: "Speech in the Bundestag on the 40th anniversary of the end of the Second World War",
+            }
+          year: 1985
+        source:
+          {
+            de: "Zitat nach § 51 UrhG, Abschrift der Chronik der Mauer, https://www.chronik-der-mauer.de/system/files/dokument_pdf/57369_cdm-850508-weizsaecker-rede.pdf; englisch: eigene Übersetzung",
+            en: "Quotation under § 51 of the German copyright act, transcript by the Chronik der Mauer, https://www.chronik-der-mauer.de/system/files/dokument_pdf/57369_cdm-850508-weizsaecker-rede.pdf; English: own translation",
+          }
+        licence: Zitat
+      - type: text
+        text:
+          de: "Am 30. Januar 1933 wurde Hitler Reichskanzler, also Chef der Regierung. Weizsäcker meint: Die Not von 1945 begann mit dieser Diktatur, nicht erst mit dem Kriegsende."
+          en: "On 30 January 1933 Hitler became Reich Chancellor, that is, head of government. Weizsäcker means: the hardship of 1945 began with this dictatorship, not only with the end of the war."
+      - type: table
+        caption:
+          {
+            de: "Wer sagte das, wann, für wen und wozu? Quellenkärtchen zur Rede von 1985",
+            en: "Who said this, when, for whom and to what end? Source card for the speech of 1985",
+          }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Drei Sätze aus einer Rede", en: "Three sentences from a speech" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Richard von Weizsäcker, damals Bundespräsident",
+                en: "Richard von Weizsäcker, then Federal President",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - {
+                de: "8. Mai 1985, vierzig Jahre nach dem Kriegsende",
+                en: "8 May 1985, forty years after the end of the war",
+              }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für den Bundestag und die Öffentlichkeit der Bundesrepublik",
+                en: "For the Bundestag and the public of the Federal Republic",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Er wollte eine gemeinsame Sicht auf den 8. Mai anbieten: Der Tag war zuerst eine Befreiung. Zugleich ist er ein Anlass zu fragen, wie es zur Diktatur kam.",
+                en: "He wanted to offer a shared view of 8 May: the day was first of all a liberation. At the same time it is a reason to ask how the dictatorship came about.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Tradition: eine spätere Deutung, keine Quelle für das, was Menschen 1945 empfanden",
+                en: "Tradition: a later interpretation, not a source for what people felt in 1945",
+              }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: matching
+        id: sicht-und-aussage
+        text:
+          de: "Welcher Satz gehört zu welcher Sicht auf den 8. Mai?"
+          en: "Which statement belongs to which view of 8 May?"
+        pairs:
+          - left: { de: "Sowjetische Sicht", en: "Soviet view" }
+            right:
+              {
+                de: "Gefeiert wird einen Tag später als in vielen anderen Ländern.",
+                en: "The celebration comes a day later than in many other countries.",
+              }
+          - left: { de: "Polnische Sicht", en: "Polish view" }
+            right: { de: "Ganz frei war man auch danach nicht.", en: "Even afterwards one was not entirely free." }
+          - left: { de: "Sicht der Verfolgten", en: "View of the persecuted" }
+            right:
+              {
+                de: "Für die, die noch lebten, hörte die Lebensgefahr auf.",
+                en: "For those still alive, the danger to their lives ended.",
+              }
+          - left: { de: "Sicht vieler Deutscher 1945", en: "View of many Germans in 1945" }
+            right:
+              {
+                de: "Zur Not kam bei manchen auch ein Aufatmen.",
+                en: "Alongside hardship some also felt they could breathe again.",
+              }
+        distractors:
+          - {
+              de: "An diesem Tag bekam man alle verlorenen Gebiete zurück.",
+              en: "On this day all lost areas were given back.",
+            }
+        explanation:
+          de: "Dasselbe Datum, verschiedene Erfahrungen. Keine Sicht macht die anderen ungültig."
+          en: "The same date, different experiences. No view cancels the others."
+      - type: number
+        id: jahre-diktatur
+        text:
+          de: "Weizsäcker will, dass man den 8. Mai 1945 zusammen mit dem Beginn von Hitlers Diktatur betrachtet. Wie viele volle Jahre lagen zwischen diesem Beginn und der Kapitulation?"
+          en: "Weizsäcker wants 8 May 1945 to be seen together with the start of Hitler's dictatorship. How many full years lay between that start and the surrender?"
+        answer: 12
+        tolerance: 0
+        unit: { de: Jahre, en: years }
+        mistakes:
+          - answer: 13
+            message:
+              {
+                de: "Von Januar 1933 bis Mai 1945 sind es zwölf Jahre und gut drei Monate, also zwölf volle Jahre.",
+                en: "From January 1933 to May 1945 is twelve years and a little over three months, so twelve full years.",
+              }
+        explanation:
+          de: "Zwölf volle Jahre dauerte die Diktatur. Sie ist die Vorgeschichte der Kapitulation."
+          en: "The dictatorship lasted twelve full years. It is the prehistory of the surrender."
+      - type: single-choice
+        id: rede-einordnen
+        text:
+          de: "Wozu hielt Weizsäcker 1985 diese Rede?"
+          en: "Why did Weizsäcker give this speech in 1985?"
+        options:
+          - text:
+              {
+                de: "Er wollte zeigen, dass der Tag befreite und dass man nach den Wegen in die Diktatur fragen muss.",
+                en: "He wanted to show that the day brought freedom and that one must ask how the dictatorship came about.",
+              }
+            correct: true
+            info: { de: "So steht es auf dem Kärtchen.", en: "This is what the card says." }
+          - text:
+              {
+                de: "Er wollte daran erinnern, dass die Not der Deutschen erst mit der Kapitulation begann.",
+                en: "He wanted to recall that the hardship of the Germans began only with the surrender.",
+              }
+            correct: false
+            info:
+              {
+                de: "Er sagt das Gegenteil: Man darf 1945 nicht von 1933 trennen.",
+                en: "He says the opposite: one must not separate 1945 from 1933.",
+              }
+          - text:
+              {
+                de: "Er wollte zeigen, dass die Deutschen den Tag schon 1945 als Befreiung gefeiert hatten.",
+                en: "He wanted to show that the Germans had already celebrated the day as liberation in 1945.",
+              }
+            correct: false
+            info:
+              {
+                de: "Viele Deutsche erlebten den Tag 1945 als Niederlage.",
+                en: "Many Germans experienced the day as a defeat in 1945.",
+              }
+        explanation:
+          de: "Die Rede ist eine Deutung im Rückblick. Sie zeigt nicht, was die Menschen 1945 empfanden."
+          en: "The speech is an interpretation in hindsight. It does not show what people felt in 1945."
+      - type: multiple-choice
+        id: urteilsbelege
+        text:
+          de: "Welche Belege stützen das Urteil „Der 8. Mai war auch eine Befreiung“?"
+          en: 'Which pieces of evidence support the judgement "8 May was also a liberation"?'
+        options:
+          - text:
+              {
+                de: "Die Verfolgten mussten die Nationalsozialisten nicht mehr fürchten.",
+                en: "The persecuted no longer had to fear the Nazis.",
+              }
+            correct: true
+            info: { de: "Ihre Verfolgung endete.", en: "Their persecution ended." }
+          - text:
+              {
+                de: "Die Kapitulation wurde in Berlin-Karlshorst unterschrieben.",
+                en: "The surrender was signed in Berlin-Karlshorst.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das ist eine Tatsache, sagt aber nichts über eine Befreiung.",
+                en: "That is a fact but says nothing about liberation.",
+              }
+          - text:
+              {
+                de: "Die Sowjetunion behielt die Gebiete im Osten Polens.",
+                en: "The Soviet Union kept the areas in the east of Poland.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das spricht gerade dagegen, dass Polen ganz frei wurde.",
+                en: "That speaks against Poland becoming fully free.",
+              }
+          - text: { de: "In Polen endete die deutsche Besatzung.", en: "In Poland the German occupation ended." }
+            correct: true
+            info:
+              {
+                de: "Das Morden und der Terror der Besatzer endeten.",
+                en: "The killing and terror of the occupiers ended.",
+              }
+        explanation:
+          de: "Ein Beleg muss zu dem Urteil passen, das er stützen soll."
+          en: "Evidence must fit the judgement it is meant to support."
+      - type: single-choice
+        id: urteil-kapitel
+        text:
+          de: "Welche Antwort auf die Leitfrage ist am besten begründet?"
+          en: "Which answer to the key question is best supported?"
+        options:
+          - text:
+              {
+                de: "Für Polen eine vollständige Befreiung, für die Sowjetunion vor allem der Beginn neuer Unfreiheit.",
+                en: "For Poland a complete liberation, for the Soviet Union above all the start of new unfreedom.",
+              }
+            correct: false
+            info:
+              {
+                de: "Es war umgekehrt: Polen geriet in neue Abhängigkeit, die Sowjetunion feierte den Sieg.",
+                en: "It was the other way round: Poland fell into new dependence, the Soviet Union celebrated victory.",
+              }
+          - text:
+              {
+                de: "Für viele Deutsche eine Niederlage, die zugleich von der Diktatur befreite. Für Verfolgte vor allem eine Befreiung.",
+                en: "For many Germans a defeat that also freed them from dictatorship. For the persecuted above all a liberation.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das Urteil unterscheidet, für wen und in welcher Hinsicht.",
+                en: "The judgement distinguishes for whom and in what respect.",
+              }
+          - text:
+              {
+                de: "Für die meisten Deutschen schon 1945 eine Befreiung, denn das sagt Weizsäcker in seiner Rede.",
+                en: "For most Germans a liberation already in 1945, because Weizsäcker says so in his speech.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Rede ist eine Deutung von 1985, kein Beleg für das Empfinden 1945.",
+                en: "The speech is an interpretation of 1985, not evidence of what people felt in 1945.",
+              }
+        explanation:
+          de: "Ein gutes Urteil lässt Verschiedenes nebeneinander stehen und begründet seine Gewichtung."
+          en: "A good judgement lets different things stand side by side and justifies its weighting."

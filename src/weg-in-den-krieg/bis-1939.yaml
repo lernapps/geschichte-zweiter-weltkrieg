@@ -1,0 +1,466 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Vom Völkerbundaustritt zum Hitler-Stalin-Pakt
+  en: From leaving the League of Nations to the Hitler-Stalin Pact
+description:
+  de: Wie Hitler bis 1939 Schritt für Schritt Verträge brach und das Gebiet Deutschlands wuchs.
+  en: How Hitler broke treaties step by step until 1939 and the area of Germany grew.
+competencies: [weg-in-den-krieg]
+scope:
+  de: |
+    Leitfrage des Kapitels: Hätte man Hitler aufhalten können? Der Zweite Weltkrieg dauerte von 1939 bis 1945.
+    Hitler wollte die Regeln des Versailler Vertrags beseitigen und durch Krieg „Lebensraum im Osten“ erobern,
+    sprach öffentlich aber oft vom Frieden.
+
+    Schritte: 1933 Austritt aus dem Völkerbund, weil Hitler sich nichts vorschreiben lassen wollte. 1935 allgemeine
+    Wehrpflicht, das Heer wuchs stark, obwohl der Versailler Vertrag das verbot. 1936 Soldaten im Rheinland, einer
+    entmilitarisierten Zone; die anderen Staaten protestierten, griffen aber nicht ein. März 1938 Einmarsch der
+    Wehrmacht (Streitkräfte Deutschlands) in Österreich, von den Nationalsozialisten „Anschluss“ genannt; es
+    verstieß gegen den Versailler Vertrag, viele begrüßten ihn, Gegner und Juden wurden sofort verfolgt. September
+    1938 Münchner Abkommen: Großbritannien, Frankreich und Italien stimmten zu, dass das Sudetengebiet, das
+    Grenzgebiet der Tschechoslowakei mit vielen deutschsprachigen Menschen, an Deutschland kam, um Krieg zu
+    verhindern. März 1939 Besetzung von Böhmen und Mähren trotz des Abkommens: Protektorat, dem Namen nach
+    geschützt, in Wirklichkeit beherrscht. Die Slowakei wurde ein abhängiger Staat, Litauen musste das Memelland
+    abgeben. Weil kaum jemand Hitler aufhielt, wagte er immer mehr.
+
+    Am 23. August 1939 schlossen Deutschland und die Sowjetunion den Hitler-Stalin-Pakt, einen Nichtangriffspakt,
+    obwohl sie Feinde waren. Hitler wollte nicht im Westen und Osten zugleich kämpfen. Stalin traute Großbritannien
+    und Frankreich nicht, wollte sein Land heraushalten, Zeit und Gebiete gewinnen. Ein geheimes Zusatzprotokoll
+    teilte Osteuropa und auch Polen zwischen beiden auf. Neun Tage später, am 1. September 1939, überfiel
+    Deutschland Polen. Quellenkritik: Ein Überrest stammt aus der Zeit selbst und ist nicht für spätere Leser
+    gemacht, etwa der Vertragstext; eine Tradition ist absichtlich für später festgehalten.
+  en: |
+    Guiding question of the chapter: could Hitler have been stopped? The Second World War lasted from 1939 to 1945.
+    Hitler wanted to get rid of the rules of the Treaty of Versailles and to conquer “living space in the East” by
+    war, but in public he often spoke of peace.
+
+    Steps: in 1933 Germany left the League of Nations, because Hitler did not want to be told what to do. In 1935
+    general conscription was introduced and the army grew strongly, although the Treaty of Versailles forbade it. In
+    1936 soldiers entered the Rhineland, a demilitarised zone; other states protested but did not intervene. In
+    March 1938 the Wehrmacht (Germany’s armed forces) marched into Austria, which the Nazis called the “Anschluss”;
+    it broke the Treaty of Versailles, many welcomed it, opponents and Jews were persecuted at once. In the Munich
+    Agreement of September 1938 Britain, France and Italy agreed that the Sudetenland, the border region of
+    Czechoslovakia with many German-speaking people, should go to Germany, in order to prevent war. In March 1939
+    Germany occupied Bohemia and Moravia despite the agreement: a protectorate, protected in name but in reality
+    ruled. Slovakia became a dependent state, and Lithuania had to hand over the Memel territory. As hardly anyone
+    stopped Hitler, he dared more and more.
+
+    On 23 August 1939 Germany and the Soviet Union signed the Hitler-Stalin Pact, a non-aggression pact, although
+    they were enemies. Hitler did not want to fight in the West and the East at the same time. Stalin did not trust
+    Britain and France, wanted to keep his country out of the war and to gain time and territory. A secret
+    additional protocol divided Eastern Europe, including Poland, between the two. Nine days later, on 1 September
+    1939, Germany invaded Poland. Source criticism: a remnant comes from the time itself and was not made for later
+    readers, such as the text of the treaty; a tradition was deliberately recorded for later.
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Die Leitfrage und dein Ziel, en: The key question and your aim }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Wann war der Zweite Weltkrieg, und was geschah davor? Darauf antwortet der **Zeitstrahl**.
+
+            Oben siehst du die Epochen von der Urgeschichte bis heute. Das Zeichen ≈ heißt: Die lange Urgeschichte ist stark verkürzt. Die dunkle Marke rechts unter „Neuzeit“ ist der Zweite Weltkrieg. Der **Ausschnitt** darunter vergrößert diese Jahre, die Nummern stehen in der Liste darunter. Anklicken musst du hier nichts.
+          en: |
+            When was the Second World War, and what happened before it? The **timeline** answers this.
+
+            At the top you see the periods from prehistory to today. The sign ≈ means: the long prehistory is shortened a lot. The dark mark on the right below “Modern times” is the Second World War. The **close-up** below enlarges these years, and the numbers are explained in the list below it. There is nothing to click here.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1939, bis: 1945, name: { de: Zweiter Weltkrieg, en: Second World War } }
+          frueher:
+            - { name: { de: Erster Weltkrieg, en: First World War }, jahr: 1914 }
+            - { name: { de: Weimarer Republik, en: Weimar Republic }, jahr: 1919 }
+          ereignisse:
+            - { name: { de: Überfall auf Polen, en: Invasion of Poland }, jahr: 1939 }
+            - { name: { de: Überfall auf die Sowjetunion, en: Invasion of the Soviet Union }, jahr: 1941 }
+            - { name: { de: Kriegsende in Europa, en: End of the war in Europe }, jahr: 1945 }
+          texte:
+            massstab: { de: "Maßstab: großer Zeitstrahl", en: "Scale: big timeline" }
+            kaestchen:
+              { de: "Die Epochen von der Urgeschichte bis heute.", en: "The periods from prehistory to today." }
+            satz:
+              de: "Zeitstrahl: Der Zweite Weltkrieg von 1939 bis 1945, nach dem Ersten Weltkrieg 1914 und der Weimarer Republik 1919. Eingetragen sind der Überfall auf Polen 1939, der Überfall auf die Sowjetunion 1941 und das Kriegsende in Europa 1945."
+              en: "Timeline: the Second World War from 1939 to 1945, after the First World War in 1914 and the Weimar Republic in 1919. Marked are the invasion of Poland in 1939, the invasion of the Soviet Union in 1941 and the end of the war in Europe in 1945."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+        nojs:
+          de: "Zeitstrahl von der Urgeschichte bis heute. Am rechten Ende der Neuzeit ist der Zweite Weltkrieg von 1939 bis 1945 markiert. Davor stehen der Erste Weltkrieg (1914) und die Weimarer Republik (1919). Eingetragen sind: 1939 Überfall auf Polen, 1941 Überfall auf die Sowjetunion, 1945 Kriegsende in Europa."
+          en: "Timeline from prehistory to today. At the right end of modern times the Second World War from 1939 to 1945 is marked. Before it come the First World War (1914) and the Weimar Republic (1919). Marked: 1939 invasion of Poland, 1941 invasion of the Soviet Union, 1945 end of the war in Europe."
+      - type: text
+        text:
+          de: |
+            **Leitfrage dieses Kapitels: Hätte man Hitler aufhalten können?**
+
+            Deutschland hieß damals „Deutsches Reich“.
+
+            Hitler hatte zwei große Ziele. Er wollte die Regeln des Versailler Vertrags beseitigen, und er wollte durch Krieg „Lebensraum im Osten“ erobern. Öffentlich sprach er oft vom Frieden.
+
+            Am Ende dieser Seite kannst du beschreiben, mit welchen Schritten Hitler den Krieg vorbereitete, und diese Schritte auf der Karte zeigen. Dafür brauchst du, was du über den Versailler Vertrag und die NS-Ideologie schon weißt.
+          en: |
+            **Key question of this chapter: Could Hitler have been stopped?**
+
+            Germany was then called the "German Reich".
+
+            Hitler had two big aims. He wanted to get rid of the rules of the Treaty of Versailles, and he wanted to conquer "living space in the East" by war. In public he often spoke of peace.
+
+            By the end of this page you can describe the steps with which Hitler prepared for war and show them on the map. For this you need what you already know about the Treaty of Versailles and Nazi ideology.
+      - type: text
+        text:
+          de: |
+            **Die ersten Schritte.** 1933 trat Deutschland aus dem Völkerbund aus. Hitler wollte sich von anderen Staaten nichts vorschreiben lassen.
+
+            1935 führte er die allgemeine Wehrpflicht ein: Junge Männer mussten nun Soldat werden, und das Heer wuchs stark. Das verbot der Versailler Vertrag.
+
+            1936 schickte Hitler Soldaten ins Rheinland, ein deutsches Gebiet an der Grenze zu Frankreich. Auch das war verboten, denn das Rheinland war eine **entmilitarisierte Zone**: Dort durften keine Soldaten sein. Die anderen Staaten protestierten zwar, griffen aber nicht ein.
+          en: |
+            **The first steps.** In 1933 Germany left the League of Nations. Hitler did not want other states to tell him what to do.
+
+            In 1935 he introduced general conscription: young men now had to become soldiers, and the army grew a great deal. The Treaty of Versailles forbade this.
+
+            In 1936 Hitler sent soldiers into the Rhineland, a German area on the border with France. This too was forbidden, because the Rhineland was a **demilitarised zone**: no soldiers were allowed there. The other states did protest, but they did not step in.
+  - type: section
+    id: karte
+    title: { de: Die Karte wächst, en: The map grows }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Deutschland in den Grenzen von 1937 ist die Ausgangslage. Von dort aus wuchs es, weil Hitler andere Staaten unter Druck setzte und mit Gewalt drohte.
+
+            **Österreich.** Im März 1938 marschierte die Wehrmacht, die Streitkräfte Deutschlands, in Österreich ein. Österreich verschwand als Staat. Die Nationalsozialisten nannten das den **„Anschluss“**. Viele Menschen in Österreich begrüßten ihn, Gegner und Juden wurden sofort verfolgt.
+
+            **Sudetengebiet.** So heißt das Grenzgebiet der Tschechoslowakei, in dem viele deutschsprachige Menschen lebten. Im Münchner Abkommen vom September 1938 stimmten Großbritannien, Frankreich und Italien zu, dass es an Deutschland kam. Sie wollten damit einen Krieg verhindern. Die nächste Seite erklärt das genauer.
+
+            **Böhmen und Mähren.** Trotz des Abkommens besetzte die Wehrmacht im März 1939 auch Böhmen und Mähren. Dort entstand ein **Protektorat**: Es hieß „geschützt“, wurde aber von Deutschland beherrscht. Die Slowakei wurde ein abhängiger Staat. Im selben Monat musste Litauen das Memelland an Deutschland abgeben.
+
+            Wie weit reichte Deutschland nach jedem Schritt? Darauf antwortet die **Karte**.
+
+            Über der Karte stehen Knöpfe, je einer für einen **Stand**, also einen Zeitpunkt. Unter der Karte stehen ein Satz zum Stand und eine Liste der Gebiete. Farbe und Muster zeigen, wie ein Gebiet zu Deutschland steht: Blau gestreift gehört es zu Deutschland, rot kariert wird es von Deutschland beherrscht, grün gepunktet ist es ein abhängiger oder verbündeter Staat. Was **neu** dazukommt, hat einen dicken Rand. Klicke die drei Stände durch.
+          en: |
+            Germany within its borders of 1937 is the starting point. From there it grew because Hitler put other states under pressure and threatened force.
+
+            **Austria.** In March 1938 the Wehrmacht, the armed forces of Germany, marched into Austria. Austria disappeared as a state. The Nazis called this the **"Anschluss"**. Many people in Austria welcomed it, while opponents and Jews were persecuted at once.
+
+            **Sudetenland.** This is the border area of Czechoslovakia where many German-speaking people lived. In the Munich Agreement of September 1938 Britain, France and Italy agreed that it would go to Germany. They wanted to prevent a war in this way. The next page explains this.
+
+            **Bohemia and Moravia.** Despite the agreement, the Wehrmacht also occupied Bohemia and Moravia in March 1939. A **protectorate** was set up there: it was called "protected" but ruled by Germany. Slovakia became a dependent state. In the same month Lithuania had to hand the Memel territory over to Germany.
+
+            How far did Germany reach after each step? The **map** answers this.
+
+            Above the map there are buttons, one for each **stage**, that is, a point in time. Below the map you find a sentence about the stage and a list of the areas. Colour and pattern show how an area stands to Germany: with blue stripes it belongs to Germany, with red checks it is ruled by Germany, with green dots it is a dependent or allied state. What is **new** has a thick edge. Click through the three stages.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: ww2-gebiete }
+          orte: { data: ww2-orte }
+          start: s1937
+          staende:
+            - id: s1937
+              name: { de: "1937", en: "1937" }
+              gebiete: [reich37]
+              satz:
+                de: "1937: Deutschland in den Grenzen von 1937."
+                en: "1937: Germany within its borders of 1937."
+              ausschnitt: { west: 3, ost: 26, sued: 44, nord: 57 }
+            - id: s1938
+              name: { de: "1938", en: "1938" }
+              gebiete: [reich37, oesterreich, sudeten]
+              satz:
+                de: "1938: dazu Österreich („Anschluss“) und das Sudetenland."
+                en: '1938: Austria (the "Anschluss") and the Sudetenland are added.'
+              ausschnitt: { west: 3, ost: 26, sued: 44, nord: 57 }
+            - id: s1939
+              name: { de: "März 1939", en: "March 1939" }
+              gebiete: [reich37, oesterreich, sudeten, boehmen-maehren, slowakei, memel]
+              satz:
+                de: "März 1939: dazu Böhmen und Mähren (Protektorat), die Slowakei als abhängiger Staat und das Memelland."
+                en: "March 1939: Bohemia and Moravia (protectorate), Slovakia as a dependent state and the Memel territory are added."
+              ausschnitt: { west: 3, ost: 26, sued: 44, nord: 57 }
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "neu", en: "new" }
+            schmal:
+              de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
+              en: "The letters are in the map, the names in the list."
+            karte: { de: "Karte von Europa.", en: "Map of Europe." }
+        nojs:
+          de: "Karte von Mitteleuropa in drei Ständen. 1937: Deutschland. 1938: dazu Österreich und das Sudetenland. März 1939: dazu Böhmen und Mähren als Protektorat, die Slowakei als abhängiger Staat und das Memelland."
+          en: "Map of central Europe in three stages. 1937: Germany. 1938: Austria and the Sudetenland are added. March 1939: Bohemia and Moravia as a protectorate, Slovakia as a dependent state and the Memel territory are added."
+      - type: definition
+        term: { de: "„Anschluss“ Österreichs", en: '"Anschluss" of Austria' }
+        explanation:
+          de: "Das Wort der Nationalsozialisten dafür, dass Deutschland sich im März 1938 Österreich einverleibte. Das geschah unter Druck und mit Einmarsch, und es verstieß gegen den Versailler Vertrag."
+          en: "The Nazis' word for Germany taking over Austria in March 1938. It happened under pressure and with an invasion, and it broke the Treaty of Versailles."
+      - type: definition
+        term: { de: Protektorat, en: Protectorate }
+        explanation:
+          de: "Ein Gebiet, das dem Namen nach geschützt wird, in Wirklichkeit aber von der schützenden Macht beherrscht wird."
+          en: "An area that is called protected but is in fact ruled by the protecting power."
+  - type: section
+    id: pakt
+    title: { de: Ein Pakt mit geheimem Teil, en: A pact with a secret part }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Im Sommer 1939 bereitete Hitler den Angriff auf Polen vor. Die Sowjetunion, der große Staat östlich von Polen, sollte dabei nicht gegen ihn kämpfen. Hitler wollte keinen Krieg im Westen und im Osten zugleich.
+
+            Der sowjetische Machthaber Stalin traute Großbritannien und Frankreich nicht. Er wollte sein Land aus dem Krieg heraushalten, Zeit gewinnen und Gebiete dazubekommen.
+
+            Deshalb schlossen Deutschland und die Sowjetunion am 23. August 1939 einen Nichtangriffspakt, den **Hitler-Stalin-Pakt**, obwohl sie eigentlich Feinde waren: Die Nationalsozialisten wollten den Kommunismus vernichten, also die Staatsordnung der Sowjetunion. Zum Pakt gehörte ein **geheimes Zusatzprotokoll**: Es teilte Osteuropa zwischen den beiden auf. Neun Tage später, am 1. September 1939, überfiel Deutschland Polen. Hier steht der wichtigste Satz aus dem Zusatzprotokoll.
+          en: |
+            In the summer of 1939 Hitler was preparing the attack on Poland. The Soviet Union, the large state east of Poland, was not to fight against him. Hitler did not want a war in the west and in the east at the same time.
+
+            The Soviet ruler Stalin did not trust Britain and France. He wanted to keep his country out of the war, gain time and get more territory.
+
+            For these reasons Germany and the Soviet Union signed a non-aggression pact on 23 August 1939, the **Hitler-Stalin Pact**, although they were in fact enemies: the Nazis wanted to destroy communism, the political system of the Soviet Union. The pact had a **secret additional protocol**: it divided Eastern Europe between the two. Nine days later, on 1 September 1939, Germany invaded Poland. Here is the most important sentence of the additional protocol.
+      - type: quote
+        text:
+          de: "Für den Fall einer territorialen und politischen Umgestaltung der zum polnischen Staat gehörenden Gebiete werden die Interessensphären Deutschlands und der UdSSR ungefähr durch die Linie der Flüsse Narew, Weichsel und San abgegrenzt."
+          en: "In the event of a territorial and political rearrangement of the areas belonging to the Polish state the spheres of influence of Germany and the U.S.S.R. shall be bounded approximately by the line of the rivers Narew, Vistula, and San."
+        origin:
+          author:
+            {
+              de: "Joachim von Ribbentrop und Wjatscheslaw Molotow",
+              en: "Joachim von Ribbentrop and Vyacheslav Molotov",
+            }
+          work:
+            {
+              de: "Geheimes Zusatzprotokoll zum Nichtangriffspakt, Ziffer 2",
+              en: "Secret additional protocol to the non-aggression pact, point 2",
+            }
+          year: 1939
+        source:
+          {
+            de: "Avalon Project, Yale Law School, https://avalon.law.yale.edu/20th_century/addsepro.asp (englischer Text); deutsche Fassung: eigene Übersetzung",
+            en: "Avalon Project, Yale Law School, https://avalon.law.yale.edu/20th_century/addsepro.asp",
+          }
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: "Wer hat diesen Satz geschrieben, für wen und warum? Das Quellenkärtchen antwortet darauf."
+          en: "Who wrote this sentence, for whom and why? The source card answers this."
+      - type: table
+        caption: { de: Quellenkärtchen zum Zusatzprotokoll, en: Source card for the additional protocol }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Satz aus einem geheimen Vertragstext", en: "A sentence from a secret treaty text" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Die Außenminister Deutschlands und der Sowjetunion",
+                en: "The foreign ministers of Germany and the Soviet Union",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "23. August 1939", en: "23 August 1939" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Nur für die beiden Regierungen, nicht für die Öffentlichkeit",
+                en: "Only for the two governments, not for the public",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Beide Seiten wollten Gebiete gewinnen und dabei nicht gegeneinander kämpfen.",
+                en: "Both sides wanted to gain territory without fighting each other.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Überrest: ein Vertragstext aus der Zeit selbst",
+                en: "Remains: a treaty text from the time itself",
+              }
+      - type: definition
+        term: { de: Überrest, en: Remains }
+        explanation:
+          de: "Eine Quelle, die aus der Zeit selbst stammt und nicht für spätere Leser gemacht wurde, zum Beispiel ein Vertragstext. Wird eine Quelle dagegen absichtlich für spätere Zeiten geschrieben, heißt sie Tradition."
+          en: "A source that comes from the time itself and was not made for later readers, for example a treaty text. A source that was written deliberately for later times, however, is called tradition."
+      - type: definition
+        term: { de: Wehrmacht, en: Wehrmacht }
+        explanation:
+          de: "Die Streitkräfte Deutschlands von 1935 bis 1945: Heer, Marine und Luftwaffe."
+          en: "The armed forces of Germany from 1935 to 1945: army, navy and air force."
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: ordering
+        id: schritte-ordnen
+        text:
+          de: "Hitler löste Deutschland Schritt für Schritt aus Regeln und Verträgen. Ordne die Schritte von früh nach spät."
+          en: "Hitler broke Germany free of rules and treaties step by step. Put the steps in order, earliest first."
+        items:
+          - { de: Austritt aus dem Völkerbund, en: Leaving the League of Nations }
+          - { de: Einführung der allgemeinen Wehrpflicht, en: Introduction of general conscription }
+          - { de: Einmarsch in das entmilitarisierte Rheinland, en: March into the demilitarised Rhineland }
+          - { de: "„Anschluss“ Österreichs", en: '"Anschluss" of Austria' }
+          - { de: Besetzung des Sudetengebiets, en: Occupation of the Sudetenland }
+          - { de: Besetzung von Böhmen und Mähren, en: Occupation of Bohemia and Moravia }
+        explanation:
+          de: "Die Reihenfolge ist: Völkerbund 1933, Wehrpflicht 1935, Rheinland 1936, Österreich im März 1938, Sudetengebiet im Oktober 1938, Böhmen und Mähren im März 1939. Bei jedem Schritt zeigte sich, ob andere Staaten ihn hinnahmen."
+          en: "The order is: League of Nations 1933, conscription 1935, Rhineland 1936, Austria in March 1938, Sudetenland in October 1938, Bohemia and Moravia in March 1939. Each step showed whether other states would accept it."
+      - type: matching
+        id: schritt-und-vertragsbruch
+        text:
+          de: "Welche Regel des Versailler Vertrags oder eines Abkommens brach welcher Schritt?"
+          en: "Which rule of the Treaty of Versailles or of an agreement did each step break?"
+        pairs:
+          - left: { de: Allgemeine Wehrpflicht, en: General conscription }
+            right:
+              {
+                de: "Das Heer sollte ein kleines Berufsheer bleiben.",
+                en: "The army was to remain a small professional force.",
+              }
+          - left: { de: Einmarsch ins Rheinland, en: March into the Rhineland }
+            right:
+              { de: "Das Rheinland sollte frei von Truppen bleiben.", en: "The Rhineland was to stay free of troops." }
+          - left: { de: "„Anschluss“ Österreichs", en: '"Anschluss" of Austria' }
+            right:
+              {
+                de: "Deutschland und Österreich durften sich nicht vereinen.",
+                en: "Germany and Austria were not allowed to unite.",
+              }
+          - left: { de: Besetzung von Böhmen und Mähren, en: Occupation of Bohemia and Moravia }
+            right:
+              {
+                de: "Das Münchner Abkommen hatte nur das Sudetengebiet erlaubt.",
+                en: "The Munich Agreement had allowed only the Sudetenland.",
+              }
+        explanation:
+          de: "Jeder Schritt brach eine bestimmte Regel oder Zusage. Weil kaum jemand Hitler aufhielt, wagte er immer mehr."
+          en: "Each step broke a particular rule or promise. Because hardly anyone stopped Hitler, he dared more and more."
+      - type: multiple-choice
+        id: karte-lesen
+        text:
+          de: "Welche Aussagen über die Ausdehnung Deutschlands 1938 und im März 1939 stimmen?"
+          en: "Which statements about the extent of Germany in 1938 and in March 1939 are correct?"
+        options:
+          - text:
+              {
+                de: "Österreich kam 1938 zu Deutschland, ohne dass es dafür einen Krieg gab.",
+                en: "Austria joined Germany in 1938 without a war being fought for it.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Wehrmacht marschierte ein, es gab aber keinen Krieg mit Österreich.",
+                en: "The Wehrmacht marched in, but there was no war with Austria.",
+              }
+          - text:
+              {
+                de: "Die Slowakei wurde im März 1939 ein Teil Deutschlands, so wie Österreich im Jahr davor.",
+                en: "Slovakia became part of Germany in March 1939, like Austria the year before.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Slowakei wurde ein eigener, aber von Deutschland abhängiger Staat.",
+                en: "Slovakia became a state of its own, but dependent on Germany.",
+              }
+          - text:
+              {
+                de: "Das Sudetengebiet kam 1938 zu Deutschland, nachdem die Wehrmacht die Tschechoslowakei besiegt hatte.",
+                en: "The Sudetenland joined Germany in 1938 after the Wehrmacht had defeated Czechoslovakia.",
+              }
+            correct: false
+            info:
+              {
+                de: "Es kam durch das Münchner Abkommen und wurde besetzt, ohne dass gekämpft wurde.",
+                en: "It came through the Munich Agreement and was occupied without fighting.",
+              }
+          - text:
+              {
+                de: "Böhmen und Mähren wurden im März 1939 besetzt, obwohl das Münchner Abkommen nur das Sudetengebiet betraf.",
+                en: "Bohemia and Moravia were occupied in March 1939 although the Munich Agreement had dealt only with the Sudetenland.",
+              }
+            correct: true
+            info: { de: "Damit war das Münchner Abkommen gebrochen.", en: "That broke the Munich Agreement." }
+        explanation:
+          de: "Deutschland wuchs durch Druck, Drohung und Besetzung. Beim letzten Schritt vor Kriegsbeginn nahm Hitler auf das Münchner Abkommen keine Rücksicht mehr."
+          en: "Germany grew through pressure, threats and occupation. With the last step before the war Hitler no longer cared about the Munich Agreement."
+      - type: single-choice
+        id: zusatzprotokoll
+        text:
+          de: "Was vereinbarten Deutschland und die Sowjetunion im geheimen Teil des Pakts?"
+          en: "What did Germany and the Soviet Union agree in the secret part of the pact?"
+        options:
+          - text:
+              {
+                de: "Sie teilten Osteuropa unter sich auf, auch das Gebiet Polens.",
+                en: "They divided Eastern Europe between them, including Poland.",
+              }
+            correct: true
+            info:
+              {
+                de: "Der zitierte Satz nennt eine Grenze mitten durch Polen.",
+                en: "The quoted sentence names a border right through Poland.",
+              }
+          - text:
+              {
+                de: "Sie versprachen, Polen gemeinsam vor einem Angriff zu schützen.",
+                en: "They promised to protect Poland together against an attack.",
+              }
+            correct: false
+            info:
+              {
+                de: "Im Gegenteil: Neun Tage später überfiel Deutschland Polen.",
+                en: "On the contrary: nine days later Germany invaded Poland.",
+              }
+          - text:
+              {
+                de: "Sie vereinbarten, dass die Sowjetunion im Westen mitkämpft.",
+                en: "They agreed that the Soviet Union would join the fight in the west.",
+              }
+            correct: false
+            info:
+              {
+                de: "Hitler wollte vor allem, dass die Sowjetunion nicht gegen ihn kämpft.",
+                en: "Above all Hitler wanted the Soviet Union not to fight against him.",
+              }
+        explanation:
+          de: "Öffentlich ging es um Nichtangriff. Heimlich teilten beide Staaten fremde Länder unter sich auf."
+          en: "In public it was about non-aggression. In secret the two states divided other countries between them."
+      - type: number
+        id: tage-bis-zum-krieg
+        text:
+          de: "Der Pakt wurde am 23. August 1939 unterzeichnet. Wie viele Tage später begann der Überfall auf Polen?"
+          en: "The pact was signed on 23 August 1939. How many days later did the invasion of Poland begin?"
+        answer: 9
+        tolerance: 0
+        unit: { de: Tage, en: days }
+        mistakes:
+          - answer: 8
+            message:
+              {
+                de: "Der August hat 31 Tage: Vom 23. August bis zum 1. September sind es neun Tage, nicht acht.",
+                en: "August has 31 days: from 23 August to 1 September it is nine days, not eight.",
+              }
+        explanation:
+          de: "Neun Tage: Der Angriff war längst vorbereitet. Durch den Pakt musste Hitler nicht mehr fürchten, dass die Sowjetunion Polen half."
+          en: "Nine days: the attack had long been prepared. Because of the pact Hitler no longer had to fear that the Soviet Union would help Poland."
+  - type: section
+    id: weiter
+    title: { de: Wie es weitergeht, en: What comes next }
+    blocks:
+      - type: text
+        text:
+          de: "Warum ließen die anderen Staaten Hitler gewähren? Das zeigt die nächste Seite am Münchner Abkommen. Dieser Schritt ermutigte Hitler wohl am meisten. Du beurteilst, ob man ihn damals aufhalten konnte."
+          en: "Why did the other states let Hitler go ahead? The next page shows this with the Munich Agreement. This step probably encouraged Hitler most. You judge whether he could have been stopped then."

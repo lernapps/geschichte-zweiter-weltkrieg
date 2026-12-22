@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: geschichte/nationalsozialismus
+title:
+  de: Der Zweite Weltkrieg
+  en: The Second World War
+intro:
+  de: |
+    Vom Münchner Abkommen bis zu Flucht und Vertreibung: Du liest Karten und Quellen und urteilst selbst. Hätte man Hitler aufhalten können? War der 8. Mai 1945 Niederlage oder Befreiung? Der Mord an den Jüdinnen und Juden Europas hat eine eigene App ([„Ausgrenzung, Verfolgung und Holocaust“](https://lernapps.net/geschichte-holocaust/)). Das zweite Kapitel handelt von Gewalt und Mord im Krieg.
+  en: |
+    From the Munich Agreement to flight and expulsion: you read maps and sources and make up your own mind. Could Hitler have been stopped? Was 8 May 1945 a defeat or a liberation? The murder of the Jews of Europe has an app of its own ([“Ausgrenzung, Verfolgung und Holocaust”](https://lernapps.net/geschichte-holocaust/)). The second chapter is about violence and killing in the war.
+languages: [de, en]
+chapters: [weg-in-den-krieg, vernichtungskrieg-und-kriegsende]
+scope:
+  text:
+    de: |
+      Der Zweite Weltkrieg: der Weg dorthin mit den Vertragsbrüchen bis 1939 und dem Münchner Abkommen, der Krieg in
+      Europa und im Pazifik mit Wende und Bombenkrieg, der Vernichtungskrieg im Osten, das Kriegsende, die Sichten
+      auf den 8. Mai sowie Flucht und Vertreibung.
+    en: |
+      The Second World War: the road to it, with the broken treaties up to 1939 and the Munich Agreement; the war in
+      Europe and the Pacific, with its turning point and the bombing war; the war of extermination in the East; the
+      end of the war; views of 8 May; and flight and expulsion.
+  out:
+    - de: "Der Holocaust, der Mord an den Jüdinnen und Juden Europas: dafür gibt es die eigene App „Ausgrenzung, Verfolgung und Holocaust“"
+      en: "The Holocaust, the murder of the Jews of Europe: it has an app of its own, “Ausgrenzung, Verfolgung und Holocaust”"
+    - de: "Aufstieg und Herrschaft der Nationalsozialisten im Inneren sowie die NS-Ideologie über die kurze Wiederholung hinaus"
+      en: "The rise and domestic rule of the Nazis, and Nazi ideology beyond the short recap"
+    - de: "Der Erste Weltkrieg, die Weimarer Republik und die Pariser Friedensverträge über die kurze Wiederholung hinaus"
+      en: "The First World War, the Weimar Republic and the Paris peace treaties beyond the short recap"
+    - de: "Die Geschichte nach dem Kriegsende, etwa die Teilung Deutschlands und der Kalte Krieg"
+      en: "History after the end of the war, such as the division of Germany and the Cold War"
+    - de: "Einzelheiten zu Waffen, Truppen und Kampftaktik"
+      en: "Details of weapons, military units and combat tactics"
+    - de: "Heutige Kriege und aktuelle politische Streitfragen"
+      en: "Present-day wars and current political controversies"
+sources:
+  - title:
+      de: "Avalon Project (Yale Law School): Dokumente zum Zweiten Weltkrieg"
+      en: "Avalon Project (Yale Law School): documents on the Second World War"
+    url: https://avalon.law.yale.edu/subject_menus/wwii.asp
+  - title: { de: Stenographische Berichte des Reichstags, en: Stenographic reports of the Reichstag }
+    url: https://www.reichstagsprotokolle.de/
+  - title:
+      {
+        de: "Aus Politik und Zeitgeschichte 1957/27: Erlass Barbarossa",
+        en: "Aus Politik und Zeitgeschichte 1957/27: Barbarossa decree",
+      }
+    url: https://www.bpb.de/system/files/apuz_files/1957-27/APuZ_1957_27.pdf
+  - title:
+      {
+        de: "Lebendiges Museum Online (Deutsches Historisches Museum)",
+        en: "Lebendiges Museum Online (German Historical Museum)",
+      }
+    url: https://www.dhm.de/lemo/

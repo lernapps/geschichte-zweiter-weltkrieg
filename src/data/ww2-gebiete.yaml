@@ -1,0 +1,219 @@
+# Gebiete der Karte „Europa in Etappen“ (grob gezeichnet).
+# Grundkarte: europa-grundkarte.yaml (Plattkarte, x = (Länge + 11) * 19,6; y = (60 - Breite) * 29).
+# Gebiete: eigene grobe Zeichnung nach Längen- und Breitengraden und Fachliteratur (z. B. Atlas zur Geschichte, Zeitleiste des Zweiten Weltkriegs, Deutsches Historisches Museum). Keine Schulatlanten abgezeichnet.
+# Muster: 1 Deutsches Reich und Annexionen, 2 besetzt, 3 verbündet oder abhängig, 4 sowjetisch besetzt oder Ostgebiete, 5 Fluchtwege, 6 Deutschland 1945.
+- id: "reich37"
+  name: { de: "Deutsches Reich (1937)", en: "German Reich (1937)" }
+  kuerzel: "D"
+  muster: 1
+  pfad: "M333.2 261.0L337.1 287.1L341.0 304.5L353.8 316.1L376.3 319.0L364.6 359.6L403.8 362.5L429.2 362.5L470.4 363.9L470.4 350.9L486.1 326.2L462.6 281.3L505.7 265.3L527.2 268.2L548.8 281.3L568.4 284.2L582.1 278.4L586.0 266.8L576.2 255.2L562.5 249.4L548.8 223.3L525.3 211.7L519.4 197.2L541.0 185.6L554.7 179.8L558.6 168.2L558.6 145.0L401.8 147.9L380.2 145.0L364.6 156.6L348.9 176.9L356.7 195.8L353.8 214.6L346.9 230.6L333.2 237.8ZM593.9 165.3L599.8 150.8L619.4 140.7L627.2 143.6L660.5 143.3L662.5 162.4L667.4 165.3L662.5 174.0L654.6 181.2L644.8 187.1L631.1 194.3L617.4 203.0L599.8 197.2L593.9 185.6Z"
+  x: 417.5
+  y: 252.3
+- id: "oesterreich"
+  name: { de: "Österreich", en: "Austria" }
+  kuerzel: "Ö"
+  muster: 1
+  pfad: "M403.8 362.5L429.2 362.5L452.8 358.2L470.4 363.9L470.4 350.9L486.1 326.2L507.6 324.8L509.6 319.0L547.8 330.6L546.8 348.0L550.8 356.7L539.0 377.0L531.2 390.1L509.6 387.2L499.8 394.4L484.1 391.5L458.6 385.7L454.7 375.6L433.2 378.4L421.4 388.6L421.4 381.3L403.8 375.6L402.8 368.3Z"
+  x: 482.2
+  y: 365.4
+- id: "sudeten"
+  name: { de: "Sudetenland", en: "Sudetenland" }
+  kuerzel: "S"
+  muster: 1
+  pfad: "M452.8 281.3L464.5 275.5L484.1 265.3L507.6 259.6L515.5 266.8L539.0 271.2L550.8 284.2L566.4 288.6L562.5 295.8L552.7 292.9L535.1 282.8L517.4 275.5L499.8 272.6L482.2 276.9L468.4 285.7L462.6 292.9L458.6 301.6L452.8 292.9ZM486.1 326.2L507.6 324.8L529.2 326.2L546.8 327.7L542.9 319.0L519.4 319.0L503.7 319.0L486.1 313.2L474.3 313.2Z"
+  x: 501.8
+  y: 263.9
+- id: "memel"
+  name: { de: "Memelland", en: "Memel territory" }
+  kuerzel: "M"
+  muster: 1
+  pfad: "M621.3 118.9L633.1 118.9L648.8 130.5L660.5 142.1L627.2 143.6L619.4 139.2Z"
+  x: 633.1
+  y: 130.5
+- id: "boehmen-maehren"
+  name: { de: "Böhmen und Mähren", en: "Bohemia and Moravia" }
+  kuerzel: "BM"
+  muster: 2
+  pfad: "M462.6 287.1L482.2 276.9L499.8 272.6L517.4 275.5L535.1 282.8L552.7 292.9L566.4 303.1L578.2 307.4L568.4 316.1L556.6 323.3L546.8 327.7L529.2 326.2L509.6 319.0L486.1 313.2L474.3 313.2L462.6 304.5L458.6 298.7Z"
+  x: 515.5
+  y: 301.6
+- id: "slowakei"
+  name: { de: "Slowakei", en: "Slovakia" }
+  kuerzel: "SK"
+  muster: 3
+  pfad: "M550.8 348.0L552.7 333.5L566.4 310.3L580.2 304.5L597.8 301.6L615.4 307.4L633.1 307.4L656.6 317.6L648.8 336.4L640.9 337.8L617.4 332.1L601.7 343.7L584.1 352.3L564.5 355.2Z"
+  x: 595.8
+  y: 321.9
+- id: "polen-eingegliedert"
+  name: { de: "Westpolen", en: "Western Poland" }
+  kuerzel: "P"
+  muster: 1
+  pfad: "M519.4 197.2L541.0 185.6L554.7 179.8L558.6 168.2L558.6 145.0L588.0 145.0L593.9 162.4L593.9 185.6L597.8 203.0L605.6 220.4L591.9 243.6L586.0 258.1L576.2 255.2L562.5 249.4L548.8 223.3L525.3 211.7ZM568.4 284.2L582.1 278.4L586.0 266.8L599.8 263.9L605.6 278.4L593.9 291.4L580.2 292.9Z"
+  x: 562.5
+  y: 217.5
+- id: "generalgouvernement"
+  name: { de: "Generalgouvernement", en: "General Government" }
+  kuerzel: "GG"
+  muster: 2
+  pfad: "M599.8 263.9L586.0 258.1L591.9 243.6L605.6 220.4L615.4 208.8L629.2 205.9L629.2 223.3L640.9 246.5L644.8 269.7L656.6 287.1L662.5 297.2L650.7 313.2L615.4 307.4L597.8 301.6L605.6 278.4Z"
+  x: 627.2
+  y: 261.0
+- id: "ostpolen-udssr"
+  name: { de: "Ostpolen (sowjetisch)", en: "Eastern Poland (Soviet)" }
+  kuerzel: "O"
+  muster: 4
+  pfad: "M664.4 176.9L676.2 169.7L705.6 147.9L740.9 136.3L760.5 156.6L748.7 185.6L742.8 220.4L756.6 243.6L748.7 269.7L735.0 287.1L725.2 330.6L703.6 342.2L686.0 336.4L662.5 316.1L662.5 297.2L656.6 287.1L644.8 269.7L640.9 246.5L629.2 223.3L629.2 205.9Z"
+  x: 711.5
+  y: 232.0
+- id: "daenemark"
+  name: { de: "Dänemark", en: "Denmark" }
+  kuerzel: "DK"
+  muster: 2
+  pfad: "M376.3 147.9L374.4 92.8L384.2 81.2L421.4 66.7L429.2 98.6L427.3 118.9L411.6 139.2L401.8 149.3ZM431.2 136.3L431.2 110.2L462.6 113.1L462.6 145.0L446.9 147.9ZM405.7 142.1L405.7 127.6L427.3 127.6L427.3 142.1Z"
+  x: 399.8
+  y: 107.3
+- id: "norwegen"
+  name: { de: "Norwegen", en: "Norway" }
+  kuerzel: "N"
+  muster: 2
+  pfad: "M323.4 46.4L311.6 0.0L446.9 0.0L446.9 29.0L429.2 31.9L382.2 55.1L352.8 59.4Z"
+  x: 384.2
+  y: 11.6
+- id: "niederlande"
+  name: { de: "Niederlande", en: "Netherlands" }
+  kuerzel: "NL"
+  muster: 2
+  pfad: "M280.3 249.4L282.2 185.6L350.8 185.6L356.7 195.8L353.8 214.6L346.9 230.6L333.2 237.8L333.2 261.0L327.3 268.2L297.9 252.3Z"
+  x: 313.6
+  y: 220.4
+- id: "belgien"
+  name: { de: "Belgien, Luxemburg", en: "Belgium, Luxembourg" }
+  kuerzel: "B"
+  muster: 2
+  pfad: "M264.6 259.6L282.2 249.4L303.8 247.9L317.5 252.3L329.3 258.1L337.1 266.8L341.0 281.3L335.2 303.1L329.3 304.5L309.7 291.4L297.9 287.1L286.2 278.4L266.6 268.2Z"
+  x: 303.8
+  y: 272.6
+- id: "frankreich-besetzt"
+  name: { de: "Frankreich (besetzt)", en: "France (occupied)" }
+  kuerzel: "F"
+  muster: 2
+  pfad: "M264.6 258.1L266.6 268.2L286.2 278.4L297.9 287.1L309.7 291.4L329.3 304.5L337.1 313.2L348.9 330.6L356.7 342.2L352.8 356.7L350.8 363.9L333.2 377.0L335.2 400.2L317.5 391.5L310.7 382.8L280.3 387.2L256.8 372.7L235.2 377.0L223.4 391.5L218.5 414.7L211.7 437.9L203.8 466.9L190.1 490.1L179.3 481.4L166.6 455.3L166.6 420.5L137.2 377.0L107.8 342.2L117.6 321.9L178.4 295.8L215.6 294.3L241.1 278.4L250.9 261.0Z"
+  x: 245.0
+  y: 353.8
+- id: "vichy"
+  name: { de: "Vichy (abhängig)", en: "Vichy (dependent)" }
+  kuerzel: "V"
+  muster: 3
+  pfad: "M190.1 490.1L203.8 466.9L211.7 437.9L218.5 414.7L223.4 391.5L235.2 377.0L256.8 372.7L280.3 387.2L310.7 382.8L317.5 391.5L335.2 400.2L352.8 408.9L354.8 449.5L364.6 475.6L278.3 507.5L254.8 511.8L229.3 498.8L201.9 495.9Z"
+  x: 272.4
+  y: 446.6
+- id: "elsass"
+  name: { de: "Elsass-Lothringen", en: "Alsace-Lorraine" }
+  kuerzel: "EL"
+  muster: 1
+  pfad: "M363.6 359.6L376.3 319.0L353.8 316.1L341.0 305.9L337.1 313.2L348.9 330.6L356.7 342.2L352.8 356.7Z"
+  x: 352.8
+  y: 330.6
+- id: "jugoslawien"
+  name: { de: "Jugoslawien", en: "Yugoslavia" }
+  kuerzel: "J"
+  muster: 2
+  pfad: "M482.2 417.6L490.0 391.5L509.6 387.2L531.2 390.1L546.8 397.3L586.0 408.9L601.7 429.2L627.2 437.9L654.6 446.6L660.5 458.2L654.6 484.3L666.4 493.0L664.4 513.3L654.6 548.1L623.3 552.4L617.4 527.8L607.6 507.5L593.9 513.3L578.2 510.4L548.8 484.3L513.5 455.3L490.0 437.9Z"
+  x: 568.4
+  y: 458.2
+- id: "griechenland"
+  name: { de: "Griechenland", en: "Greece" }
+  kuerzel: "GR"
+  muster: 2
+  pfad: "M607.6 588.7L623.3 552.4L654.6 548.1L686.0 536.5L731.1 530.7L735.0 551.0L695.8 565.5L676.2 580.0L689.9 632.2L686.0 649.6L670.3 684.4L656.6 684.4L640.9 672.8L631.1 652.5L633.1 623.5L619.4 609.0ZM676.2 707.6L731.1 713.4L731.1 725.0L676.2 722.1Z"
+  x: 654.6
+  y: 603.2
+- id: "ostgebiete"
+  name: { de: "Besetzte Sowjetunion", en: "Occupied Soviet Union" }
+  kuerzel: "SU"
+  muster: 2
+  pfad: "M637.0 2.9L764.4 11.6L823.2 29.0L842.8 52.2L854.6 78.3L882.0 104.4L911.4 116.0L919.2 145.0L931.0 188.5L956.5 217.5L980.0 240.7L999.6 275.5L999.6 469.8L882.0 464.0L842.8 437.9L813.4 420.5L805.6 394.4L793.8 368.3L778.1 345.1L754.6 333.5L738.9 342.2L725.2 333.5L703.6 342.2L686.0 336.4L662.5 316.1L662.5 297.2L656.6 287.1L644.8 269.7L640.9 246.5L629.2 223.3L629.2 205.9L664.4 176.9L667.4 165.3L662.5 162.4L660.5 142.1L648.8 130.5L633.1 118.9L625.2 107.3L623.3 72.5L639.0 58.0L656.6 29.0L676.2 14.5Z"
+  x: 842.8
+  y: 203.0
+- id: "italien"
+  name: { de: "Italien (Verbündeter)", en: "Italy (ally)" }
+  kuerzel: "I"
+  muster: 3
+  pfad: "M345.0 432.1L352.8 408.9L382.2 394.4L421.4 379.9L456.7 377.0L484.1 391.5L482.2 417.6L456.7 426.3L458.6 458.2L482.2 475.6L493.9 510.4L529.2 524.9L531.2 539.4L552.7 551.0L578.2 577.1L548.8 565.5L539.0 585.8L550.8 609.0L529.2 638.0L523.3 632.2L529.2 609.0L523.3 580.0L505.7 562.6L490.0 553.9L470.4 542.3L443.0 516.2L421.4 493.0L415.5 466.9L392.0 452.4L372.4 466.9L362.6 469.8L354.8 449.5L352.8 429.2ZM458.6 638.0L521.4 629.3L513.5 675.7L466.5 652.5ZM376.3 542.3L405.7 551.0L403.8 603.2L380.2 609.0Z"
+  x: 454.7
+  y: 501.7
+- id: "ungarn"
+  name: { de: "Ungarn (Verbündeter)", en: "Hungary (ally)" }
+  kuerzel: "H"
+  muster: 3
+  pfad: "M531.2 390.1L539.0 377.0L550.8 356.7L564.5 355.2L584.1 352.3L601.7 343.7L617.4 332.1L648.8 336.4L664.4 348.0L646.8 362.5L633.1 397.3L613.5 403.1L586.0 408.9L546.8 397.3Z"
+  x: 588.0
+  y: 371.2
+- id: "rumaenien"
+  name: { de: "Rumänien (Verbündeter)", en: "Romania (ally)" }
+  kuerzel: "R"
+  muster: 3
+  pfad: "M613.5 403.1L633.1 397.3L646.8 362.5L664.4 348.0L686.0 336.4L705.6 342.2L725.2 333.5L738.9 342.2L754.6 333.5L778.1 345.1L793.8 368.3L805.6 391.5L799.7 423.4L797.7 429.2L795.8 464.0L776.2 472.7L744.8 464.0L725.2 466.9L695.8 472.7L666.4 466.9L660.5 458.2L654.6 446.6L627.2 437.9L619.4 423.4Z"
+  x: 705.6
+  y: 406.0
+- id: "bulgarien"
+  name: { de: "Bulgarien (Verbündeter)", en: "Bulgaria (ally)" }
+  kuerzel: "BG"
+  muster: 3
+  pfad: "M654.6 484.3L660.5 458.2L695.8 472.7L725.2 466.9L744.8 464.0L776.2 472.7L764.4 487.2L764.4 522.0L733.0 530.7L686.0 536.5L664.4 539.4L664.4 513.3L666.4 493.0Z"
+  x: 711.5
+  y: 501.7
+- id: "reich45"
+  name: { de: "Deutschland 1945 (besetzt)", en: "Germany 1945 (occupied)" }
+  kuerzel: "D"
+  muster: 6
+  pfad: "M333.2 261.0L337.1 287.1L341.0 304.5L353.8 316.1L376.3 319.0L364.6 359.6L403.8 362.5L429.2 362.5L470.4 363.9L470.4 350.9L486.1 326.2L462.6 281.3L505.7 265.3L509.6 263.9L503.7 246.5L504.7 229.1L501.8 208.8L495.9 191.4L494.9 145.0L401.8 147.9L380.2 145.0L364.6 156.6L348.9 176.9L356.7 195.8L353.8 214.6L346.9 230.6L333.2 237.8Z"
+  x: 417.5
+  y: 252.3
+- id: "ostgebiete45"
+  name: { de: "Ostgebiete (polnisch/sowjetisch)", en: "Eastern territories (Polish/Soviet)" }
+  kuerzel: "OG"
+  muster: 4
+  pfad: "M494.9 145.0L495.9 191.4L501.8 208.8L504.7 229.1L503.7 246.5L509.6 263.9L527.2 268.2L548.8 281.3L568.4 284.2L582.1 278.4L586.0 266.8L576.2 255.2L562.5 249.4L548.8 223.3L525.3 211.7L519.4 197.2L541.0 185.6L554.7 179.8L558.6 168.2L558.6 145.0ZM593.9 165.3L599.8 150.8L619.4 140.7L627.2 143.6L660.5 143.3L662.5 162.4L667.4 165.3L662.5 174.0L654.6 181.2L644.8 187.1L631.1 194.3L617.4 203.0L599.8 197.2L593.9 185.6Z"
+  x: 554.7
+  y: 223.3
+- id: "flucht-ostsee"
+  name: { de: "Flucht über die Ostsee (1945)", en: "Flight across the Baltic Sea (1945)" }
+  kuerzel: "a"
+  muster: 5
+  pfad: "M615.7 152.3L588.0 146.5L538.7 152.3L497.7 166.8L450.9 161.0L419.5 159.6L419.6 157.9L415.2 160.8L419.3 164.0L419.4 162.3L450.7 163.8L498.0 169.6L539.3 155.1L588.0 149.3L615.2 155.1Z"
+  x: 539.0
+  y: 145.0
+  meer: true
+- id: "flucht-land"
+  name: { de: "Flucht über Land aus Ostpreußen (Treck, 1945)", en: "Flight overland from East Prussia (trek, 1945)" }
+  kuerzel: "b"
+  muster: 5
+  pfad: "M626.8 175.5L587.8 185.7L538.8 190.0L499.4 201.7L460.2 213.3L459.7 211.6L456.6 215.8L461.5 217.6L461.0 215.9L500.2 204.3L539.2 192.8L588.2 188.4L627.6 178.3Z"
+  x: 558.6
+  y: 203.0
+  meer: true
+- id: "flucht-schlesien"
+  name: { de: "Flucht aus Schlesien nach Westen (1945)", en: "Flight from Silesia to the west (1945)" }
+  kuerzel: "c"
+  muster: 5
+  pfad: "M548.8 256.7L499.8 256.7L460.9 253.8L421.9 239.4L422.5 237.8L417.5 239.2L420.3 243.6L420.9 242.0L460.3 256.6L499.8 259.5L548.8 259.5Z"
+  x: 499.8
+  y: 232.0
+  meer: true
+- id: "vertreibung-boehmen"
+  name: { de: "Vertreibung aus der Tschechoslowakei (ab 1945)", en: "Expulsion from Czechoslovakia (from 1945)" }
+  kuerzel: "d"
+  muster: 5
+  pfad: "M519.0 277.1L475.7 291.6L450.2 306.1L426.8 314.8L426.2 313.2L423.3 317.6L428.3 319.0L427.8 317.4L451.4 308.7L476.8 294.2L519.8 279.7Z"
+  x: 470.4
+  y: 304.5
+  meer: true
+- id: "umsiedlung-polen"
+  name: { de: "Vertreibung von Polen aus Ostpolen (ab 1944)", en: "Expulsion of Poles from eastern Poland (from 1944)" }
+  kuerzel: "e"
+  muster: 5
+  pfad: "M686.1 291.5L637.2 288.6L588.4 274.2L549.3 259.7L549.9 258.1L544.9 259.5L547.7 263.9L548.3 262.3L587.6 276.8L636.8 291.4L685.9 294.3Z"
+  x: 627.2
+  y: 278.4
+  meer: true
