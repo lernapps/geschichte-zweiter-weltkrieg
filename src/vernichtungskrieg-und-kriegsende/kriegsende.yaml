@@ -10,7 +10,8 @@ scope:
   de: |
     Wie der Krieg in Europa endete. Ab 1943 wurde der deutsche Machtbereich kleiner, weil die Alliierten vorrückten:
     die Rote Armee von Osten, um ihr Land zu befreien und Deutschland zu besiegen; im Juni 1944 landeten vor allem
-    Amerikaner und Briten in Frankreich (Normandie). Im Herbst 1944 erreichte die Rote Armee Ostpreußen. Obwohl der
+    Amerikaner und Briten in Frankreich (Normandie). Im Herbst 1944 erreichte die Rote Armee Ostpreußen. Rumänien
+    und Bulgarien wechselten 1944 die Seite. Obwohl der
     Krieg verloren war, gab die NS-Führung nicht auf; Kampfunwillige konnten zum Tod verurteilt werden. Soldaten
     kämpften weiter, weil manche hinter Hitler standen, andere aus Angst gehorchten oder Rache für deutsche
     Verbrechen fürchteten.
@@ -29,7 +30,7 @@ scope:
   en: |
     How the war in Europe ended. From 1943 the area under German control shrank because the Allies advanced: the Red
     Army from the east, to liberate its country and defeat Germany; in June 1944 mainly Americans and British landed
-    in France (Normandy). In autumn 1944 the Red Army reached East Prussia. Although the war was lost, the Nazi
+    in France (Normandy). In autumn 1944 the Red Army reached East Prussia. Romania and Bulgaria changed sides in 1944. Although the war was lost, the Nazi
     leadership did not give up; those unwilling to fight could be sentenced to death. Soldiers fought on because
     some still supported Hitler, others obeyed out of fear or feared revenge for German crimes.
 
@@ -61,19 +62,19 @@ blocks:
           de: |
             Nach dieser Seite kannst du beschreiben, wie der Krieg in Europa endete, und eine Bilanz ziehen. Du baust auf der Karte von 1942 und dem Vernichtungskrieg auf.
 
-            **Die Gegner rücken vor.** Ab 1943 wurde der deutsche Machtbereich kleiner, weil die Alliierten vorrückten, also die Staaten, die gemeinsam gegen Deutschland kämpften. Von Osten kam die Rote Armee, die Armee der Sowjetunion. Sie wollte ihr Land befreien und Deutschland besiegen. Im Westen landeten 1944 die Alliierten, vor allem Amerikaner und Briten, in Frankreich, um die besetzten Länder zu befreien und Deutschland zu besiegen. Schon im Herbst 1944 erreichte die Rote Armee Ostpreußen.
+            **Die Gegner rücken vor.** Ab 1943 wurde der deutsche Machtbereich kleiner, weil die Alliierten vorrückten, also die Staaten, die gemeinsam gegen Deutschland kämpften. Von Osten kam die Rote Armee, die Armee der Sowjetunion. Sie wollte ihr Land befreien und Deutschland besiegen. Im Westen landeten im Juni 1944 die Alliierten, vor allem Amerikaner und Briten, in der Normandie in Frankreich, um die besetzten Länder zu befreien und Deutschland zu besiegen. Schon im Herbst 1944 erreichte die Rote Armee Ostpreußen. Auch Rumänien und Bulgarien, bisher Verbündete Deutschlands, wechselten 1944 die Seite.
 
             **Deutschland kämpft weiter.** Der Krieg war verloren, trotzdem gab die NS-Führung nicht auf. Wer nicht mehr kämpfen wollte, den konnten deutsche Gerichte zum Tod verurteilen. Viele Soldaten kämpften weiter. Manche standen noch immer hinter Hitler, andere gehorchten aus Angst. Manche fürchteten die Rache für deutsche Verbrechen.
 
-            Wie weit reichte die deutsche Herrschaft 1942, und was war im Mai 1945 davon übrig? Das zeigt die Karte.
+            Wie weit reichte die deutsche Herrschaft 1942, und was war im Mai 1945 davon übrig? Vergleiche die beiden Karten.
           en: |
             After this page you can describe how the war in Europe ended and take stock. You build on the map of 1942 and the war of annihilation.
 
-            **The enemies advance.** From 1943 the German sphere of power became smaller because the Allies advanced, that is, the states that fought together against Germany. From the east came the Red Army, the army of the Soviet Union. It wanted to free its country and defeat Germany. In the west the Allies, above all Americans and British, landed in France in 1944 to free the occupied countries and to defeat Germany. As early as autumn 1944 the Red Army reached East Prussia.
+            **The enemies advance.** From 1943 the German sphere of power became smaller because the Allies advanced, that is, the states that fought together against Germany. From the east came the Red Army, the army of the Soviet Union. It wanted to free its country and defeat Germany. In the west the Allies, above all Americans and British, landed in Normandy in France in June 1944 to free the occupied countries and to defeat Germany. As early as autumn 1944 the Red Army reached East Prussia. Romania and Bulgaria, until then allies of Germany, also changed sides in 1944.
 
             **Germany fights on.** The war was lost, but the Nazi leadership did not give up. German courts could sentence to death anyone who refused to go on fighting. Many soldiers fought on. Some still supported Hitler, others obeyed out of fear. Some feared revenge for German crimes.
 
-            How far did German rule reach in 1942, and what was left of it in May 1945? The map shows it.
+            How far did German rule reach in 1942, and what was left of it in May 1945? Compare the two maps.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -112,6 +113,27 @@ blocks:
               satz:
                 de: "1942: der deutsche Machtbereich in seiner größten Ausdehnung."
                 en: "1942: the German sphere of power at its greatest extent."
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "neu", en: "new" }
+            schmal:
+              de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
+              en: "The letters are in the map, the names in the list."
+            karte: { de: "Karte von Europa.", en: "Map of Europe." }
+        nojs:
+          de: "Karte von Europa 1942: der deutsche Machtbereich in größter Ausdehnung."
+          en: "Map of Europe 1942: the German sphere of power at its greatest extent."
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: ww2-gebiete }
+          orte: { data: ww2-orte }
+          start: s1945
+          staende:
             - id: s1945
               name: { de: "Mai 1945", en: "May 1945" }
               gebiete: [reich45, ostgebiete45]
@@ -123,14 +145,14 @@ blocks:
             gebiete: { de: "Gebiete:", en: "Areas:" }
             orte: { de: "Orte:", en: "Places:" }
             neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            neuLegende: { de: "neu", en: "new" }
             schmal:
               de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
               en: "The letters are in the map, the names in the list."
             karte: { de: "Karte von Europa.", en: "Map of Europe." }
         nojs:
-          de: "Karte von Europa in zwei Ständen. 1942: der deutsche Machtbereich in größter Ausdehnung. Mai 1945: nur noch Deutschland, von den Alliierten besetzt; die Gebiete östlich von Oder und Neiße stehen unter polnischer und sowjetischer Verwaltung."
-          en: "Map of Europe in two stages. 1942: the German sphere of power at its greatest extent. May 1945: only Germany, occupied by the Allies; the areas east of the Oder and Neisse are under Polish and Soviet administration."
+          de: "Karte von Europa im Mai 1945: Deutschland ist besetzt; die Gebiete östlich von Oder und Neiße stehen unter polnischer und sowjetischer Verwaltung."
+          en: "Map of Europe in May 1945: Germany is occupied; the areas east of the Oder and Neisse are under Polish and Soviet administration."
   - type: section
     id: ende
     title: { de: Kapitulation und Bilanz, en: Surrender and balance }

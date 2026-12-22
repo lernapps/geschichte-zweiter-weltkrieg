@@ -21,7 +21,7 @@ scope:
     Grenzgebiet der Tschechoslowakei mit vielen deutschsprachigen Menschen, an Deutschland kam, um Krieg zu
     verhindern. März 1939 Besetzung von Böhmen und Mähren trotz des Abkommens: Protektorat, dem Namen nach
     geschützt, in Wirklichkeit beherrscht. Die Slowakei wurde ein abhängiger Staat, Litauen musste das Memelland
-    abgeben. Weil kaum jemand Hitler aufhielt, wagte er immer mehr. Reparationen brach keiner dieser Schritte.
+    abgeben. Weil kaum jemand Hitler aufhielt, wagte er immer mehr.
 
     Am 23. August 1939 schlossen Deutschland und die Sowjetunion den Hitler-Stalin-Pakt, einen Nichtangriffspakt,
     obwohl sie Feinde waren. Hitler wollte nicht im Westen und Osten zugleich kämpfen. Stalin traute Großbritannien
@@ -43,7 +43,7 @@ scope:
     Czechoslovakia with many German-speaking people, should go to Germany, in order to prevent war. In March 1939
     Germany occupied Bohemia and Moravia despite the agreement: a protectorate, protected in name but in reality
     ruled. Slovakia became a dependent state, and Lithuania had to hand over the Memel territory. As hardly anyone
-    stopped Hitler, he dared more and more. None of these steps concerned reparations.
+    stopped Hitler, he dared more and more.
 
     On 23 August 1939 Germany and the Soviet Union signed the Hitler-Stalin Pact, a non-aggression pact, although
     they were enemies. Hitler did not want to fight in the West and the East at the same time. Stalin did not trust
@@ -58,8 +58,14 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Wann war der Zweite Weltkrieg, und was geschah davor? Darauf antwortet der Zeitstrahl."
-          en: "When was the Second World War, and what happened before it? The timeline answers this."
+          de: |
+            Wann war der Zweite Weltkrieg, und was geschah davor? Darauf antwortet der **Zeitstrahl**.
+
+            Oben siehst du die Epochen von der Urgeschichte bis heute. Das Zeichen ≈ heißt: Die lange Urgeschichte ist stark verkürzt. Die dunkle Marke rechts unter „Neuzeit“ ist der Zweite Weltkrieg. Der **Ausschnitt** darunter vergrößert diese Jahre, die Nummern stehen in der Liste darunter. Anklicken musst du hier nichts.
+          en: |
+            When was the Second World War, and what happened before it? The **timeline** answers this.
+
+            At the top you see the periods from prehistory to today. The sign ≈ means: the long prehistory is shortened a lot. The dark mark on the right below “Modern times” is the Second World War. The **close-up** below enlarges these years, and the numbers are explained in the list below it. There is nothing to click here.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -73,7 +79,7 @@ blocks:
             - { name: { de: Überfall auf die Sowjetunion, en: Invasion of the Soviet Union }, jahr: 1941 }
             - { name: { de: Kriegsende in Europa, en: End of the war in Europe }, jahr: 1945 }
           texte:
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
+            massstab: { de: "Maßstab: großer Zeitstrahl", en: "Scale: big timeline" }
             kaestchen:
               { de: "Die Epochen von der Urgeschichte bis heute.", en: "The periods from prehistory to today." }
             satz:
@@ -140,7 +146,9 @@ blocks:
 
             **Böhmen und Mähren.** Trotz des Abkommens besetzte die Wehrmacht im März 1939 auch Böhmen und Mähren. Dort entstand ein **Protektorat**: Es hieß „geschützt“, wurde aber von Deutschland beherrscht. Die Slowakei wurde ein abhängiger Staat. Im selben Monat musste Litauen das Memelland an Deutschland abgeben.
 
-            Wie weit reichte Deutschland nach jedem Schritt? Darauf antwortet die Karte. Klicke die drei Stände durch: Was **neu** dazukommt, hat einen dicken Rand.
+            Wie weit reichte Deutschland nach jedem Schritt? Darauf antwortet die **Karte**.
+
+            Über der Karte stehen Knöpfe, je einer für einen **Stand**, also einen Zeitpunkt. Unter der Karte stehen ein Satz zum Stand und eine Liste der Gebiete. Farbe und Muster zeigen, wie ein Gebiet zu Deutschland steht: Blau gestreift gehört es zu Deutschland, rot kariert wird es von Deutschland beherrscht, grün gepunktet ist es ein abhängiger oder verbündeter Staat. Was **neu** dazukommt, hat einen dicken Rand. Klicke die drei Stände durch.
           en: |
             Germany within its borders of 1937 is the starting point. From there it grew because Hitler put other states under pressure and threatened force.
 
@@ -150,7 +158,9 @@ blocks:
 
             **Bohemia and Moravia.** Despite the agreement, the Wehrmacht also occupied Bohemia and Moravia in March 1939. A **protectorate** was set up there: it was called "protected" but ruled by Germany. Slovakia became a dependent state. In the same month Lithuania had to hand the Memel territory over to Germany.
 
-            How far did Germany reach after each step? The map answers this. Click through the three stages: what is **new** has a thick edge.
+            How far did Germany reach after each step? The **map** answers this.
+
+            Above the map there are buttons, one for each **stage**, that is, a point in time. Below the map you find a sentence about the stage and a list of the areas. Colour and pattern show how an area stands to Germany: with blue stripes it belongs to Germany, with red checks it is ruled by Germany, with green dots it is a dependent or allied state. What is **new** has a thick edge. Click through the three stages.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -185,7 +195,7 @@ blocks:
             gebiete: { de: "Gebiete:", en: "Areas:" }
             orte: { de: "Orte:", en: "Places:" }
             neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            neuLegende: { de: "neu", en: "new" }
             schmal:
               de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
               en: "The letters are in the map, the names in the list."
@@ -328,21 +338,15 @@ blocks:
                 de: "Deutschland und Österreich durften sich nicht vereinen.",
                 en: "Germany and Austria were not allowed to unite.",
               }
-          - left: { de: Besetzung Prags im März 1939, en: Occupation of Prague in March 1939 }
+          - left: { de: Besetzung von Böhmen und Mähren, en: Occupation of Bohemia and Moravia }
             right:
               {
                 de: "Das Münchner Abkommen hatte nur das Sudetengebiet erlaubt.",
                 en: "The Munich Agreement had allowed only the Sudetenland.",
               }
-        distractors:
-          - { de: "Deutschland musste Reparationen zahlen.", en: "Germany had to pay reparations." }
-          - {
-              de: "Der Völkerbund musste einem Austritt zustimmen.",
-              en: "The League of Nations had to agree to a withdrawal.",
-            }
         explanation:
-          de: "Jeder Schritt brach eine bestimmte Regel oder Zusage. Weil kaum jemand Hitler aufhielt, wagte er immer mehr. Die Reparationen, also die Zahlungen an die Sieger des Ersten Weltkriegs, brach keiner dieser Schritte."
-          en: "Each step broke a particular rule or promise. Because hardly anyone stopped Hitler, he dared more and more. None of these steps broke the rules on reparations, the payments to the winners of the First World War."
+          de: "Jeder Schritt brach eine bestimmte Regel oder Zusage. Weil kaum jemand Hitler aufhielt, wagte er immer mehr."
+          en: "Each step broke a particular rule or promise. Because hardly anyone stopped Hitler, he dared more and more."
       - type: multiple-choice
         id: karte-lesen
         text:

@@ -74,11 +74,11 @@ blocks:
           de: |
             **Leitfrage dieses Kapitels: War der 8. Mai 1945 eine Niederlage oder eine Befreiung?** Um sie zu beantworten, musst du wissen, was der Krieg im Osten für die Menschen dort bedeutete. Danach kannst du erklären, warum der Krieg gegen die Sowjetunion ein **Vernichtungskrieg** war. Du baust auf der Karte von 1942 und dem ersten Kapitel auf.
 
-            Wann geschah das? Das zeigt der Zeitstrahl.
+            Suche auf dem Zeitstrahl den Überfall auf die Sowjetunion: Wann geschah er?
           en: |
             **Key question of this chapter: Was 8 May 1945 a defeat or a liberation?** To answer it, you need to know what the war in the east meant for the people there. After this page you can explain why the war against the Soviet Union was a **war of annihilation**. You build on the map of 1942 and the first chapter.
 
-            When did this happen? The timeline shows it.
+            Find the invasion of the Soviet Union on the timeline: when did it happen?
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -92,7 +92,7 @@ blocks:
             - { name: { de: Überfall auf die Sowjetunion, en: Invasion of the Soviet Union }, jahr: 1941 }
             - { name: { de: Kriegsende in Europa, en: End of the war in Europe }, jahr: 1945 }
           texte:
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
+            massstab: { de: "Maßstab: großer Zeitstrahl", en: "Scale: big timeline" }
             kaestchen:
               { de: "Die Epochen von der Urgeschichte bis heute.", en: "The periods from prehistory to today." }
             satz:
@@ -115,13 +115,13 @@ blocks:
       - type: text
         text:
           de: |
-            **Der Überfall.** Deutschland hieß damals „Deutsches Reich“. Am 22. Juni 1941 griff Deutschland die Sowjetunion an, ohne Kriegserklärung und obwohl es 1939 einen Pakt mit ihr geschlossen hatte. Die Wehrmacht, die deutsche Armee, kämpfte nun gegen die Rote Armee, die Armee der Sowjetunion. Für die Menschen dort ging es darum, ihr Land und ihr Leben zu verteidigen.
+            **Der Überfall.** Am 22. Juni 1941 griff Deutschland die Sowjetunion an, ohne Kriegserklärung und obwohl es 1939 einen Pakt mit ihr geschlossen hatte. Die Wehrmacht, die deutsche Armee, kämpfte nun gegen die Rote Armee, die Armee der Sowjetunion. Für die Menschen dort ging es darum, ihr Land und ihr Leben zu verteidigen.
 
             **Die Ziele.** Die Nationalsozialisten wollten im Osten „Lebensraum“ erobern, also Land für deutsche Siedler. Die Menschen dort hielten sie für „minderwertig“. Deshalb wollten sie auf deren Leben keine Rücksicht nehmen. Außerdem wollten sie den Kommunismus vernichten, der die Sowjetunion regierte.
 
             **Die Folgen.** Die Deutschen töteten in der Sowjetunion und in Polen Millionen Zivilisten, also Menschen, die nicht kämpfen, und Kriegsgefangene: Sie ließen sie verhungern, erschossen sie oder zwangen sie zu schwerer Arbeit, an der viele starben.
           en: |
-            **The invasion.** Germany was then called the "German Reich". On 22 June 1941 Germany attacked the Soviet Union, without a declaration of war and although it had made a pact with it in 1939. The Wehrmacht, the German army, now fought against the Red Army, the army of the Soviet Union. For the people there it was a matter of defending their country and their lives.
+            **The invasion.** On 22 June 1941 Germany attacked the Soviet Union, without a declaration of war and although it had made a pact with it in 1939. The Wehrmacht, the German army, now fought against the Red Army, the army of the Soviet Union. For the people there it was a matter of defending their country and their lives.
 
             **The aims.** The Nazis wanted to conquer "living space" in the east, that is, land for German settlers. They regarded the people there as "inferior". Therefore they did not intend to show any consideration for their lives. They also wanted to destroy communism, which ruled the Soviet Union.
 

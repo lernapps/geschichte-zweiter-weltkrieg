@@ -30,7 +30,7 @@ scope:
     das Bündnis mit Frankreich; im März 1939 besetzte Hitler trotz des Abkommens Böhmen und Mähren. Historiker
     streiten darüber. Ein Beleg ist eine Tatsache, die ein Urteil stützt, eine Meinung ist keiner. Reihenfolge:
     „Anschluss“ Österreichs März 1938, Konferenz September 1938, Besetzung des Sudetengebiets Oktober 1938,
-    Besetzung Prags März 1939, Hitler-Stalin-Pakt August 1939.
+    Besetzung von Böhmen und Mähren März 1939, Hitler-Stalin-Pakt August 1939.
   en: |
     In 1938 Hitler demanded the Sudetenland from Czechoslovakia because many German-speaking people lived there. In
     truth he wanted to break up the whole of Czechoslovakia and had planned an attack for 1 October. On 29 and 30
@@ -52,7 +52,7 @@ scope:
     Evidence that Hitler might have been stopped: Czechoslovakia’s army and fortifications and its alliance with
     France; in March 1939 Hitler occupied Bohemia and Moravia despite the agreement. Historians disagree about this.
     Evidence is a fact that supports a judgement, an opinion is not. Order: “Anschluss” of Austria March 1938,
-    conference September 1938, occupation of the Sudetenland October 1938, occupation of Prague March 1939,
+    conference September 1938, occupation of the Sudetenland October 1938, occupation of Bohemia and Moravia March 1939,
     Hitler-Stalin Pact August 1939.
 blocks:
   - type: section
@@ -62,7 +62,7 @@ blocks:
       - type: text
         text:
           de: |
-            Nach dieser Seite kannst du das Münchner Abkommen beurteilen und dein Urteil mit Belegen begründen. Du baust auf der Karte der letzten Seite auf.
+            Nach dieser Seite kannst du das Münchner Abkommen beurteilen und dein Urteil mit Belegen begründen. Ein **Beleg** ist eine Tatsache, die ein Urteil stützt. Eine Meinung ist kein Beleg, und eine Tatsache, die zur Frage nichts sagt, auch nicht. Du baust auf der Karte der letzten Seite auf.
 
             **Hitlers Forderung.** 1938 verlangte Hitler das **Sudetengebiet** von der Tschechoslowakei. Er begründete das damit, dass dort viele deutschsprachige Menschen lebten. In Wahrheit wollte er die ganze Tschechoslowakei zerschlagen. Für den 1. Oktober hatte er einen Angriff geplant.
 
@@ -72,7 +72,7 @@ blocks:
 
             Ein Foto der Teilnehmer (Bundesarchiv, Bild 183-R69173) kannst du im Bildportal des Bundesarchivs ansehen; wir zeigen es nicht, weil die Nutzungsrechte nicht geklärt sind.
           en: |
-            After this page you can judge the Munich Agreement and support your judgement with evidence. You build on the map of the last page.
+            After this page you can judge the Munich Agreement and support your judgement with evidence. **Evidence** is a fact that supports a judgement. An opinion is not evidence, and neither is a fact that says nothing about the question. You build on the map of the last page.
 
             **Hitler's demand.** In 1938 Hitler demanded the **Sudetenland** from Czechoslovakia. His reason was that many German-speaking people lived there. In truth he wanted to break up the whole of Czechoslovakia. He had planned an attack for 1 October.
 
@@ -332,8 +332,8 @@ blocks:
           - { de: "„Anschluss“ Österreichs", en: '"Anschluss" of Austria' }
           - { de: Die Konferenz von München beschließt die Abtretung, en: The Munich conference decides on the cession }
           - { de: Die Wehrmacht besetzt das Sudetengebiet, en: The Wehrmacht occupies the Sudetenland }
-          - { de: Die Wehrmacht besetzt Prag, en: The Wehrmacht occupies Prague }
+          - { de: Die Wehrmacht besetzt Böhmen und Mähren, en: The Wehrmacht occupies Bohemia and Moravia }
           - { de: Hitler-Stalin-Pakt, en: Hitler-Stalin Pact }
         explanation:
-          de: "Österreich kam im März 1938 an die Reihe. Die Konferenz tagte im September, die Besetzung folgte im Oktober, Prag im März 1939 und der Pakt im August 1939."
-          en: "Austria came first in March 1938. The conference met in September, the occupation followed in October, Prague in March 1939 and the pact in August 1939."
+          de: "Österreich kam im März 1938 an die Reihe. Die Konferenz tagte im September, die Besetzung folgte im Oktober, Böhmen und Mähren im März 1939 und der Pakt im August 1939."
+          en: "Austria came first in March 1938. The conference met in September, the occupation followed in October, Bohemia and Moravia in March 1939 and the pact in August 1939."

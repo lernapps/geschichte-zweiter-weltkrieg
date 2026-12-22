@@ -22,11 +22,13 @@ Eine Seite: Abschnitte `einstieg` (Ziel, Karte oder Quelle), `quelle` oder `erkl
 
 ## Terminology
 
-Sprache nach Wolf Schneider: ein Gedanke je Absatz, Zusammenhänge und Motive ausschreiben, vor Karte, Tabelle und Zeitstrahl ein Fragesatz, „Darstellung“ nur neben einer Quelle. Motive von Tätern und Soldaten nie entschuldigend. „Deutschland“ (einmal erklärt: damals „Deutsches Reich“), „Wehrmacht“, „Rote Armee“, „die Alliierten“.
+Sprache nach Wolf Schneider: ein Gedanke je Absatz, Zusammenhänge und Motive ausschreiben, vor Karte, Tabelle und Zeitstrahl ein Fragesatz, „Darstellung“ nur neben einer Quelle. Motive von Tätern und Soldaten nie entschuldigend. „Deutschland“ (einmal erklärt, in `bis-1939`: damals „Deutsches Reich“), „Wehrmacht“, „Rote Armee“, „die Alliierten“.
 
 „Du“ (Deutsch) und „you“ (Englisch). Täterwörter („Lebensraum“, „Blitzkrieg“, „Volksgemeinschaft“) stehen in Anführungszeichen und werden erklärt. NS-Symbole erscheinen nie in eigenen Grafiken. Glossar: `definition`-Blöcke, je Begriff nur einmal (die Seite, die ihn zuerst erklärt). „Vertreibung“ und „Flucht“ werden unterschieden, Leid und Schuld nicht gegeneinander aufgerechnet.
 
 ## Exercise patterns
+
+Eine Übung (auch jede falsche Option und jeder Ablenker) zielt nur auf etwas, das die Seite oder eine frühere vorher erklärt hat. „Beleg“ ist in `muenchen` erklärt.
 
 - Quelle einordnen: `quote` mit Quellenkärtchen (`table`, `rowHeaders`) + `single-choice`.
 - Chronologie: `ordering` ohne Zahl in den Optionen, Jahre in `explanation`.
@@ -39,8 +41,11 @@ Sprache nach Wolf Schneider: ein Gedanke je Absatz, Zusammenhänge und Motive au
 
 Bilder liegen in `src/images/`, ihr Nachweis (Urheber, Lizenz, Quelle) steht im `figure`-Block. Fehlt ein freies Original, beschreibt der Text das Werk und nennt, wo man es sieht (so beim Foto des Münchner Abkommens).
 
-- `ZeitstrahlAnzeige` (G-01, Kopie aus `vorgaben`, mit `zs-name-rechts`) und `KarteAnzeige` (G-02). Beide nur Anzeige. Gebiete der Karte in `src/data/ww2-gebiete.yaml` (Längen- und Breitengrad in Plattkarte, x = (Länge + 11) · 19,6, y = (60 − Breite) · 29), Grundkarte `src/data/europa-grundkarte.yaml`.
-- Muster der Karte: 1 Deutsches Reich und Annexionen, 2 besetzt, 3 Verbündete, 4 sowjetisch besetzt 1939, 5 Fluchtwege (Band, `meer: true`).
+- `ZeitstrahlAnzeige` (G-01, Kopie aus `vorgaben`, mit `zs-name-rechts`). Einführung: `bis-1939` (kleine Szene: was man sieht). Bedienung: keine, nur Anzeige; spätere Seiten nennen nur die Suchaufgabe. Begriffe: „Zeitstrahl“ (nicht „Zeitleiste“), „Ausschnitt“, „Epochen“. Beschriftungen: „Maßstab: großer Zeitstrahl“, „Eingetragen:“, „Davor schon eingetragen:“ (`texte` auf jeder Seite wortgleich).
+- `KarteAnzeige` (G-02). Einführung: `bis-1939` (Knöpfe, Satz, Liste, Farben und Muster, „neu“). Bedienung: Knopf je Stand (Pfeiltasten gehen auch); mit nur einem Stand keine Knöpfe und kein „neu“ (`kriegsende`: zwei Karten zum Vergleichen, weil sonst alles „neu“ wäre). Begriffe: „Karte“, „Stand“ (en „stage“), „neu“; nicht „Etappe“. Beschriftungen: `texte` auf jeder Seite wortgleich, `neuLegende: neu` / `new` (steht in Klammern in der Liste). Spätere Seiten nennen nur die Aufgabe und erklären höchstens eine neue Farbe. Ein Stand zeigt nur Gebiete, die zu seinem Zeitpunkt passen und die die Seite braucht.
+- Quellenkärtchen (`table`, `rowHeaders`). Einführung: `bis-1939`. Bedienung: keine. Zeilen: „Was?“, „Wer?“, „Wann?“, „Für wen?“, „Warum?“, „Überrest oder Tradition?“.
+- Beide Anzeigen nur zum Ansehen. Gebiete der Karte in `src/data/ww2-gebiete.yaml` (Längen- und Breitengrad in Plattkarte, x = (Länge + 11) · 19,6, y = (60 − Breite) · 29), Grundkarte `src/data/europa-grundkarte.yaml`.
+- Muster der Karte: 1 Deutsches Reich und Annexionen (blau gestreift), 2 von Deutschland besetzt oder beherrscht (rot kariert), 3 abhängig oder verbündet (grün gepunktet), 4 sowjetisch besetzt 1939, ab 1945 polnisch oder sowjetisch verwaltet (violett gestreift), 5 Flucht- und Vertreibungswege (orange, Band, `meer: true`), 6 Deutschland 1945, besetzt (türkis gestreift).
 - Originalbilder aus `nachweis.yaml` der Bilder-Session mit `source`, `author`, `licence`. Keine Fotos von Toten, Gewalt oder erniedrigten Menschen.
 
 ## Sources

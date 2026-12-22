@@ -199,7 +199,7 @@
   muster: 5
   pfad: "M548.8 256.7L499.8 256.7L460.9 253.8L421.9 239.4L422.5 237.8L417.5 239.2L420.3 243.6L420.9 242.0L460.3 256.6L499.8 259.5L548.8 259.5Z"
   x: 499.8
-  y: 247.9
+  y: 232.0
   meer: true
 - id: "vertreibung-boehmen"
   name: { de: "Vertreibung aus der Tschechoslowakei (ab 1945)", en: "Expulsion from Czechoslovakia (from 1945)" }

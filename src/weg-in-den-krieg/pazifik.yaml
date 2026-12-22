@@ -202,14 +202,14 @@ blocks:
             info: { de: "Japan und Deutschland waren Verbündete.", en: "Japan and Germany were allies." }
           - text:
               {
-                de: "Mit Pearl Harbor griffen erstmals auch Staaten Europas in einen Krieg in Asien ein.",
-                en: "With Pearl Harbor European states for the first time joined a war in Asia.",
+                de: "Nach Pearl Harbor griff Japan zum ersten Mal auch China an.",
+                en: "After Pearl Harbor Japan attacked China for the first time.",
               }
             correct: false
             info:
               {
-                de: "Europäische Kolonialmächte waren in Asien schon vorher beteiligt, und Pearl Harbor lag im Pazifik.",
-                en: "European colonial powers were involved in Asia earlier, and Pearl Harbor lay in the Pacific.",
+                de: "Gegen China führte Japan schon seit 1937 Krieg.",
+                en: "Japan had been at war with China since 1937.",
               }
         explanation:
           de: "Der Angriff auf Pearl Harbor brachte die USA in den Krieg, und die Kriegserklärung Deutschlands verband die Kriege."

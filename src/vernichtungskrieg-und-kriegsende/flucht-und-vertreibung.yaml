@@ -101,11 +101,11 @@ blocks:
           staende:
             - id: winter
               name: { de: "Winter 1944/45", en: "Winter 1944/45" }
-              gebiete: [reich45, ostgebiete45, flucht-ostsee, flucht-land, flucht-schlesien]
+              gebiete: [reich37, flucht-ostsee, flucht-land, flucht-schlesien]
               orte: [koenigsberg, danzig, stettin, breslau, berlin, kiel]
               satz:
-                de: "Winter 1944/45: Menschen fliehen aus Ostpreußen, Pommern und Schlesien vor der Roten Armee, über die Ostsee, über Land und von Schlesien nach Westen."
-                en: "Winter 1944/45: people flee from East Prussia, Pomerania and Silesia from the Red Army, across the Baltic, overland and from Silesia to the west."
+                de: "Winter 1944/45: Menschen fliehen vor der Roten Armee aus Ostpreußen über die Ostsee und über Land und aus Schlesien nach Westen. Die Karte zeigt Deutschland in den Grenzen von 1937."
+                en: "Winter 1944/45: people flee from the Red Army, from East Prussia across the Baltic and overland, and from Silesia to the west. The map shows Germany within its borders of 1937."
               ausschnitt: { west: 7, ost: 27, sued: 48, nord: 57 }
             - id: nach45
               name: { de: "Nach 1945", en: "After 1945" }
@@ -121,15 +121,15 @@ blocks:
                 ]
               orte: [koenigsberg, danzig, stettin, breslau, krakau, lemberg, prag, dresden]
               satz:
-                de: "Nach 1945: dazu Vertreibung aus der Tschechoslowakei und die Vertreibung von Polen aus Ostpolen nach Westen."
-                en: "After 1945: expulsion from Czechoslovakia and the expulsion of Poles from eastern Poland to the west are added."
+                de: "Nach 1945: Deutschland ist besetzt, die Gebiete östlich von Oder und Neiße verwalten Polen und die Sowjetunion. Dazu kommen Vertreibungen nach Westen: von Deutschen aus der Tschechoslowakei und von Polen aus Ostpolen."
+                en: "After 1945: Germany is occupied, and Poland and the Soviet Union administer the areas east of the Oder and Neisse. Expulsions to the west are added: of Germans from Czechoslovakia and of Poles from eastern Poland."
               ausschnitt: { west: 7, ost: 27, sued: 48, nord: 57 }
           texte:
             staende: { de: "Stand der Karte", en: "Stage of the map" }
             gebiete: { de: "Gebiete:", en: "Areas:" }
             orte: { de: "Orte:", en: "Places:" }
             neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            neuLegende: { de: "neu", en: "new" }
             schmal:
               de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
               en: "The letters are in the map, the names in the list."
@@ -203,7 +203,7 @@ blocks:
               }
           - - { de: "Warum?", en: "Why?" }
             - {
-                de: "Das Bundesvertriebenenministerium sammelte Berichte, um die Vertreibung zu dokumentieren. Zwischen Erlebnis und Bericht liegen sechs Jahre.",
+                de: "Das Ministerium für Vertriebene sammelte Berichte, um die Vertreibung zu dokumentieren. Zwischen Erlebnis und Bericht liegen sechs Jahre.",
                 en: "The federal ministry for expellees collected reports to document the expulsion. Six years lie between the experience and the report.",
               }
           - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }

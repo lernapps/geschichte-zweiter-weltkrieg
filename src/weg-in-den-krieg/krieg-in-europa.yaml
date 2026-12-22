@@ -14,13 +14,13 @@ scope:
     NS-Staates) selbst gespielt. Der Angriff sollte wie Verteidigung aussehen; in Wahrheit wollte Hitler
     „Lebensraum“ im Osten.
 
-    Nach der Besetzung Prags glaubten Großbritannien und Frankreich Hitler nicht mehr, versprachen Polen Hilfe und
+    Nach der Besetzung von Böhmen und Mähren glaubten Großbritannien und Frankreich Hitler nicht mehr, versprachen Polen Hilfe und
     erklärten Deutschland zwei Tage nach dem Überfall den Krieg. Polen wurde im Herbst 1939 besiegt. Die Sowjetunion
     besetzte den Osten, wie im Zusatzprotokoll vereinbart; das Zentrum stand als „Generalgouvernement“ unter
     deutscher Besatzung. „Blitzkrieg“ nannten die Nationalsozialisten schnelle Vorstöße mit Panzern und Flugzeugen.
 
     1940 besetzte die Wehrmacht Dänemark und Norwegen (April), die Niederlande, Belgien und Frankreich
-    (Waffenstillstand im Juni). Die neutralen Länder griff Deutschland an, um besser gegen Frankreich und
+    (Waffenstillstand im Juni). Elsass-Lothringen gliederte Deutschland sich ein. Schweden und Spanien blieben neutral. Die neutralen Länder griff Deutschland an, um besser gegen Frankreich und
     Großbritannien kämpfen zu können; Großbritannien hielt stand. Im Juni 1941 brach Hitler den Pakt und überfiel
     die Sowjetunion, um „Lebensraum“ und Rohstoffe zu erobern und den Kommunismus zu vernichten. 1941 und 1942 kamen
     Jugoslawien, Griechenland und große Teile der Sowjetunion unter deutsche Herrschaft oder die der Verbündeten.
@@ -34,13 +34,13 @@ scope:
     terror organisation of the Nazi state). The attack was meant to look like defence; in truth Hitler wanted
     “living space” in the East.
 
-    After the occupation of Prague, Britain and France no longer believed Hitler, promised Poland help and declared
+    After the occupation of Bohemia and Moravia, Britain and France no longer believed Hitler, promised Poland help and declared
     war on Germany two days after the invasion. Poland was defeated in autumn 1939. The Soviet Union occupied the
     east, as agreed in the additional protocol; the centre was under German occupation as the “General Government”.
     “Blitzkrieg” was the Nazi word for rapid thrusts with tanks and aircraft.
 
     In 1940 the Wehrmacht occupied Denmark and Norway (April), the Netherlands, Belgium and France (armistice in
-    June). Germany attacked the neutral countries in order to fight France and Britain more effectively; Britain
+    June). Germany took over Alsace-Lorraine. Sweden and Spain stayed neutral. Germany attacked the neutral countries in order to fight France and Britain more effectively; Britain
     held out. In June 1941 Hitler broke the pact and invaded the Soviet Union to conquer “living space” and raw
     materials and to destroy communism. In 1941 and 1942 Yugoslavia, Greece and large parts of the Soviet Union came
     under the rule of Germany or its allies. The allies were Italy, Hungary, Romania and Bulgaria, which also hoped
@@ -114,16 +114,16 @@ blocks:
               }
   - type: section
     id: karte
-    title: { de: Die Karte in drei Etappen, en: The map in three stages }
+    title: { de: Die Karte in drei Ständen, en: The map in three stages }
     blocks:
       - type: text
         text:
           de: |
-            **Polen.** Nach der Besetzung Prags glaubten Großbritannien und Frankreich Hitler nicht mehr. Deshalb versprachen sie Polen Hilfe. Dieses Versprechen hielten sie und erklärten Deutschland zwei Tage nach dem Überfall den Krieg. Polen wehrte sich, wurde aber im Herbst 1939 besiegt. Die Sowjetunion besetzte den Osten des Landes, wie es im Zusatzprotokoll vereinbart war. Das Zentrum Polens stand nun unter deutscher Besatzung. Die Besatzer nannten es „Generalgouvernement“.
+            **Polen.** Nach der Besetzung von Böhmen und Mähren glaubten Großbritannien und Frankreich Hitler nicht mehr. Deshalb versprachen sie Polen Hilfe. Dieses Versprechen hielten sie und erklärten Deutschland zwei Tage nach dem Überfall den Krieg. Polen wehrte sich, wurde aber im Herbst 1939 besiegt. Die Sowjetunion besetzte den Osten des Landes, wie es im Zusatzprotokoll vereinbart war. Das Zentrum Polens stand nun unter deutscher Besatzung. Die Besatzer nannten es „Generalgouvernement“.
 
             **Schnelle Angriffe.** Die Nationalsozialisten nannten ihre Taktik **„Blitzkrieg“**: schnelle Vorstöße mit Panzern und Flugzeugen.
 
-            **Der Westen.** 1940 besetzte die Wehrmacht Dänemark, Norwegen, die Niederlande, Belgien und Frankreich. Dänemark, Norwegen, die Niederlande und Belgien waren neutral, wollten also in keinem Krieg mitkämpfen. Deutschland griff sie trotzdem an, um besser gegen Frankreich und Großbritannien kämpfen zu können. Großbritannien hielt trotzdem stand.
+            **Der Westen.** Im April 1940 besetzte die Wehrmacht Dänemark und Norwegen. Ab Mai eroberte sie die Niederlande, Belgien und große Teile Frankreichs. Im Juni schloss Frankreich einen **Waffenstillstand**, das heißt: Die Kämpfe hörten auf. Elsass-Lothringen, ein Gebiet im Osten Frankreichs, gliederte Deutschland sich ein. Im Süden blieb **Vichy-Frankreich**: dem Namen nach selbstständig, aber von Deutschland abhängig. Dänemark, Norwegen, die Niederlande und Belgien waren neutral, wollten also in keinem Krieg mitkämpfen. Deutschland griff sie trotzdem an, um besser gegen Frankreich und Großbritannien kämpfen zu können. Großbritannien hielt stand. Schweden und Spanien blieben neutral und wurden nicht besetzt.
 
             **Die Sowjetunion.** Im Juni 1941 brach Hitler den Pakt und überfiel die Sowjetunion. Er wollte dort „Lebensraum“ und Rohstoffe erobern und den Kommunismus, die Staatsordnung der Sowjetunion, vernichten. Die Menschen dort kämpften um ihr Land und ihr Leben.
 
@@ -131,13 +131,13 @@ blocks:
 
             **Verbündete.** Zu den Verbündeten gehörten Italien, Ungarn, Rumänien und Bulgarien. Ihre Regierungen erhofften sich vom Bündnis auch neue Gebiete.
 
-            Welche Länder waren wann besetzt oder verbündet? Darauf antwortet die Karte in drei Ständen. Den Osten zeigt sie nur bis zum Kartenrand.
+            Welche Länder waren wann besetzt oder verbündet? Klicke die drei Stände der Karte durch. Violett gestreift ist, was die Sowjetunion besetzte. Den Osten zeigt die Karte nur bis zum Rand.
           en: |
-            **Poland.** After the occupation of Prague, Britain and France no longer believed Hitler. So they promised Poland help. They kept this promise and declared war on Germany two days after the invasion. Poland defended itself but was defeated in autumn 1939. The Soviet Union occupied the east of the country, as agreed in the additional protocol. The centre of Poland was now under German occupation. The occupiers called it the "General Government".
+            **Poland.** After the occupation of Bohemia and Moravia, Britain and France no longer believed Hitler. So they promised Poland help. They kept this promise and declared war on Germany two days after the invasion. Poland defended itself but was defeated in autumn 1939. The Soviet Union occupied the east of the country, as agreed in the additional protocol. The centre of Poland was now under German occupation. The occupiers called it the "General Government".
 
             **Fast attacks.** The Nazis called their tactic **"Blitzkrieg"**: fast advances with tanks and aircraft.
 
-            **The west.** In 1940 the Wehrmacht occupied Denmark, Norway, the Netherlands, Belgium and France. Denmark, Norway, the Netherlands and Belgium were neutral, that is, they did not want to fight in any war. Germany attacked them anyway in order to fight France and Britain more easily. Britain nevertheless held out.
+            **The west.** In April 1940 the Wehrmacht occupied Denmark and Norway. From May it conquered the Netherlands, Belgium and large parts of France. In June France signed an **armistice**, which means: the fighting stopped. Germany took over Alsace-Lorraine, a region in the east of France. In the south **Vichy France** remained: independent in name, but dependent on Germany. Denmark, Norway, the Netherlands and Belgium were neutral, that is, they did not want to fight in any war. Germany attacked them anyway in order to fight France and Britain more easily. Britain held out. Sweden and Spain stayed neutral and were not occupied.
 
             **The Soviet Union.** In June 1941 Hitler broke the pact and invaded the Soviet Union. There he wanted to conquer "living space" and raw materials and to destroy communism, the political system of the Soviet Union. The people there fought for their country and their lives.
 
@@ -145,7 +145,7 @@ blocks:
 
             **Allies.** The allies included Italy, Hungary, Romania and Bulgaria. Their governments also hoped to gain new territory from the alliance.
 
-            Which countries were occupied or allied, and when? The map answers this in three stages. It shows the east only up to the edge of the map.
+            Which countries were occupied or allied, and when? Click through the three stages of the map. Purple stripes mark what the Soviet Union occupied. The map shows the east only up to its edge.
       - type: definition
         term: { de: "„Blitzkrieg“", en: '"Blitzkrieg"' }
         explanation:
@@ -236,7 +236,7 @@ blocks:
             gebiete: { de: "Gebiete:", en: "Areas:" }
             orte: { de: "Orte:", en: "Places:" }
             neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            neuLegende: { de: "neu", en: "new" }
             schmal:
               de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
               en: "The letters are in the map, the names in the list."
