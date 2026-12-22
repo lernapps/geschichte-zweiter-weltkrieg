@@ -6,6 +6,54 @@ description:
   de: "Eine Entscheidung beurteilen: Hätte man Hitler 1938 aufhalten können?"
   en: "Judging a decision: could Hitler have been stopped in 1938?"
 competencies: [weg-in-den-krieg]
+scope:
+  de: |
+    1938 verlangte Hitler das Sudetengebiet von der Tschechoslowakei, weil dort viele deutschsprachige Menschen
+    lebten. In Wahrheit wollte er die ganze Tschechoslowakei zerschlagen und hatte für den 1. Oktober einen Angriff
+    geplant. Am 29. und 30. September 1938 beschlossen in München Hitler, Mussolini, der britische Premierminister
+    Chamberlain und der französische Premierminister Daladier, dass die Tschechoslowakei das Gebiet abgeben muss.
+    Sie selbst war nicht eingeladen. Hitler hatte versichert, es sei seine letzte Gebietsforderung in Europa. Die
+    Politik, einem Angreifer entgegenzukommen, um Krieg zu vermeiden, heißt Appeasement (Beschwichtigung).
+
+    Chamberlain sagte am 30. September „Friede für unsere Zeit“, um die Briten zu beruhigen und das Abkommen zu
+    rechtfertigen. Die Rede ist ein Überrest; ob der Friede sicher war, zeigt sie nicht.
+
+    Sichten: Chamberlain wollte unbedingt einen Krieg wie 1914 mit Millionen Toten verhindern; viele Briten waren
+    gegen einen Krieg, Großbritannien rüstete noch auf, und er hoffte, Hitler werde zufrieden sein. Frankreich war
+    mit der Tschechoslowakei verbündet, gab aber nach, weil viele einen Krieg fürchteten und die Regierung ohne
+    Großbritannien nicht kämpfen wollte. Die Tschechoslowakei hatte eine große Armee, starke Grenzbefestigungen und
+    das Bündnis mit Frankreich; weil niemand helfen wollte, gab sie nach, fühlte sich verraten und musste das
+    Grenzgebiet mit den Befestigungen räumen. Kritiker in Großbritannien sahen eine Niederlage, die Hitler nur
+    stärker machte.
+
+    Belege dafür, dass man Hitler vielleicht hätte stoppen können: die Armee und Befestigungen der Tschechoslowakei,
+    das Bündnis mit Frankreich; im März 1939 besetzte Hitler trotz des Abkommens Böhmen und Mähren. Historiker
+    streiten darüber. Ein Beleg ist eine Tatsache, die ein Urteil stützt, eine Meinung ist keiner. Reihenfolge:
+    „Anschluss“ Österreichs März 1938, Konferenz September 1938, Besetzung des Sudetengebiets Oktober 1938,
+    Besetzung Prags März 1939, Hitler-Stalin-Pakt August 1939.
+  en: |
+    In 1938 Hitler demanded the Sudetenland from Czechoslovakia because many German-speaking people lived there. In
+    truth he wanted to break up the whole of Czechoslovakia and had planned an attack for 1 October. On 29 and 30
+    September 1938, in Munich, Hitler, Mussolini, the British Prime Minister Chamberlain and the French Prime
+    Minister Daladier decided that Czechoslovakia had to give up the region. Czechoslovakia itself was not invited.
+    Hitler had given assurances that it was his last territorial demand in Europe. The policy of giving way to an
+    aggressor in order to avoid war is called appeasement.
+
+    On 30 September Chamberlain spoke of “peace for our time”, to reassure the British and to justify the agreement.
+    The speech is a remnant; it does not show whether peace was secure.
+
+    Views: Chamberlain was determined to prevent a war like that of 1914 with its millions of dead; many Britons
+    were against war, Britain was still rearming, and he hoped Hitler would be satisfied. France was allied with
+    Czechoslovakia but gave way because many feared war and the government did not want to fight without Britain.
+    Czechoslovakia had a large army, strong border fortifications and the alliance with France; because nobody was
+    willing to help, it gave in, felt betrayed and had to leave the border region with its fortifications. Critics
+    in Britain saw a defeat that only made Hitler stronger.
+
+    Evidence that Hitler might have been stopped: Czechoslovakia’s army and fortifications and its alliance with
+    France; in March 1939 Hitler occupied Bohemia and Moravia despite the agreement. Historians disagree about this.
+    Evidence is a fact that supports a judgement, an opinion is not. Order: “Anschluss” of Austria March 1938,
+    conference September 1938, occupation of the Sudetenland October 1938, occupation of Prague March 1939,
+    Hitler-Stalin Pact August 1939.
 blocks:
   - type: section
     id: einstieg
@@ -127,6 +175,13 @@ blocks:
         options:
           - text:
               {
+                de: "Er wollte Hitler warnen, dass Großbritannien beim nächsten Mal kämpft.",
+                en: "He wanted to warn Hitler that Britain would fight next time.",
+              }
+            correct: false
+            info: { de: "Die Sätze enthalten keine Warnung.", en: "The sentences contain no warning." }
+          - text:
+              {
                 de: "Er wollte die Briten beruhigen und das Abkommen rechtfertigen.",
                 en: "He wanted to calm the British and justify the agreement.",
               }
@@ -136,13 +191,6 @@ blocks:
                 de: "Er sprach zur Öffentlichkeit, und viele fürchteten einen Krieg.",
                 en: "He spoke to the public, and many feared a war.",
               }
-          - text:
-              {
-                de: "Er wollte Hitler warnen, dass Großbritannien beim nächsten Mal kämpft.",
-                en: "He wanted to warn Hitler that Britain would fight next time.",
-              }
-            correct: false
-            info: { de: "Die Sätze enthalten keine Warnung.", en: "The sentences contain no warning." }
           - text:
               {
                 de: "Er wollte die Briten darauf vorbereiten, dass bald ein Krieg kommt.",
@@ -210,6 +258,13 @@ blocks:
             info: { de: "Das macht einen Widerstand denkbar.", en: "This makes resistance conceivable." }
           - text:
               {
+                de: "Die Tschechoslowakei war in München am Tisch beteiligt.",
+                en: "Czechoslovakia took part at the table in Munich.",
+              }
+            correct: false
+            info: { de: "Sie war nicht eingeladen.", en: "It was not invited." }
+          - text:
+              {
                 de: "Hitler besetzte im März 1939 trotz des Abkommens Böhmen und Mähren.",
                 en: "In March 1939 Hitler occupied Bohemia and Moravia despite the agreement.",
               }
@@ -227,13 +282,6 @@ blocks:
                 de: "Es rüstete noch auf. Das spricht eher für die Sicht Chamberlains.",
                 en: "It was still arming. That rather supports Chamberlain's view.",
               }
-          - text:
-              {
-                de: "Die Tschechoslowakei war in München am Tisch beteiligt.",
-                en: "Czechoslovakia took part at the table in Munich.",
-              }
-            correct: false
-            info: { de: "Sie war nicht eingeladen.", en: "It was not invited." }
         explanation:
           de: "Ein Beleg ist eine Tatsache, die ein Urteil stützt. Eine Meinung ist kein Beleg."
           en: "Evidence is a fact that supports a judgement. An opinion is not evidence."

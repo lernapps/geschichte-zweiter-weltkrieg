@@ -6,6 +6,51 @@ description:
   de: Warum sich der Krieg 1942 und 1943 gegen Deutschland wendete und was der Bombenkrieg für die Menschen bedeutete.
   en: Why the war turned against Germany in 1942 and 1943 and what the bombing war meant for people.
 competencies: [zweiter-weltkrieg]
+scope:
+  de: |
+    Warum sich der Krieg gegen Deutschland wendete: 1942 war der deutsche Machtbereich am größten, zwei Jahre später
+    stark geschrumpft. Mehrere Gründe wirkten zusammen, Stalingrad allein entschied nicht. Nach Japans Angriff auf
+    Pearl Harbor (Dezember 1941) erklärte Deutschland vier Tage später den USA den Krieg, weil Hitler diesen Krieg
+    ohnehin erwartete; nun stand deren riesige Industrie gegen Deutschland. Im Winter 1942/43 schloss die Rote
+    Armee, die ihr Land verteidigte, eine deutsche Armee in Stalingrad ein (Kessel); sie ergab sich Anfang Februar
+    1943. Deutschland musste an mehreren Fronten zugleich kämpfen: Sowjetunion, Nordafrika, Italien, ab Juni 1944
+    Normandie. Die Alliierten (vor allem Großbritannien, Sowjetunion, USA) bauten zusammen mehr Flugzeuge, Panzer
+    und Schiffe.
+
+    Bombenkrieg: Zuerst hatte die deutsche Luftwaffe Städte wie Warschau, Rotterdam, Coventry und London
+    bombardiert. Britische Flugzeuge bombten seit 1940 deutsche Städte, ab 1942 viel stärker, später mit den
+    Amerikanern, um die Rüstungsindustrie zu treffen und den Mut zum Weiterkämpfen zu nehmen. Auch Wohngebiete
+    wurden getroffen. Juli 1943 Feuersturm in Hamburg, Februar 1945 Angriff auf Dresden (etwa 18 000 bis 25 000
+    Tote, Historikerkommission 2010), insgesamt in Deutschland etwa 350 000 bis 600 000 Tote; alles Schätzungen.
+    Dieses Leid ist wirklich geschehen und wird nicht gegen das Leid anderer aufgerechnet.
+
+    Quellen: Ein Brief eines deutschen Soldaten aus Stalingrad nach Weihnachten 1942 an seine Familie berichtet vom
+    traurigsten Weihnachten und der Hoffnung auf Heimkehr. Er ist mit Vorbehalt zu lesen: beschlagnahmt, von
+    Herausgebern ausgewählt und bearbeitet, Echtheit umstritten. Mathilde Wolff-Mönckeberg aus Hamburg beschrieb
+    1943 in einem nie abgeschickten Brief an ihre Kinder die Todesangst bei einem Angriff; „Terrorangriff“ ist ihr
+    Wort. Ein persönliches Zeugnis zeigt ein Erleben, nicht wie viele betroffen waren.
+  en: |
+    Why the war turned against Germany: in 1942 the area under German control was at its largest; two years later it
+    had shrunk considerably. Several reasons worked together; Stalingrad alone did not decide the war. After Japan’s
+    attack on Pearl Harbor (December 1941), Germany declared war on the USA four days later, because Hitler expected
+    that war anyway; now their huge industry stood against Germany. In the winter of 1942/43 the Red Army, defending
+    its own country, encircled a German army in Stalingrad (a “cauldron” or pocket); it surrendered in early
+    February 1943. Germany had to fight on several fronts at once: the Soviet Union, North Africa, Italy and, from
+    June 1944, Normandy. The Allies (above all Britain, the Soviet Union and the USA) together built more aircraft,
+    tanks and ships.
+
+    Bombing war: the German air force had first bombed cities such as Warsaw, Rotterdam, Coventry and London.
+    British aircraft bombed German cities from 1940, much more heavily from 1942, later together with the Americans,
+    in order to hit the arms industry and break the will to fight on. Residential areas were hit too. In July 1943 a
+    firestorm struck Hamburg, in February 1945 Dresden was attacked (about 18,000 to 25,000 dead, historians’
+    commission 2010); in Germany as a whole about 350,000 to 600,000 people died; all these are estimates. This
+    suffering really happened and is not offset against the suffering of others.
+
+    Sources: a letter from a German soldier in Stalingrad to his family after Christmas 1942 tells of the saddest
+    Christmas and the hope of getting home. It must be read with caution: it was confiscated, then selected and
+    edited by publishers, and its authenticity is disputed. Mathilde Wolff-Mönckeberg of Hamburg described the fear
+    of death during a raid in a 1943 letter to her children that was never sent; “terror attack” is her word. A
+    personal testimony shows one experience, not how many were affected.
 blocks:
   - type: section
     id: einstieg
@@ -69,17 +114,6 @@ blocks:
               }
           - text:
               {
-                de: "Deutschland musste an mehreren Fronten zugleich kämpfen.",
-                en: "Germany had to fight on several fronts at once.",
-              }
-            correct: true
-            info:
-              {
-                de: "Deutschland musste Truppen und Material verteilen.",
-                en: "Germany had to spread its troops and material.",
-              }
-          - text:
-              {
                 de: "Japan griff die Sowjetunion an und band so die Rote Armee.",
                 en: "Japan attacked the Soviet Union and so tied up the Red Army.",
               }
@@ -88,6 +122,17 @@ blocks:
               {
                 de: "Japan griff die USA an, nicht die Sowjetunion.",
                 en: "Japan attacked the USA, not the Soviet Union.",
+              }
+          - text:
+              {
+                de: "Deutschland musste an mehreren Fronten zugleich kämpfen.",
+                en: "Germany had to fight on several fronts at once.",
+              }
+            correct: true
+            info:
+              {
+                de: "Deutschland musste Truppen und Material verteilen.",
+                en: "Germany had to spread its troops and material.",
               }
           - text:
               { de: "Eine deutsche Armee ergab sich in Stalingrad.", en: "A German army surrendered at Stalingrad." }
@@ -254,13 +299,6 @@ blocks:
         options:
           - text:
               {
-                de: "Herausgeber haben die Briefe ausgewählt und bearbeitet, die Echtheit ist umstritten.",
-                en: "Editors selected and edited the letters, and their authenticity is disputed.",
-              }
-            correct: true
-            info: { de: "Das steht in der letzten Zeile des Kärtchens.", en: "This is in the last line of the card." }
-          - text:
-              {
                 de: "Der Soldat schrieb den Brief erst viele Jahre nach dem Krieg aus der Erinnerung.",
                 en: "The soldier wrote the letter from memory many years after the war.",
               }
@@ -273,6 +311,13 @@ blocks:
               }
             correct: false
             info: { de: "Er schrieb an seine Familie.", en: "He wrote to his family." }
+          - text:
+              {
+                de: "Herausgeber haben die Briefe ausgewählt und bearbeitet, die Echtheit ist umstritten.",
+                en: "Editors selected and edited the letters, and their authenticity is disputed.",
+              }
+            correct: true
+            info: { de: "Das steht in der letzten Zeile des Kärtchens.", en: "This is in the last line of the card." }
         explanation:
           de: "Quellenkritik fragt, wer schrieb, für wen und auf welchem Weg der Text zu uns kam."
           en: "Source criticism asks who wrote, for whom, and how the text reached us."
@@ -282,13 +327,6 @@ blocks:
           de: "Was weiß man über den Brief aus Hamburg?"
           en: "What do we know about the letter from Hamburg?"
         options:
-          - text:
-              {
-                de: "Die Schreiberin richtete ihn an ihre Kinder, er wurde aber nie abgeschickt.",
-                en: "The writer addressed it to her children, but it was never sent.",
-              }
-            correct: true
-            info: { de: "So steht es auf dem Kärtchen.", en: "This is what the card says." }
           - text:
               {
                 de: "Die Schreiberin verfasste ihn Jahre nach dem Krieg für ein Geschichtsbuch.",
@@ -303,6 +341,13 @@ blocks:
               }
             correct: false
             info: { de: "Er war für ihre Kinder bestimmt.", en: "It was meant for her children." }
+          - text:
+              {
+                de: "Die Schreiberin richtete ihn an ihre Kinder, er wurde aber nie abgeschickt.",
+                en: "The writer addressed it to her children, but it was never sent.",
+              }
+            correct: true
+            info: { de: "So steht es auf dem Kärtchen.", en: "This is what the card says." }
         explanation:
           de: "Ein persönliches Zeugnis zeigt, was ein Mensch erlebte. Wie viele betroffen waren, zeigt es nicht."
           en: "A personal testimony shows what one person experienced. It does not show how many were affected."

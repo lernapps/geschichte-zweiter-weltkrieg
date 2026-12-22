@@ -6,6 +6,65 @@ description:
   de: Warum Millionen Menschen am Ende des Krieges und danach ihre Heimat verlassen mussten.
   en: Why millions of people had to leave their homes at the end of the war and afterwards.
 competencies: [flucht-und-vertreibung]
+scope:
+  de: |
+    Warum Millionen Menschen ihre Heimat verloren. Flucht: Menschen gehen aus Angst, meist bevor jemand sie zwingt.
+    Vertreibung: Ein Staat oder eine Gruppe zwingt sie zu gehen. Oft folgte beides nacheinander.
+
+    Flucht: Im Winter 1944/45 rückte die Rote Armee vor. Die Menschen fürchteten Rache, denn viele wussten von der
+    Gewalt der deutschen Besatzung im Osten. Viele sowjetische Soldaten übten Gewalt aus, auch an Zivilisten; manche
+    wollten sich rächen. Das erklärt die Gewalt, entschuldigt sie aber nicht. Die NS-Führung ließ Orte erst spät
+    räumen, weil sie die Niederlage nicht zugeben wollte, so zogen die Menschen bei strenger Kälte in Trecks los;
+    Tausende starben. Sie flohen aus Ostpreußen über die Ostsee und über Land, aus Schlesien nach Westen. Ein später
+    (1951) aufgeschriebener Bericht aus Lyck für eine staatliche Dokumentation, also eine Tradition, schildert den
+    Abschied vom Vater, der zum „Volkssturm“ (letztes Aufgebot fast ohne Ausbildung) musste, und den Weg über das
+    brechende Eis des Frischen Haffs.
+
+    Vertreibung: Sie begann teils vor Ende der Kämpfe und teils „wild“, ohne Beschluss. Polen und Tschechen hatten
+    unter der deutschen Besatzung gelitten, viele wollten nicht mehr mit Deutschen zusammenleben; auch das
+    entschuldigt keine Gewalt. Die Gebiete östlich von Oder und Neiße verwalteten nun Polen und die Sowjetunion,
+    Geflohene durften nicht zurück. In Potsdam (Juli 1945) verständigten sich die Alliierten, dass die Deutschen
+    Polen und die Tschechoslowakei verlassen mussten („Überführung“), um neuen Streit zwischen den Völkern zu
+    verhindern. Auch viele Polen mussten aus dem Osten, den die Sowjetunion behielt, nach Westen ziehen.
+
+    Etwa 12 bis 14 Millionen Deutsche verloren ihre Heimat, etwa 0,5 bis 2 Millionen starben (Schätzungen). Ursache
+    war der Krieg, den Deutschland begonnen hatte; das Leid war trotzdem Unrecht und hebt nicht auf, was Deutsche
+    anderen angetan haben. Anders gekommen wäre es vor allem, wenn Deutschland den Krieg nicht begonnen und im Osten
+    keinen Vernichtungskrieg geführt hätte; bei früherem Aufgeben und rechtzeitiger Räumung wären wahrscheinlich
+    weniger gestorben; auch hätten die Alliierten anders entscheiden und der Vertreibung nicht zustimmen können.
+
+    Heute: Das Grundgesetz von 1949 soll verhindern, dass ein Staat noch einmal so mit Menschen umgeht. Artikel 1
+    schützt die Würde jedes Menschen, Artikel 3 verbietet Benachteiligung wegen Herkunft, Glauben oder Anschauungen.
+    Orte wie das Museum Berlin-Karlshorst erinnern an das Kriegsende.
+  en: |
+    Why millions of people lost their homes. Flight: people leave out of fear, usually before anyone forces them.
+    Expulsion: a state or a group forces them to leave. Often the two followed one another.
+
+    Flight: in the winter of 1944/45 the Red Army advanced. People feared revenge, since many knew of the violence
+    of the German occupation in the East. Many Soviet soldiers committed violence, also against civilians; some
+    wanted revenge. This explains the violence but does not excuse it. The Nazi leadership had places evacuated only
+    late because it did not want to admit defeat, so people set out in treks in bitter cold; thousands died. They
+    fled from East Prussia across the Baltic Sea and overland, and from Silesia westwards. An account from Lyck
+    written down later (1951) for a state documentation, and therefore a tradition, describes parting from the
+    father, who had to join the “Volkssturm” (a last levy with hardly any training), and the way across the breaking
+    ice of the Vistula Lagoon.
+
+    Expulsion: it began partly before the fighting ended and partly as “wild” expulsions without any formal
+    decision. Poles and Czechs had suffered under German occupation, many no longer wanted to live with Germans;
+    that too excuses no violence. Poland and the Soviet Union now administered the areas east of the Oder and
+    Neisse, and those who had fled were not allowed back. At Potsdam (July 1945) the Allies agreed that the Germans
+    had to leave Poland and Czechoslovakia (a “transfer”), in order to prevent new conflict between the peoples.
+    Many Poles too had to move west from the east, which the Soviet Union kept.
+
+    About 12 to 14 million Germans lost their homes and about 0.5 to 2 million died (estimates). The cause was the
+    war that Germany had started; the suffering was nevertheless a wrong, and it does not cancel out what Germans
+    had done to others. Things would above all have been different if Germany had not started the war or waged a war
+    of extermination in the East; with an earlier surrender and timely evacuation probably fewer would have died;
+    the Allies could also have decided differently and not agreed to the expulsion.
+
+    Today: the Basic Law of 1949 is meant to prevent a state from ever treating people like this again. Article 1
+    protects the dignity of every human being, Article 3 forbids disadvantage because of origin, faith or views.
+    Places such as the Berlin-Karlshorst Museum commemorate the end of the war.
 blocks:
   - type: section
     id: einstieg
@@ -160,17 +219,6 @@ blocks:
         options:
           - text:
               {
-                de: "Er wurde sechs Jahre später für eine Dokumentation aufgeschrieben.",
-                en: "It was written down six years later for a documentation.",
-              }
-            correct: true
-            info:
-              {
-                de: "Er wurde absichtlich für die Nachwelt festgehalten.",
-                en: "It was deliberately recorded for posterity.",
-              }
-          - text:
-              {
                 de: "Er entstand schon während der Flucht als Eintrag in ein Tagebuch.",
                 en: "It was written during the flight itself as a diary entry.",
               }
@@ -184,6 +232,17 @@ blocks:
             correct: false
             info:
               { de: "Die Person hat die Flucht selbst erlebt.", en: "The person experienced the flight themselves." }
+          - text:
+              {
+                de: "Er wurde sechs Jahre später für eine Dokumentation aufgeschrieben.",
+                en: "It was written down six years later for a documentation.",
+              }
+            correct: true
+            info:
+              {
+                de: "Er wurde absichtlich für die Nachwelt festgehalten.",
+                en: "It was deliberately recorded for posterity.",
+              }
         explanation:
           de: "Ein Bericht zeigt ein Erleben. Zwischen Erlebnis und Aufschreiben können Jahre liegen."
           en: "A report shows an experience. Years can lie between the experience and the writing down."
@@ -248,17 +307,6 @@ blocks:
         options:
           - text:
               {
-                de: "Die Rote Armee rückte vor, und die Menschen fürchteten Rache.",
-                en: "The Red Army was advancing and people feared revenge.",
-              }
-            correct: true
-            info:
-              {
-                de: "Viele wussten von der Gewalt der deutschen Besatzung im Osten.",
-                en: "Many knew of the violence of the German occupation in the east.",
-              }
-          - text:
-              {
                 de: "Die Alliierten hatten in Potsdam schon beschlossen, dass alle gehen mussten.",
                 en: "The Allies had already decided at Potsdam that everyone had to go.",
               }
@@ -267,6 +315,17 @@ blocks:
               {
                 de: "Die Konferenz von Potsdam war erst im Sommer 1945.",
                 en: "The Potsdam conference was only in summer 1945.",
+              }
+          - text:
+              {
+                de: "Die Rote Armee rückte vor, und die Menschen fürchteten Rache.",
+                en: "The Red Army was advancing and people feared revenge.",
+              }
+            correct: true
+            info:
+              {
+                de: "Viele wussten von der Gewalt der deutschen Besatzung im Osten.",
+                en: "Many knew of the violence of the German occupation in the east.",
               }
           - text:
               {
@@ -334,13 +393,6 @@ blocks:
         options:
           - text:
               {
-                de: "Ihre Ursache war der Krieg, den Deutschland begonnen hatte. Das Leid war trotzdem Unrecht.",
-                en: "Their cause was the war that Germany had begun. The suffering was nevertheless injustice.",
-              }
-            correct: true
-            info: { de: "Beides gilt zugleich.", en: "Both hold at the same time." }
-          - text:
-              {
                 de: "Ihre Ursache war der Krieg, den Deutschland begonnen hatte. Deshalb geschah den Menschen kein Unrecht.",
                 en: "Their cause was the war that Germany had begun. So no injustice was done to these people.",
               }
@@ -357,6 +409,13 @@ blocks:
               }
             correct: false
             info: { de: "Die Flucht begann schon vor Potsdam.", en: "The flight began before Potsdam." }
+          - text:
+              {
+                de: "Ihre Ursache war der Krieg, den Deutschland begonnen hatte. Das Leid war trotzdem Unrecht.",
+                en: "Their cause was the war that Germany had begun. The suffering was nevertheless injustice.",
+              }
+            correct: true
+            info: { de: "Beides gilt zugleich.", en: "Both hold at the same time." }
         explanation:
           de: "Erklären heißt nicht entschuldigen, und das Leid der einen hebt das der anderen nicht auf."
           en: "Explaining does not mean excusing, and the suffering of one side does not cancel that of the other."

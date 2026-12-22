@@ -6,6 +6,57 @@ description:
   de: Warum der Krieg gegen die Sowjetunion kein Krieg wie jeder andere war und was er für die Menschen bedeutete, die nicht kämpften.
   en: Why the war against the Soviet Union was not a war like any other and what it meant for people who did not fight.
 competencies: [vernichtungskrieg]
+scope:
+  de: |
+    Warum der Krieg gegen die Sowjetunion ein Vernichtungskrieg war: Er sollte nicht nur die gegnerische Armee
+    besiegen, sondern auch große Teile der Bevölkerung töten, vertreiben oder verhungern lassen, und brach damit das
+    Kriegsrecht, das Zivilisten und Gefangene schützt. Deutschland griff am 22. Juni 1941 ohne Kriegserklärung an,
+    trotz des Pakts von 1939; die Menschen dort verteidigten Land und Leben. Die Nationalsozialisten wollten
+    „Lebensraum“ für deutsche Siedler, hielten die Menschen dort für „minderwertig“ und wollten den Kommunismus
+    vernichten.
+
+    Die Gewalt gegen Zivilisten begann schon im Herbst 1939 im besetzten Polen: In Gebieten, die „deutsch“ werden
+    sollten, auch in Gdynia, mussten polnische Familien ihre Wohnungen für Deutsche räumen. Frau J. K. berichtet,
+    wie Gendarmen sie am 17. Oktober 1939 mit ihren Kindern aus der Wohnung holten und in verriegelte Güterwagen
+    brachten. Ihre Aussage sammelte die polnische Exilregierung, um Hilfe für Polen zu gewinnen (gedruckt 1942,
+    Tradition, nicht unabhängig geprüft).
+
+    Planung: Der Erlass der Wehrmachtführung vom 13. Mai 1941, ein Überrest aus der Zeit vor dem Überfall,
+    verlangte, Angriffe von Zivilisten bis zur Vernichtung niederzukämpfen. Verdächtige kamen nicht vor ein
+    Militärgericht, ein Offizier entschied über Erschießung; deutsche Soldaten mussten nach Gewalt gegen Zivilisten
+    nicht vor Gericht. Gefangene Kommissare (politische Aufseher der Roten Armee) sollten erschossen werden. Die
+    Truppen sollten sich aus dem Land ernähren; die Planer wussten, dass Millionen verhungern würden, und planten
+    das ein.
+
+    Folgen: Millionen Zivilisten und Kriegsgefangene in der Sowjetunion und in Polen wurden verhungern gelassen,
+    erschossen oder durch Zwangsarbeit getötet. Von etwa 5,7 Millionen sowjetischen Kriegsgefangenen starben etwa
+    3,3 Millionen, meist in den Lagern durch Hunger, Kälte, Krankheit, vor allem im Winter 1941/42. Die Sowjetunion
+    verlor 24 bis 27 Millionen Menschen, mehr als die Hälfte Zivilisten (Schätzungen). Täter waren nicht nur die SS,
+    sondern auch die Wehrmacht.
+  en: |
+    Why the war against the Soviet Union was a war of extermination: it was meant not only to defeat the enemy’s
+    army but also to kill, expel or starve large parts of the population, and so broke the laws of war that protect
+    civilians and prisoners. Germany attacked on 22 June 1941 without a declaration of war, despite the pact of
+    1939; the people there defended their country and their lives. The Nazis wanted “living space” for German
+    settlers, regarded the people there as “inferior” and wanted to destroy communism.
+
+    Violence against civilians began as early as autumn 1939 in occupied Poland: in areas that were to become
+    “German”, including Gdynia, Polish families had to leave their homes for Germans. Mrs J. K. reports how
+    gendarmes took her and her children from their flat on 17 October 1939 and put them into bolted goods wagons.
+    Her statement was collected by the Polish government in exile to win help for Poland (printed 1942, a tradition,
+    not independently checked).
+
+    Planning: the decree of the Wehrmacht leadership of 13 May 1941, a remnant from before the invasion, ordered
+    that attacks by civilians be fought down to the point of annihilation. Suspects did not come before a military
+    court, an officer decided whether they were shot; German soldiers did not have to be prosecuted for violence
+    against civilians. Captured commissars (political overseers of the Red Army) were to be shot. The troops were to
+    live off the land; the planners knew that millions would starve and factored this in.
+
+    Consequences: millions of civilians and prisoners of war in the Soviet Union and in Poland were starved, shot or
+    killed by forced labour. Of about 5.7 million Soviet prisoners of war about 3.3 million died, mostly in the
+    camps from hunger, cold and disease, above all in the winter of 1941/42. The Soviet Union lost 24 to 27 million
+    people, more than half of them civilians (estimates). The perpetrators were not only the SS but also the
+    Wehrmacht.
 blocks:
   - type: section
     id: einstieg
@@ -146,17 +197,6 @@ blocks:
         options:
           - text:
               {
-                de: "Die polnische Regierung sammelte sie im Ausland, um Hilfe für Polen zu gewinnen.",
-                en: "The Polish government collected it abroad to win help for Poland.",
-              }
-            correct: true
-            info:
-              {
-                de: "Darum sollte man sie ernst nehmen und mit anderen Quellen vergleichen.",
-                en: "So one should take it seriously and compare it with other sources.",
-              }
-          - text:
-              {
                 de: "Ein deutsches Gericht nahm sie auf, um die beiden Gendarmen zu bestrafen.",
                 en: "A German court recorded it in order to punish the two gendarmes.",
               }
@@ -165,6 +205,17 @@ blocks:
               {
                 de: "Sie erschien in einem Buch für Leser im Ausland.",
                 en: "It appeared in a book for readers abroad.",
+              }
+          - text:
+              {
+                de: "Die polnische Regierung sammelte sie im Ausland, um Hilfe für Polen zu gewinnen.",
+                en: "The Polish government collected it abroad to win help for Poland.",
+              }
+            correct: true
+            info:
+              {
+                de: "Darum sollte man sie ernst nehmen und mit anderen Quellen vergleichen.",
+                en: "So one should take it seriously and compare it with other sources.",
               }
           - text:
               {
@@ -284,13 +335,6 @@ blocks:
         options:
           - text:
               {
-                de: "Der Erlass stammt vom Mai 1941, also aus der Zeit vor dem Überfall.",
-                en: "The decree dates from May 1941, that is, from before the invasion.",
-              }
-            correct: true
-            info: { de: "Der Überfall begann erst im Juni.", en: "The invasion began only in June." }
-          - text:
-              {
                 de: "Der Erlass berichtet, was Soldaten in den ersten Kriegswochen getan hatten.",
                 en: "The decree reports what soldiers had done in the first weeks of the war.",
               }
@@ -311,6 +355,13 @@ blocks:
                 de: "Er ist ein Befehl der Wehrmachtführung von 1941.",
                 en: "It is an order of the Wehrmacht leadership from 1941.",
               }
+          - text:
+              {
+                de: "Der Erlass stammt vom Mai 1941, also aus der Zeit vor dem Überfall.",
+                en: "The decree dates from May 1941, that is, from before the invasion.",
+              }
+            correct: true
+            info: { de: "Der Überfall begann erst im Juni.", en: "The invasion began only in June." }
         explanation:
           de: "Ein Befehl vor dem Überfall zeigt Absicht und Planung."
           en: "An order before the invasion shows intent and planning."
@@ -320,6 +371,17 @@ blocks:
           de: "Welche Aussagen über die Befehle und Pläne für den Krieg im Osten stimmen?"
           en: "Which statements about the orders and plans for the war in the east are correct?"
         options:
+          - text:
+              {
+                de: "Die meisten gestorbenen sowjetischen Kriegsgefangenen fielen im Kampf.",
+                en: "Most of the Soviet prisoners of war who died were killed in battle.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die meisten starben in den Lagern durch Hunger, Kälte und Krankheit.",
+                en: "Most died in the camps from hunger, cold and disease.",
+              }
           - text:
               {
                 de: "Soldaten mussten nach Gewalt gegen Zivilisten nicht vor Gericht.",
@@ -344,17 +406,6 @@ blocks:
               {
                 de: "Die Truppe sollte sich aus dem besetzten Land ernähren.",
                 en: "The troops were to feed themselves from the occupied land.",
-              }
-          - text:
-              {
-                de: "Die meisten gestorbenen sowjetischen Kriegsgefangenen fielen im Kampf.",
-                en: "Most of the Soviet prisoners of war who died were killed in battle.",
-              }
-            correct: false
-            info:
-              {
-                de: "Die meisten starben in den Lagern durch Hunger, Kälte und Krankheit.",
-                en: "Most died in the camps from hunger, cold and disease.",
               }
         explanation:
           de: "Zusammen zeigen die Befehle und Pläne, dass Zivilisten und Gefangene nicht geschont werden sollten."

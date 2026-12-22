@@ -4,6 +4,25 @@ description:
   de: Was du über die NS-Ideologie und die Pariser Friedensverträge schon wissen solltest.
   en: What you should already know about Nazi ideology and the Paris peace treaties.
 recap: [geschichte/ns-ideologie, geschichte/neuordnung-europas-1919]
+scope:
+  de: |
+    Diese Seite wiederholt Vorwissen. Die NS-Ideologie mit „Rassenlehre“, „Führerprinzip“ und „Volksgemeinschaft“
+    teilte Menschen in „Wertvolle“ und „Minderwertige“ ein. Diese Wörter der Nationalsozialisten beschreiben keine
+    Tatsachen. Zur Ideologie gehörte der Wunsch nach „Lebensraum im Osten“: Deutsche sollten dort Land erobern und
+    besiedeln, auf Kosten der Menschen, die dort lebten.
+
+    Die Pariser Friedensverträge ordneten Europa neu. Der Versailler Vertrag von 1919 begrenzte das deutsche Heer,
+    verbot Soldaten im Rheinland und verbot den Zusammenschluss Deutschlands mit Österreich. Viele Deutsche hielten
+    ihn für ungerecht. Der Völkerbund, ein Zusammenschluss vieler Staaten, sollte den Frieden sichern.
+  en: |
+    This page revisits prior knowledge. Nazi ideology, with its “racial theory”, “leader principle” and “people’s
+    community”, divided people into the “valuable” and the “inferior”. These Nazi words do not describe facts. The
+    ideology included the wish for “living space in the East”: Germans were to conquer and settle land there at the
+    expense of the people who lived there.
+
+    The Paris peace treaties reorganised Europe. The Treaty of Versailles of 1919 limited the German army, banned
+    soldiers in the Rhineland and forbade Germany and Austria to unite. Many Germans thought the treaty unjust. The
+    League of Nations, an association of many states, was meant to secure peace.
 blocks:
   - type: text
     text:

@@ -6,6 +6,50 @@ description:
   de: "Ein Datum aus drei Sichten lesen und ein begründetes Urteil fällen."
   en: "Reading one date from three views and forming a reasoned judgement."
 competencies: [kriegsende-1945]
+scope:
+  de: |
+    Leitfrage: War der 8. Mai 1945 eine Niederlage oder eine Befreiung? Die Antwort hängt davon ab, wen man fragt,
+    weil die Menschen Verschiedenes erlebt hatten; keine Sicht macht die anderen ungültig.
+
+    Verfolgte: Die Nationalsozialisten hatten Jüdinnen und Juden, Sinti und Roma, politische Gegner und viele andere
+    verfolgt und ermordet; für die Überlebenden war der Tag die Befreiung, die Verfolgung endete. Polen: Die
+    deutsche Besatzung mit Millionen Ermordeten endete, aber das Land wurde nicht wirklich frei, denn die
+    Sowjetunion behielt die Ostgebiete und ließ abhängige Kommunisten regieren. Sowjetunion: Sieg, gefeiert am 9.
+    Mai (Zeitverschiebung), für den Millionen ihr Leben verloren hatten. Deutsche 1945: viele erlebten eine
+    Niederlage mit Hunger, Angst und Verlust, manche hatten an Hitler geglaubt, andere waren erleichtert, weil die
+    Kämpfe endeten.
+
+    Bundespräsident Richard von Weizsäcker nannte den Tag 1985 vor dem Bundestag einen Tag der Befreiung vom
+    menschenverachtenden System der nationalsozialistischen Gewaltherrschaft und sagte, man dürfe ihn nicht vom 30.
+    Januar 1933 trennen (Hitler wird Reichskanzler), denn die Not begann mit der Diktatur, zwölf volle Jahre vor der
+    Kapitulation. Die Rede ist eine Tradition: eine spätere Deutung, die eine gemeinsame Sicht anbieten und nach den
+    Wegen in die Diktatur fragen will, kein Zeugnis dafür, was Menschen 1945 empfanden.
+
+    Ein begründetes Urteil lässt Verschiedenes nebeneinander stehen und gewichtet mit passenden Belegen, etwa: für
+    viele Deutsche eine Niederlage, die zugleich von der Diktatur befreite, für Verfolgte vor allem eine Befreiung.
+    Belege für Befreiung: Verfolgte mussten die Nationalsozialisten nicht mehr fürchten, die Besatzung Polens
+    endete.
+  en: |
+    Guiding question: was 8 May 1945 a defeat or a liberation? The answer depends on whom you ask, because people
+    had experienced different things; no view makes the others invalid.
+
+    The persecuted: the Nazis had persecuted and murdered Jews, Sinti and Roma, political opponents and many others;
+    for the survivors the day was liberation, the persecution ended. Poland: the German occupation, under which
+    millions were murdered, ended, but the country did not become truly free, as the Soviet Union kept the eastern
+    territories and had dependent communists govern. Soviet Union: victory, celebrated on 9 May (time difference),
+    for which millions had lost their lives. Germans in 1945: many experienced a defeat with hunger, fear and loss,
+    some had believed in Hitler, others were relieved that the fighting was over.
+
+    In 1985 Federal President Richard von Weizsäcker told the Bundestag that it was a day of liberation from the
+    inhuman system of National Socialist tyranny and that it must not be separated from 30 January 1933 (Hitler
+    became Chancellor), because the hardship began with the dictatorship, twelve full years before the surrender.
+    The speech is a tradition: a later interpretation that offers a shared view and asks how the road led into
+    dictatorship, not evidence of what people felt in 1945.
+
+    A well-founded judgement lets different views stand side by side and weighs them with fitting evidence, for
+    instance: for many Germans a defeat that also freed them from dictatorship, for the persecuted above all a
+    liberation. Evidence for liberation: the persecuted no longer had to fear the Nazis, and the occupation of
+    Poland ended.
 blocks:
   - type: section
     id: einstieg
@@ -179,17 +223,6 @@ blocks:
             info: { de: "So steht es auf dem Kärtchen.", en: "This is what the card says." }
           - text:
               {
-                de: "Er wollte zeigen, dass die Deutschen den Tag schon 1945 als Befreiung gefeiert hatten.",
-                en: "He wanted to show that the Germans had already celebrated the day as liberation in 1945.",
-              }
-            correct: false
-            info:
-              {
-                de: "Viele Deutsche erlebten den Tag 1945 als Niederlage.",
-                en: "Many Germans experienced the day as a defeat in 1945.",
-              }
-          - text:
-              {
                 de: "Er wollte daran erinnern, dass die Not der Deutschen erst mit der Kapitulation begann.",
                 en: "He wanted to recall that the hardship of the Germans began only with the surrender.",
               }
@@ -198,6 +231,17 @@ blocks:
               {
                 de: "Er sagt das Gegenteil: Man darf 1945 nicht von 1933 trennen.",
                 en: "He says the opposite: one must not separate 1945 from 1933.",
+              }
+          - text:
+              {
+                de: "Er wollte zeigen, dass die Deutschen den Tag schon 1945 als Befreiung gefeiert hatten.",
+                en: "He wanted to show that the Germans had already celebrated the day as liberation in 1945.",
+              }
+            correct: false
+            info:
+              {
+                de: "Viele Deutsche erlebten den Tag 1945 als Niederlage.",
+                en: "Many Germans experienced the day as a defeat in 1945.",
               }
         explanation:
           de: "Die Rede ist eine Deutung im Rückblick. Sie zeigt nicht, was die Menschen 1945 empfanden."
@@ -215,12 +259,16 @@ blocks:
               }
             correct: true
             info: { de: "Ihre Verfolgung endete.", en: "Their persecution ended." }
-          - text: { de: "In Polen endete die deutsche Besatzung.", en: "In Poland the German occupation ended." }
-            correct: true
+          - text:
+              {
+                de: "Die Kapitulation wurde in Berlin-Karlshorst unterschrieben.",
+                en: "The surrender was signed in Berlin-Karlshorst.",
+              }
+            correct: false
             info:
               {
-                de: "Das Morden und der Terror der Besatzer endeten.",
-                en: "The killing and terror of the occupiers ended.",
+                de: "Das ist eine Tatsache, sagt aber nichts über eine Befreiung.",
+                en: "That is a fact but says nothing about liberation.",
               }
           - text:
               {
@@ -233,16 +281,12 @@ blocks:
                 de: "Das spricht gerade dagegen, dass Polen ganz frei wurde.",
                 en: "That speaks against Poland becoming fully free.",
               }
-          - text:
-              {
-                de: "Die Kapitulation wurde in Berlin-Karlshorst unterschrieben.",
-                en: "The surrender was signed in Berlin-Karlshorst.",
-              }
-            correct: false
+          - text: { de: "In Polen endete die deutsche Besatzung.", en: "In Poland the German occupation ended." }
+            correct: true
             info:
               {
-                de: "Das ist eine Tatsache, sagt aber nichts über eine Befreiung.",
-                en: "That is a fact but says nothing about liberation.",
+                de: "Das Morden und der Terror der Besatzer endeten.",
+                en: "The killing and terror of the occupiers ended.",
               }
         explanation:
           de: "Ein Beleg muss zu dem Urteil passen, das er stützen soll."
@@ -253,6 +297,17 @@ blocks:
           de: "Welche Antwort auf die Leitfrage ist am besten begründet?"
           en: "Which answer to the key question is best supported?"
         options:
+          - text:
+              {
+                de: "Für Polen eine vollständige Befreiung, für die Sowjetunion vor allem der Beginn neuer Unfreiheit.",
+                en: "For Poland a complete liberation, for the Soviet Union above all the start of new unfreedom.",
+              }
+            correct: false
+            info:
+              {
+                de: "Es war umgekehrt: Polen geriet in neue Abhängigkeit, die Sowjetunion feierte den Sieg.",
+                en: "It was the other way round: Poland fell into new dependence, the Soviet Union celebrated victory.",
+              }
           - text:
               {
                 de: "Für viele Deutsche eine Niederlage, die zugleich von der Diktatur befreite. Für Verfolgte vor allem eine Befreiung.",
@@ -274,17 +329,6 @@ blocks:
               {
                 de: "Die Rede ist eine Deutung von 1985, kein Beleg für das Empfinden 1945.",
                 en: "The speech is an interpretation of 1985, not evidence of what people felt in 1945.",
-              }
-          - text:
-              {
-                de: "Für Polen eine vollständige Befreiung, für die Sowjetunion vor allem der Beginn neuer Unfreiheit.",
-                en: "For Poland a complete liberation, for the Soviet Union above all the start of new unfreedom.",
-              }
-            correct: false
-            info:
-              {
-                de: "Es war umgekehrt: Polen geriet in neue Abhängigkeit, die Sowjetunion feierte den Sieg.",
-                en: "It was the other way round: Poland fell into new dependence, the Soviet Union celebrated victory.",
               }
         explanation:
           de: "Ein gutes Urteil lässt Verschiedenes nebeneinander stehen und begründet seine Gewichtung."

@@ -6,6 +6,44 @@ description:
   de: Wie der Krieg in Europa mit der bedingungslosen Kapitulation endete und was von Europa übrig war.
   en: How the war in Europe ended with unconditional surrender and what was left of Europe.
 competencies: [kriegsende-1945]
+scope:
+  de: |
+    Wie der Krieg in Europa endete. Ab 1943 wurde der deutsche Machtbereich kleiner, weil die Alliierten vorrückten:
+    die Rote Armee von Osten, um ihr Land zu befreien und Deutschland zu besiegen; im Juni 1944 landeten vor allem
+    Amerikaner und Briten in Frankreich (Normandie). Im Herbst 1944 erreichte die Rote Armee Ostpreußen. Obwohl der
+    Krieg verloren war, gab die NS-Führung nicht auf; Kampfunwillige konnten zum Tod verurteilt werden. Soldaten
+    kämpften weiter, weil manche hinter Hitler standen, andere aus Angst gehorchten oder Rache für deutsche
+    Verbrechen fürchteten.
+
+    Am 30. April 1945 nahm sich Hitler in Berlin das Leben, um den Siegern nicht in die Hände zu fallen. Die
+    Wehrmacht unterschrieb am 7. Mai in Reims und am 8. Mai in Berlin-Karlshorst die bedingungslose Kapitulation:
+    Sie ergab sich, ohne Bedingungen stellen zu können, die Sieger bestimmen alles Weitere. Die Alliierten wollten
+    nicht mit dem NS-Staat verhandeln, sondern seine Herrschaft ganz beenden. Am 5. Juni 1945 übernahmen sie
+    förmlich die Regierung und teilten Deutschland in Besatzungszonen. Im Mai 1945 war keines der eroberten Länder
+    mehr unter deutscher Herrschaft, Deutschland war besetzt, die Gebiete östlich von Oder und Neiße standen unter
+    polnischer und sowjetischer Verwaltung. In Asien kämpfte Japan bis September weiter.
+
+    Bilanz: etwa 60 bis über 80 Millionen Tote (Schätzungen), die meisten Zivilisten, besonders viele in der
+    Sowjetunion und in Polen. Städte lagen in Trümmern, Millionen hatten ihre Heimat verloren, das Ausmaß der
+    deutschen Verbrechen wurde sichtbar, vor allem der Mord an den Jüdinnen und Juden Europas.
+  en: |
+    How the war in Europe ended. From 1943 the area under German control shrank because the Allies advanced: the Red
+    Army from the east, to liberate its country and defeat Germany; in June 1944 mainly Americans and British landed
+    in France (Normandy). In autumn 1944 the Red Army reached East Prussia. Although the war was lost, the Nazi
+    leadership did not give up; those unwilling to fight could be sentenced to death. Soldiers fought on because
+    some still supported Hitler, others obeyed out of fear or feared revenge for German crimes.
+
+    On 30 April 1945 Hitler took his own life in Berlin so as not to fall into the hands of the victors. The
+    Wehrmacht signed the unconditional surrender on 7 May in Reims and on 8 May in Berlin-Karlshorst: it gave in
+    without being able to set any conditions, and the victors decide everything that follows. The Allies did not
+    want to negotiate with the Nazi state but to end its rule completely. On 5 June 1945 they formally took over the
+    government and divided Germany into occupation zones. In May 1945 none of the conquered countries was still
+    under German rule, Germany was occupied, and the areas east of the Oder and Neisse were under Polish and Soviet
+    administration. In Asia Japan fought on until September.
+
+    Balance: about 60 to more than 80 million dead (estimates), most of them civilians, particularly many in the
+    Soviet Union and Poland. Cities lay in ruins, millions had lost their homes, and the extent of the German crimes
+    became visible, above all the murder of the Jews of Europe.
 blocks:
   - type: section
     id: einstieg
@@ -153,17 +191,6 @@ blocks:
         options:
           - text:
               {
-                de: "Im Mai 1945 stand von den eroberten Ländern keines mehr unter deutscher Herrschaft, und Deutschland war besetzt.",
-                en: "In May 1945 none of the conquered countries was under German rule any more, and Germany was occupied.",
-              }
-            correct: true
-            info:
-              {
-                de: "Auf der Karte vom Mai 1945 fehlen alle eroberten Länder und alle Verbündeten.",
-                en: "On the map of May 1945 all conquered countries and all allies are missing.",
-              }
-          - text:
-              {
                 de: "Das Gebiet östlich von Oder und Neiße stand im Mai 1945 noch unter deutscher Verwaltung.",
                 en: "The area east of the Oder and Neisse was still under German administration in May 1945.",
               }
@@ -172,6 +199,17 @@ blocks:
               {
                 de: "Die Rote Armee hatte es besetzt, es kam unter polnische und sowjetische Verwaltung.",
                 en: "The Red Army had occupied it, and it came under Polish and Soviet administration.",
+              }
+          - text:
+              {
+                de: "Im Mai 1945 stand von den eroberten Ländern keines mehr unter deutscher Herrschaft, und Deutschland war besetzt.",
+                en: "In May 1945 none of the conquered countries was under German rule any more, and Germany was occupied.",
+              }
+            correct: true
+            info:
+              {
+                de: "Auf der Karte vom Mai 1945 fehlen alle eroberten Länder und alle Verbündeten.",
+                en: "On the map of May 1945 all conquered countries and all allies are missing.",
               }
           - text:
               {
@@ -191,17 +229,6 @@ blocks:
         options:
           - text:
               {
-                de: "Sie ergab sich, ohne etwas fordern zu können, und die Alliierten bestimmten alles Weitere.",
-                en: "It surrendered without being able to demand anything, and the Allies decided everything else.",
-              }
-            correct: true
-            info:
-              {
-                de: "Bald darauf übernahmen die Alliierten die Regierung.",
-                en: "Soon afterwards the Allies took over the government.",
-              }
-          - text:
-              {
                 de: "Sie ergab sich, aber die deutsche Regierung durfte das Land weiter selbst verwalten.",
                 en: "It surrendered, but the German government was allowed to go on running the country.",
               }
@@ -210,6 +237,17 @@ blocks:
               {
                 de: "Die Alliierten übernahmen am 5. Juni 1945 die Regierung.",
                 en: "The Allies took over the government on 5 June 1945.",
+              }
+          - text:
+              {
+                de: "Sie ergab sich, ohne etwas fordern zu können, und die Alliierten bestimmten alles Weitere.",
+                en: "It surrendered without being able to demand anything, and the Allies decided everything else.",
+              }
+            correct: true
+            info:
+              {
+                de: "Bald darauf übernahmen die Alliierten die Regierung.",
+                en: "Soon afterwards the Allies took over the government.",
               }
           - text:
               {

@@ -6,6 +6,51 @@ description:
   de: Wie Hitler bis 1939 Schritt für Schritt Verträge brach und das Gebiet Deutschlands wuchs.
   en: How Hitler broke treaties step by step until 1939 and the area of Germany grew.
 competencies: [weg-in-den-krieg]
+scope:
+  de: |
+    Leitfrage des Kapitels: Hätte man Hitler aufhalten können? Der Zweite Weltkrieg dauerte von 1939 bis 1945.
+    Hitler wollte die Regeln des Versailler Vertrags beseitigen und durch Krieg „Lebensraum im Osten“ erobern,
+    sprach öffentlich aber oft vom Frieden.
+
+    Schritte: 1933 Austritt aus dem Völkerbund, weil Hitler sich nichts vorschreiben lassen wollte. 1935 allgemeine
+    Wehrpflicht, das Heer wuchs stark, obwohl der Versailler Vertrag das verbot. 1936 Soldaten im Rheinland, einer
+    entmilitarisierten Zone; die anderen Staaten protestierten, griffen aber nicht ein. März 1938 Einmarsch der
+    Wehrmacht (Streitkräfte Deutschlands) in Österreich, von den Nationalsozialisten „Anschluss“ genannt; es
+    verstieß gegen den Versailler Vertrag, viele begrüßten ihn, Gegner und Juden wurden sofort verfolgt. September
+    1938 Münchner Abkommen: Großbritannien, Frankreich und Italien stimmten zu, dass das Sudetengebiet, das
+    Grenzgebiet der Tschechoslowakei mit vielen deutschsprachigen Menschen, an Deutschland kam, um Krieg zu
+    verhindern. März 1939 Besetzung von Böhmen und Mähren trotz des Abkommens: Protektorat, dem Namen nach
+    geschützt, in Wirklichkeit beherrscht. Die Slowakei wurde ein abhängiger Staat, Litauen musste das Memelland
+    abgeben. Weil kaum jemand Hitler aufhielt, wagte er immer mehr. Reparationen brach keiner dieser Schritte.
+
+    Am 23. August 1939 schlossen Deutschland und die Sowjetunion den Hitler-Stalin-Pakt, einen Nichtangriffspakt,
+    obwohl sie Feinde waren. Hitler wollte nicht im Westen und Osten zugleich kämpfen. Stalin traute Großbritannien
+    und Frankreich nicht, wollte sein Land heraushalten, Zeit und Gebiete gewinnen. Ein geheimes Zusatzprotokoll
+    teilte Osteuropa und auch Polen zwischen beiden auf. Neun Tage später, am 1. September 1939, überfiel
+    Deutschland Polen. Quellenkritik: Ein Überrest stammt aus der Zeit selbst und ist nicht für spätere Leser
+    gemacht, etwa der Vertragstext; eine Tradition ist absichtlich für später festgehalten.
+  en: |
+    Guiding question of the chapter: could Hitler have been stopped? The Second World War lasted from 1939 to 1945.
+    Hitler wanted to get rid of the rules of the Treaty of Versailles and to conquer “living space in the East” by
+    war, but in public he often spoke of peace.
+
+    Steps: in 1933 Germany left the League of Nations, because Hitler did not want to be told what to do. In 1935
+    general conscription was introduced and the army grew strongly, although the Treaty of Versailles forbade it. In
+    1936 soldiers entered the Rhineland, a demilitarised zone; other states protested but did not intervene. In
+    March 1938 the Wehrmacht (Germany’s armed forces) marched into Austria, which the Nazis called the “Anschluss”;
+    it broke the Treaty of Versailles, many welcomed it, opponents and Jews were persecuted at once. In the Munich
+    Agreement of September 1938 Britain, France and Italy agreed that the Sudetenland, the border region of
+    Czechoslovakia with many German-speaking people, should go to Germany, in order to prevent war. In March 1939
+    Germany occupied Bohemia and Moravia despite the agreement: a protectorate, protected in name but in reality
+    ruled. Slovakia became a dependent state, and Lithuania had to hand over the Memel territory. As hardly anyone
+    stopped Hitler, he dared more and more. None of these steps concerned reparations.
+
+    On 23 August 1939 Germany and the Soviet Union signed the Hitler-Stalin Pact, a non-aggression pact, although
+    they were enemies. Hitler did not want to fight in the West and the East at the same time. Stalin did not trust
+    Britain and France, wanted to keep his country out of the war and to gain time and territory. A secret
+    additional protocol divided Eastern Europe, including Poland, between the two. Nine days later, on 1 September
+    1939, Germany invaded Poland. Source criticism: a remnant comes from the time itself and was not made for later
+    readers, such as the text of the treaty; a tradition was deliberately recorded for later.
 blocks:
   - type: section
     id: einstieg
@@ -317,6 +362,17 @@ blocks:
               }
           - text:
               {
+                de: "Die Slowakei wurde im März 1939 ein Teil Deutschlands, so wie Österreich im Jahr davor.",
+                en: "Slovakia became part of Germany in March 1939, like Austria the year before.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Slowakei wurde ein eigener, aber von Deutschland abhängiger Staat.",
+                en: "Slovakia became a state of its own, but dependent on Germany.",
+              }
+          - text:
+              {
                 de: "Das Sudetengebiet kam 1938 zu Deutschland, nachdem die Wehrmacht die Tschechoslowakei besiegt hatte.",
                 en: "The Sudetenland joined Germany in 1938 after the Wehrmacht had defeated Czechoslovakia.",
               }
@@ -333,17 +389,6 @@ blocks:
               }
             correct: true
             info: { de: "Damit war das Münchner Abkommen gebrochen.", en: "That broke the Munich Agreement." }
-          - text:
-              {
-                de: "Die Slowakei wurde im März 1939 ein Teil Deutschlands, so wie Österreich im Jahr davor.",
-                en: "Slovakia became part of Germany in March 1939, like Austria the year before.",
-              }
-            correct: false
-            info:
-              {
-                de: "Die Slowakei wurde ein eigener, aber von Deutschland abhängiger Staat.",
-                en: "Slovakia became a state of its own, but dependent on Germany.",
-              }
         explanation:
           de: "Deutschland wuchs durch Druck, Drohung und Besetzung. Beim letzten Schritt vor Kriegsbeginn nahm Hitler auf das Münchner Abkommen keine Rücksicht mehr."
           en: "Germany grew through pressure, threats and occupation. With the last step before the war Hitler no longer cared about the Munich Agreement."
